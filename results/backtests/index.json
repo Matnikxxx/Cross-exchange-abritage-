@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "backtests-20261218T121322Z",
+   "generated": "2026-12-18T12:13:22Z",
+   "family": "perp_basis",
+   "strategy": "perp_basis",
+   "label": "run 50292716411",
+   "data_mode": "historical_candles",
+   "trades": 0,
+   "roi": 0.0,
+   "max_drawdown": 0.0,
+   "sharpe": null,
+   "days": 364.958,
+   "status": null
+  },
+  {
    "id": "backtests-20261218T121319Z",
    "generated": "2026-12-18T12:13:19Z",
    "family": "xstat",
