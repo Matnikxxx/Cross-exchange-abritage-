@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "research-latency-20261218T122217Z",
+   "generated": "2026-12-18T12:22:17Z",
+   "family": "latency",
+   "status": "ok",
+   "verdict": "3 class-A episodes; median persistence 81 ms; fewer than half survive a 250 ms delay; snapshot resolution ~2000 ms bounds these figures"
+  },
+  {
    "id": "research-latency-20261218T121929Z",
    "generated": "2026-12-18T12:19:29Z",
    "family": "latency",

@@ -1,0 +1,203 @@
+{
+ "id": "research-latency-20261218T122217Z",
+ "kind": "research",
+ "generated": "2026-12-18T12:22:17Z",
+ "status": "ok",
+ "quote": "USDT",
+ "instruments": {
+  "BTC/USDT:spot": [
+   "binance",
+   "kucoin",
+   "okx"
+  ],
+  "ETH/USDT:spot": [
+   "binance",
+   "kucoin",
+   "okx"
+  ]
+ },
+ "feeds": [
+  {
+   "exchange": "binance",
+   "symbol": "BTC/USDT",
+   "snapshots": 129584,
+   "interval_ms_median": 2000.0,
+   "interval_ms_p95": 2300.0,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 2.0,
+   "feed_lag_ms_p95": 3.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.9516121014739798,
+   "outages": 2,
+   "longest_outage_s": 2592001.9
+  },
+  {
+   "exchange": "binance",
+   "symbol": "ETH/USDT",
+   "snapshots": 129061,
+   "interval_ms_median": 2000.0,
+   "interval_ms_p95": 2500.0,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 2.0,
+   "feed_lag_ms_p95": 3.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.9516229275399222,
+   "outages": 2,
+   "longest_outage_s": 2592002.301
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "snapshots": 123123,
+   "interval_ms_median": 2006.0,
+   "interval_ms_p95": 3454.949999999997,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 4.0,
+   "feed_lag_ms_p95": 6.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.9518332831594871,
+   "outages": 2,
+   "longest_outage_s": 2592006.271
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "snapshots": 124512,
+   "interval_ms_median": 2003.0,
+   "interval_ms_p95": 3282.0,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 3.0,
+   "feed_lag_ms_p95": 7.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.9517858713358242,
+   "outages": 2,
+   "longest_outage_s": 2592002.035
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "snapshots": 127569,
+   "interval_ms_median": 2000.0,
+   "interval_ms_p95": 2799.0,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 4.0,
+   "feed_lag_ms_p95": 9.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.9516970816997563,
+   "outages": 3,
+   "longest_outage_s": 2592002.396
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "snapshots": 128443,
+   "interval_ms_median": 2000.0,
+   "interval_ms_p95": 2600.0,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 4.0,
+   "feed_lag_ms_p95": 11.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.9516487464815635,
+   "outages": 2,
+   "longest_outage_s": 2592002.302
+  }
+ ],
+ "summary": {
+  "episodes": 3,
+  "duration_ms_median": 81.0,
+  "duration_ms_p90": 89.0,
+  "single_evaluation_share": 0.6666666666666666,
+  "snapshot_resolution_ms": 2000.0
+ },
+ "episodes": [
+  {
+   "instrument": "ETH/USDT:spot",
+   "buy": "okx",
+   "sell": "kucoin",
+   "start": 1796164623906,
+   "duration_ms": 91,
+   "evaluations": 2,
+   "max_net_bps": 12.678125653700764
+  },
+  {
+   "instrument": "ETH/USDT:spot",
+   "buy": "binance",
+   "sell": "kucoin",
+   "start": 1796164623916,
+   "duration_ms": 81,
+   "evaluations": 1,
+   "max_net_bps": 15.30601082330455
+  },
+  {
+   "instrument": "ETH/USDT:spot",
+   "buy": "okx",
+   "sell": "binance",
+   "start": 1796164623906,
+   "duration_ms": 10,
+   "evaluations": 1,
+   "max_net_bps": 12.798160024777674
+  }
+ ],
+ "decay": [
+  {
+   "delay_ms": 0,
+   "evaluated": 3,
+   "still_valid_share": 1.0,
+   "mean_net_bps_if_valid": 13.594098833927665
+  },
+  {
+   "delay_ms": 250,
+   "evaluated": 3,
+   "still_valid_share": 0.0,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 500,
+   "evaluated": 3,
+   "still_valid_share": 0.0,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 1000,
+   "evaluated": 3,
+   "still_valid_share": 0.0,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 2000,
+   "evaluated": 3,
+   "still_valid_share": 0.0,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 5000,
+   "evaluated": 3,
+   "still_valid_share": 0.0,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 10000,
+   "evaluated": 3,
+   "still_valid_share": 0.0,
+   "mean_net_bps_if_valid": null
+  }
+ ],
+ "verdict": "3 class-A episodes; median persistence 81 ms; fewer than half survive a 250 ms delay; snapshot resolution ~2000 ms bounds these figures",
+ "data_provenance": {
+  "sources": {
+   "tardis_historical": 762292
+  },
+  "kinds": {
+   "historical_vendor": 762292
+  },
+  "synthetic": false
+ },
+ "events_analysed": 762292,
+ "truncated": false,
+ "params": {
+  "min_net_edge_bps": 5.0,
+  "max_notional": 50.0,
+  "max_age_ms": 5000
+ },
+ "family": "latency"
+}
