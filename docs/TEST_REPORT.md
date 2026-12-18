@@ -183,6 +183,15 @@ Baselines were measured again under the new risk basis. The old records are kept
   - inventory-limited evaluations (7,406)
 - **Repeated experiments** (EXP-0014, EXP-0016, EXP-0018, EXP-0020 and EXP-0021) re-run earlier parameter changes under model 2. All are inconclusive, with too few trades.
 
+### Paper trading under the new risk rules (run 50403393946)
+
+- **Session.** xarb, live public books, 30 minutes, 1,416 events processed. Stop reason: runtime reached.
+- **Baseline.** The saved account had no inventory baseline. It was set at resume at the current prices, and the run notes say so. Inventory moves before this session stay mixed into equity.
+- **Trades.** 0 trades and 0 rejections. No halt and no inventory warning.
+- **Opportunities.** Of the last 100 recorded, 99 were unprofitable (negative net after costs) and 1 was below kraken's minimum order.
+- **Equity.** 100.287 in total, of which the inventory move this session was +0.250. Strategy PnL was 0, and strategy max drawdown 0. The total-equity drawdown was −0.32 %, all of it from inventory.
+- **Risk summary.** The basis is reported as `strategy_equity (pre-funded inventory held at start prices)`.
+
 ## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
