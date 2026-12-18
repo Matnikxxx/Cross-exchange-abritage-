@@ -1,0 +1,364 @@
+{
+ "generated": "2026-12-18T12:07:09Z",
+ "exchanges": {
+  "okx": {
+   "status": "ok",
+   "spot": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT"
+   },
+   "perp": {
+    "BTC": "BTC/USDT:USDT",
+    "ETH": "ETH/USDT:USDT"
+   },
+   "contract_size": {
+    "BTC": 0.01,
+    "ETH": 0.1
+   }
+  },
+  "gate": {
+   "status": "ok",
+   "spot": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT"
+   },
+   "perp": {
+    "BTC": "BTC/USDT:USDT",
+    "ETH": "ETH/USDT:USDT"
+   },
+   "contract_size": {
+    "BTC": 0.0001,
+    "ETH": 0.01
+   }
+  },
+  "bitget": {
+   "status": "ok",
+   "spot": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT"
+   },
+   "perp": {
+    "BTC": "BTC/USDT:USDT",
+    "ETH": "ETH/USDT:USDT"
+   },
+   "contract_size": {
+    "BTC": 1.0,
+    "ETH": 1.0
+   }
+  }
+ },
+ "series": [
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 0,
+   "fetched": 0,
+   "inserted": 0,
+   "rejected": 0,
+   "first_ts": null,
+   "last_ts": null,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT:USDT",
+   "timeframe": "1h",
+   "requests": 44,
+   "fetched": 4321,
+   "inserted": 4320,
+   "rejected": 1,
+   "first_ts": 1782043200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 0,
+   "fetched": 0,
+   "inserted": 0,
+   "rejected": 0,
+   "first_ts": null,
+   "last_ts": null,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT:USDT",
+   "timeframe": "1h",
+   "requests": 44,
+   "fetched": 4321,
+   "inserted": 4320,
+   "rejected": 1,
+   "first_ts": 1782043200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 0,
+   "fetched": 0,
+   "inserted": 0,
+   "rejected": 0,
+   "first_ts": null,
+   "last_ts": null,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT:USDT",
+   "timeframe": "1h",
+   "requests": 5,
+   "fetched": 4321,
+   "inserted": 4320,
+   "rejected": 1,
+   "first_ts": 1782043200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 0,
+   "fetched": 0,
+   "inserted": 0,
+   "rejected": 0,
+   "first_ts": null,
+   "last_ts": null,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT:USDT",
+   "timeframe": "1h",
+   "requests": 5,
+   "fetched": 4321,
+   "inserted": 4320,
+   "rejected": 1,
+   "first_ts": 1782043200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitget",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 2519,
+   "inserted": 2518,
+   "rejected": 1,
+   "first_ts": 1783123200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitget",
+   "symbol": "BTC/USDT:USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 2519,
+   "inserted": 2518,
+   "rejected": 1,
+   "first_ts": 1783123200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitget",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 2519,
+   "inserted": 2518,
+   "rejected": 1,
+   "first_ts": 1783123200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitget",
+   "symbol": "ETH/USDT:USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 2519,
+   "inserted": 2518,
+   "rejected": 1,
+   "first_ts": 1783123200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  }
+ ],
+ "funding": [
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT:USDT",
+   "requests": 4,
+   "inserted": 282,
+   "status": "ok",
+   "detail": "",
+   "first_ts": 1789488000000,
+   "last_ts": 1797580800000
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT:USDT",
+   "requests": 4,
+   "inserted": 283,
+   "status": "ok",
+   "detail": "",
+   "first_ts": 1789459200000,
+   "last_ts": 1797580800000
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT:USDT",
+   "requests": 8,
+   "inserted": 540,
+   "status": "ok",
+   "detail": "",
+   "first_ts": 1782057601000,
+   "last_ts": 1797580800000
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT:USDT",
+   "requests": 8,
+   "inserted": 540,
+   "status": "ok",
+   "detail": "",
+   "first_ts": 1782057602000,
+   "last_ts": 1797580800000
+  },
+  {
+   "exchange": "bitget",
+   "symbol": "BTC/USDT:USDT",
+   "requests": 2,
+   "inserted": 100,
+   "status": "ok",
+   "detail": "",
+   "first_ts": 1794729600000,
+   "last_ts": 1797580800000
+  },
+  {
+   "exchange": "bitget",
+   "symbol": "ETH/USDT:USDT",
+   "requests": 2,
+   "inserted": 100,
+   "status": "ok",
+   "detail": "",
+   "first_ts": 1794729600000,
+   "last_ts": 1797580800000
+  }
+ ],
+ "timeframe": "1h",
+ "days": 180,
+ "funding_coverage": [
+  {
+   "exchange": "bitget",
+   "symbol": "BTC/USDT:USDT",
+   "n": 100,
+   "first_ts": 1794729600000,
+   "last_ts": 1797580800000,
+   "mean_rate": 1.1789999999999999e-05,
+   "first": "2026-11-15T08:00:00Z",
+   "last": "2026-12-18T08:00:00Z"
+  },
+  {
+   "exchange": "bitget",
+   "symbol": "ETH/USDT:USDT",
+   "n": 100,
+   "first_ts": 1794729600000,
+   "last_ts": 1797580800000,
+   "mean_rate": 1.231e-05,
+   "first": "2026-11-15T08:00:00Z",
+   "last": "2026-12-18T08:00:00Z"
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT:USDT",
+   "n": 540,
+   "first_ts": 1782057601000,
+   "last_ts": 1797580800000,
+   "mean_rate": 3.863907407407408e-05,
+   "first": "2026-06-21T16:00:01Z",
+   "last": "2026-12-18T08:00:00Z"
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT:USDT",
+   "n": 540,
+   "first_ts": 1782057602000,
+   "last_ts": 1797580800000,
+   "mean_rate": 2.5736666666666667e-05,
+   "first": "2026-06-21T16:00:02Z",
+   "last": "2026-12-18T08:00:00Z"
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT:USDT",
+   "n": 282,
+   "first_ts": 1789488000000,
+   "last_ts": 1797580800000,
+   "mean_rate": 4.105768040134929e-05,
+   "first": "2026-09-15T16:00:00Z",
+   "last": "2026-12-18T08:00:00Z"
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT:USDT",
+   "n": 283,
+   "first_ts": 1789459200000,
+   "last_ts": 1797580800000,
+   "mean_rate": 2.3399946949087985e-05,
+   "first": "2026-09-15T08:00:00Z",
+   "last": "2026-12-18T08:00:00Z"
+  }
+ ],
+ "budget_left": 3838,
+ "runtime_s": 42.9
+}

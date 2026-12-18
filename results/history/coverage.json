@@ -1,0 +1,472 @@
+{
+ "generated": "2026-12-18T12:05:52Z",
+ "exchanges": {
+  "okx": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "kraken": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USD",
+    "ETH": "ETH/USD"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "coinbase": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USD",
+    "ETH": "ETH/USD"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "binanceus": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "kucoin": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "gate": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "bitstamp": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USD",
+    "ETH": "ETH/USD"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  }
+ },
+ "series": [
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1795003200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1795003200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1766059200000,
+   "last_ts": 1797591600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  }
+ ],
+ "budget_start": 4000,
+ "budget_left": 3696,
+ "coverage": [
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-18T12:00:00Z",
+   "last": "2026-12-18T11:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  }
+ ],
+ "total_candles": 106540,
+ "runtime_s": 75.6
+}

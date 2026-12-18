@@ -1,0 +1,233 @@
+{
+ "generated": "2026-12-18T12:11:14Z",
+ "source": "Tardis.dev free first-day-of-month samples (book_snapshot_5)",
+ "data_mode": "historical_vendor_order_books",
+ "every_ms": 2000,
+ "loads": [
+  {
+   "tardis_exchange": "binance",
+   "exchange": "binance",
+   "symbol": "BTC/USDT",
+   "date": "2026-10-01",
+   "url": "https://datasets.tardis.dev/v1/binance/book_snapshot_5/2026/10/01/BTCUSDT.csv.gz",
+   "stored": 43199,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "binance",
+   "exchange": "binance",
+   "symbol": "ETH/USDT",
+   "date": "2026-10-01",
+   "url": "https://datasets.tardis.dev/v1/binance/book_snapshot_5/2026/10/01/ETHUSDT.csv.gz",
+   "stored": 43128,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "okex",
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "date": "2026-10-01",
+   "url": "https://datasets.tardis.dev/v1/okex/book_snapshot_5/2026/10/01/BTC-USDT.csv.gz",
+   "stored": 42784,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "okex",
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "date": "2026-10-01",
+   "url": "https://datasets.tardis.dev/v1/okex/book_snapshot_5/2026/10/01/ETH-USDT.csv.gz",
+   "stored": 43026,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "kucoin",
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "date": "2026-10-01",
+   "url": "https://datasets.tardis.dev/v1/kucoin/book_snapshot_5/2026/10/01/BTC-USDT.csv.gz",
+   "stored": 41858,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "kucoin",
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "date": "2026-10-01",
+   "url": "https://datasets.tardis.dev/v1/kucoin/book_snapshot_5/2026/10/01/ETH-USDT.csv.gz",
+   "stored": 42230,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "binance",
+   "exchange": "binance",
+   "symbol": "BTC/USDT",
+   "date": "2026-11-01",
+   "url": "https://datasets.tardis.dev/v1/binance/book_snapshot_5/2026/11/01/BTCUSDT.csv.gz",
+   "stored": 43185,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "binance",
+   "exchange": "binance",
+   "symbol": "ETH/USDT",
+   "date": "2026-11-01",
+   "url": "https://datasets.tardis.dev/v1/binance/book_snapshot_5/2026/11/01/ETHUSDT.csv.gz",
+   "stored": 42733,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "okex",
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "date": "2026-11-01",
+   "url": "https://datasets.tardis.dev/v1/okex/book_snapshot_5/2026/11/01/BTC-USDT.csv.gz",
+   "stored": 41630,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "okex",
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "date": "2026-11-01",
+   "url": "https://datasets.tardis.dev/v1/okex/book_snapshot_5/2026/11/01/ETH-USDT.csv.gz",
+   "stored": 42230,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "kucoin",
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "date": "2026-11-01",
+   "url": "https://datasets.tardis.dev/v1/kucoin/book_snapshot_5/2026/11/01/BTC-USDT.csv.gz",
+   "stored": 38424,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "kucoin",
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "date": "2026-11-01",
+   "url": "https://datasets.tardis.dev/v1/kucoin/book_snapshot_5/2026/11/01/ETH-USDT.csv.gz",
+   "stored": 39405,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "binance",
+   "exchange": "binance",
+   "symbol": "BTC/USDT",
+   "date": "2026-12-01",
+   "url": "https://datasets.tardis.dev/v1/binance/book_snapshot_5/2026/12/01/BTCUSDT.csv.gz",
+   "stored": 43200,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "binance",
+   "exchange": "binance",
+   "symbol": "ETH/USDT",
+   "date": "2026-12-01",
+   "url": "https://datasets.tardis.dev/v1/binance/book_snapshot_5/2026/12/01/ETHUSDT.csv.gz",
+   "stored": 43200,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "okex",
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "date": "2026-12-01",
+   "url": "https://datasets.tardis.dev/v1/okex/book_snapshot_5/2026/12/01/BTC-USDT.csv.gz",
+   "stored": 43155,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "okex",
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "date": "2026-12-01",
+   "url": "https://datasets.tardis.dev/v1/okex/book_snapshot_5/2026/12/01/ETH-USDT.csv.gz",
+   "stored": 43187,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "kucoin",
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "date": "2026-12-01",
+   "url": "https://datasets.tardis.dev/v1/kucoin/book_snapshot_5/2026/12/01/BTC-USDT.csv.gz",
+   "stored": 42841,
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "tardis_exchange": "kucoin",
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "date": "2026-12-01",
+   "url": "https://datasets.tardis.dev/v1/kucoin/book_snapshot_5/2026/12/01/ETH-USDT.csv.gz",
+   "stored": 42877,
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "snapshots": [
+  {
+   "exchange": "binance",
+   "symbol": "BTC/USDT",
+   "n": 129584,
+   "first_ts": 1790812801916,
+   "last_ts": 1796169599915
+  },
+  {
+   "exchange": "binance",
+   "symbol": "ETH/USDT",
+   "n": 129061,
+   "first_ts": 1790812801917,
+   "last_ts": 1796169599917
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "n": 123123,
+   "first_ts": 1790812801814,
+   "last_ts": 1796169599971
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "n": 124512,
+   "first_ts": 1790812801969,
+   "last_ts": 1796169599969
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "n": 127569,
+   "first_ts": 1790812801910,
+   "last_ts": 1796169599907
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "n": 128443,
+   "first_ts": 1790812801911,
+   "last_ts": 1796169599908
+  }
+ ],
+ "runtime_s": 201.7
+}
