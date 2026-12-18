@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "backtests-20261218T121534Z",
+   "generated": "2026-12-18T12:15:34Z",
+   "family": "xarb",
+   "strategy": "xarb-prefunded",
+   "label": "run 50292707771",
+   "data_mode": "recorded_order_books",
+   "trades": 0,
+   "roi": -0.1666582661802778,
+   "max_drawdown": -0.1749385484357905,
+   "sharpe": -40.31370913227447,
+   "days": 62.0,
+   "status": null
+  },
+  {
    "id": "backtests-20261218T121322Z",
    "generated": "2026-12-18T12:13:22Z",
    "family": "perp_basis",
