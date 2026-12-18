@@ -150,6 +150,20 @@ Paper is consistent with the scanner (0 valid in 20 minutes) and with the xarb b
    - The runs listed above were made **before** this change.
 4. Real runs exposed three bugs (section 2). All are fixed with tests.
 
+## 9a. Re-run after the risk change (strategy PnL vs inventory)
+
+The backtests were run again on Actions after the risk change.
+
+**Data change.** The market store now also holds the 20 minutes of live books recorded by the scanner run (2026-12-18, up to 8 exchanges), in addition to the Tardis days. The xarb instrument set and span (78.5 days) therefore differ from the first run. The numbers below are not a like-for-like comparison with section 5.
+
+| Strategy | Run | Trades | Strategy (arb) PnL | Inventory PnL | Strategy max DD | Equity max DD | Halted |
+|---|---|---|---|---|---|---|---|
+| xarb pre-funded | 50366949316 | 1 | −0.0041 (gross +0.0074, slippage 0.0073, fees 0.0043) | −7.10 (min −7.11; no warning at 10 %) | −0.24 % | −7.58 % | no |
+| xstat BTC okx/gate | 50366958266 | 0 | 0 | −24.48 (min −26.32; 30 warning events) | 0 % | −30.46 % | no |
+
+- **xarb.** The daily-loss halt no longer blocks trading. The one trade that executed lost money after slippage. 2 valid opportunities were found in 9,071,480 evaluations.
+- **xstat.** It still makes no trades: costs exceed the expected reversion. Its −24 % comes entirely from holding BTC inventory for a year, and it is now reported as inventory exposure, not strategy loss.
+
 ## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
