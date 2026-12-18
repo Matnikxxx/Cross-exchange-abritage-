@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "backtests-20261218T190318Z",
+   "generated": "2026-12-18T19:03:18Z",
+   "family": "xstat",
+   "strategy": "xstat:BTC/USDT:okx~gate",
+   "label": "run 50366958266",
+   "data_mode": "historical_candles",
+   "trades": 0,
+   "roi": -0.2448382155175327,
+   "max_drawdown": -0.3046009576157642,
+   "sharpe": -1.1518001055686529,
+   "days": 364.958,
+   "status": null
+  },
+  {
    "id": "backtests-20261218T121534Z",
    "generated": "2026-12-18T12:15:34Z",
    "family": "xarb",
