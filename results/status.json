@@ -26,9 +26,9 @@
    "run_id": "50292422128"
   },
   "paper": {
-   "state": "emergency_stop",
-   "updated": "2026-12-18T18:53:19Z",
-   "run_id": "50365161619"
+   "state": "failed",
+   "updated": "2026-12-18T18:54:19Z",
+   "run_id": "50365350520"
   }
  }
 }
