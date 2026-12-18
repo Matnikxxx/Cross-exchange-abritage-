@@ -1,0 +1,99 @@
+{
+ "updated": "2026-12-18T18:10:19Z",
+ "started": "2026-12-18T17:49:58Z",
+ "minutes": 20.0,
+ "notes": [],
+ "stop_reason": "runtime reached",
+ "slots": {
+  "xarb": {
+   "equity": 100.01445403892762,
+   "realized_pnl": 0,
+   "running": false,
+   "updated": "2026-12-18T18:10:19Z"
+  }
+ },
+ "health": {
+  "kraken": {
+   "source": "ws",
+   "rest_ok": 2,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797616210490,
+   "latency_ms": 1095,
+   "rejected": {
+    "stale": 6
+   },
+   "ws": {
+    "status": "connected",
+    "messages": 501776,
+    "book_updates": 500539,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 107.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "coinbase": {
+   "source": "ws",
+   "rest_ok": 2,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797616209496,
+   "latency_ms": 98,
+   "ws": {
+    "status": "connected",
+    "messages": 46577,
+    "book_updates": 45375,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 50.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "binanceus": {
+   "source": "ws",
+   "rest_ok": 2,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797616209678,
+   "latency_ms": 288,
+   "ws": {
+    "status": "connected",
+    "messages": 41257,
+    "book_updates": 15142,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 50.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "gate": {
+   "source": "rest",
+   "rest_ok": 240,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797617399420,
+   "latency_ms": 103,
+   "rejected": {
+    "stale": 33
+   },
+   "valid_books": 0
+  },
+  "bitstamp": {
+   "source": "rest",
+   "rest_ok": 240,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797617403226,
+   "latency_ms": 69,
+   "rejected": {
+    "stale": 522
+   },
+   "valid_books": 0
+  }
+ },
+ "final": true
+}
