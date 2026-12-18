@@ -1,4 +1,614 @@
 {
  "_doc": "Experiment registry. Append-only: failed, inconclusive and rejected experiments are kept permanently.",
- "experiments": []
+ "experiments": [
+  {
+   "id": "EXP-0001",
+   "created": "2026-12-18T12:24:24Z",
+   "status": "completed",
+   "type": "baseline_evaluation",
+   "strategy": "perp_basis",
+   "version": "perp_basis@baseline",
+   "parent_version": null,
+   "hypothesis": "Measure the immutable baseline on the current data window",
+   "param_changes": [],
+   "signature": "2b4d878db6d4def7",
+   "data_window": [
+    1782057601000,
+    1797580800000
+   ],
+   "source": "cycle",
+   "outcome": "measured",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "risk",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 89.875
+    },
+    "validation": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 35.875
+    },
+    "test": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 53.875
+    },
+    "walk_forward": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stress": {
+     "fee_x1.5": 0.0,
+     "fee_x2": 0.0,
+     "slippage_x2": 0.0,
+     "latency_x2": 0.0
+    },
+    "narrow_conditions": [],
+    "regimes": {}
+   },
+   "failure_ids": [
+    "FAIL-0009"
+   ]
+  },
+  {
+   "id": "EXP-0002",
+   "created": "2026-12-18T12:24:28Z",
+   "status": "completed",
+   "type": "parameter_change",
+   "strategy": "perp_basis",
+   "parent_version": "perp_basis@baseline",
+   "hypothesis": "the entry threshold may be unreachable; a lower one tests whether any edge exists after costs",
+   "problem": "FAIL-0009",
+   "root_cause": "no_trades",
+   "param_changes": [
+    {
+     "param": "entry_edge_bps",
+     "old": 10.0,
+     "new": 7.5
+    }
+   ],
+   "signature": "7d1c66af64c53a52",
+   "data_window": [
+    1782057601000,
+    1797580800000
+   ],
+   "source": "catalog",
+   "justification": null,
+   "preferred_by_lesson": false,
+   "baseline_experiment": "EXP-0001",
+   "version_created": "perp_basis@v1",
+   "outcome": "inconclusive",
+   "decision": "kept experimental (inconclusive)",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "risk",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 89.875
+    },
+    "validation": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 35.875
+    },
+    "test": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 53.875
+    },
+    "walk_forward": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stress": {
+     "fee_x1.5": 0.0,
+     "fee_x2": 0.0,
+     "slippage_x2": 0.0,
+     "latency_x2": 0.0
+    },
+    "narrow_conditions": [],
+    "regimes": {}
+   },
+   "failure_ids": [
+    "FAIL-0010"
+   ],
+   "lesson_ids": [
+    "LES-0001"
+   ]
+  },
+  {
+   "id": "EXP-0003",
+   "created": "2026-12-18T12:24:33Z",
+   "status": "completed",
+   "type": "baseline_evaluation",
+   "strategy": "perp_cross",
+   "version": "perp_cross@baseline",
+   "parent_version": null,
+   "hypothesis": "Measure the immutable baseline on the current data window",
+   "param_changes": [],
+   "signature": "6308c1bc3a2f0d50",
+   "data_window": [
+    1782057601000,
+    1797580800000
+   ],
+   "source": "cycle",
+   "outcome": "measured",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "risk",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 89.875
+    },
+    "validation": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 35.875
+    },
+    "test": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 53.875
+    },
+    "walk_forward": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stress": {
+     "fee_x1.5": 0.0,
+     "fee_x2": 0.0,
+     "slippage_x2": 0.0,
+     "latency_x2": 0.0
+    },
+    "narrow_conditions": [],
+    "regimes": {}
+   },
+   "failure_ids": [
+    "FAIL-0011"
+   ]
+  },
+  {
+   "id": "EXP-0004",
+   "created": "2026-12-18T12:24:40Z",
+   "status": "completed",
+   "type": "parameter_change",
+   "strategy": "perp_cross",
+   "parent_version": "perp_cross@baseline",
+   "hypothesis": "the entry threshold may be unreachable; a lower one tests whether any edge exists after costs",
+   "problem": "FAIL-0011",
+   "root_cause": "no_trades",
+   "param_changes": [
+    {
+     "param": "entry_edge_bps",
+     "old": 10.0,
+     "new": 7.5
+    }
+   ],
+   "signature": "a17fcc5d4c8a0586",
+   "data_window": [
+    1782057601000,
+    1797580800000
+   ],
+   "source": "catalog",
+   "justification": null,
+   "preferred_by_lesson": false,
+   "baseline_experiment": "EXP-0003",
+   "version_created": "perp_cross@v1",
+   "outcome": "inconclusive",
+   "decision": "kept experimental (inconclusive)",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "risk",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 89.875
+    },
+    "validation": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 35.875
+    },
+    "test": {
+     "pnl": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": 0.0,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.0,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 53.875
+    },
+    "walk_forward": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stress": {
+     "fee_x1.5": 0.0,
+     "fee_x2": 0.0,
+     "slippage_x2": 0.0,
+     "latency_x2": 0.0
+    },
+    "narrow_conditions": [],
+    "regimes": {}
+   },
+   "failure_ids": [
+    "FAIL-0012"
+   ],
+   "lesson_ids": [
+    "LES-0002"
+   ]
+  },
+  {
+   "id": "EXP-0005",
+   "created": "2026-12-18T12:24:48Z",
+   "status": "completed",
+   "type": "baseline_evaluation",
+   "strategy": "xstat",
+   "version": "xstat@baseline",
+   "parent_version": null,
+   "hypothesis": "Measure the immutable baseline on the current data window",
+   "param_changes": [],
+   "signature": "b5be7a0771b9f3a2",
+   "data_window": [
+    1782043200000,
+    1797591600000
+   ],
+   "source": "cycle",
+   "outcome": "measured",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.056045455508172415,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.13322188288365755,
+     "sharpe": 2.618291523071011,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 89.958
+    },
+    "validation": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.04372662901526314,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": -0.004633973574294625,
+     "sharpe": -0.19069857417532374,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 35.958
+    },
+    "test": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.24933669791480373,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": -0.22324898698689977,
+     "sharpe": -5.786167073018771,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": "max_daily_loss -5.39%",
+     "exit_reasons": {},
+     "days": 53.958
+    },
+    "walk_forward": [
+     0,
+     0,
+     0
+    ],
+    "stress": {
+     "fee_x1.5": 0,
+     "fee_x2": 0,
+     "slippage_x2": 0,
+     "latency_x2": 0
+    },
+    "narrow_conditions": [],
+    "regimes": {}
+   },
+   "failure_ids": [
+    "FAIL-0013",
+    "FAIL-0014"
+   ]
+  },
+  {
+   "id": "EXP-0006",
+   "created": "2026-12-18T12:24:52Z",
+   "status": "completed",
+   "type": "parameter_change",
+   "strategy": "xstat",
+   "parent_version": "xstat@baseline",
+   "hypothesis": "smaller positions keep drawdown within the risk limit",
+   "problem": "FAIL-0013",
+   "root_cause": "risk_halt",
+   "param_changes": [
+    {
+     "param": "notional_frac",
+     "old": 0.2,
+     "new": 0.1
+    }
+   ],
+   "signature": "6524293867706c63",
+   "data_window": [
+    1782043200000,
+    1797591600000
+   ],
+   "source": "catalog",
+   "justification": null,
+   "preferred_by_lesson": false,
+   "baseline_experiment": "EXP-0005",
+   "version_created": "xstat@v1",
+   "outcome": "inconclusive",
+   "decision": "kept experimental (inconclusive)",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.056045455508172415,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.13322188288365755,
+     "sharpe": 2.618291523071011,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 89.958
+    },
+    "validation": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.04372662901526314,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": -0.004633973574294625,
+     "sharpe": -0.19069857417532374,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 35.958
+    },
+    "test": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.24933669791480373,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": -0.22324898698689977,
+     "sharpe": -5.786167073018771,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": "max_daily_loss -5.39%",
+     "exit_reasons": {},
+     "days": 53.958
+    },
+    "walk_forward": [
+     0,
+     0,
+     0
+    ],
+    "stress": {
+     "fee_x1.5": 0,
+     "fee_x2": 0,
+     "slippage_x2": 0,
+     "latency_x2": 0
+    },
+    "narrow_conditions": [],
+    "regimes": {}
+   },
+   "failure_ids": [
+    "FAIL-0015",
+    "FAIL-0016"
+   ],
+   "lesson_ids": [
+    "LES-0003"
+   ]
+  }
+ ]
 }

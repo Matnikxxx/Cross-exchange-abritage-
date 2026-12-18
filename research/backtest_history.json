@@ -1,4 +1,2238 @@
 {
  "_doc": "Summary of every backtest used for research, with data provenance.",
- "backtests": []
+ "backtests": [
+  {
+   "date": "2026-12-18T12:24:24Z",
+   "source_ref": "results/backtests/backtests-20261218T121255Z",
+   "strategy": "perp_cross",
+   "family": "perp_cross",
+   "role": "standalone_backtest",
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0001"
+  },
+  {
+   "date": "2026-12-18T12:24:24Z",
+   "source_ref": "results/backtests/backtests-20261218T121259Z",
+   "strategy": "statarb:okx:ETH/USDT~BTC/USDT",
+   "family": "statarb",
+   "role": "standalone_backtest",
+   "pnl": -20.052873749423966,
+   "trades": 94,
+   "max_drawdown": -0.20109168345793638,
+   "status": "ok",
+   "data_provenance": {},
+   "id": "BT-0002"
+  },
+  {
+   "date": "2026-12-18T12:24:24Z",
+   "source_ref": "results/backtests/backtests-20261218T121319Z",
+   "strategy": "xstat:BTC/USDT:okx~gate",
+   "family": "xstat",
+   "role": "standalone_backtest",
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.3046009576157642,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0003"
+  },
+  {
+   "date": "2026-12-18T12:24:24Z",
+   "source_ref": "results/backtests/backtests-20261218T121322Z",
+   "strategy": "perp_basis",
+   "family": "perp_basis",
+   "role": "standalone_backtest",
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0004"
+  },
+  {
+   "date": "2026-12-18T12:24:24Z",
+   "source_ref": "results/backtests/backtests-20261218T121534Z",
+   "strategy": "xarb-prefunded",
+   "family": "xarb",
+   "role": "standalone_backtest",
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.1749385484357905,
+   "status": "ok",
+   "data_provenance": {
+    "historical_vendor": 762292
+   },
+   "id": "BT-0005"
+  },
+  {
+   "date": "2026-12-18T12:24:24Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "train",
+   "window": [
+    "2026-06-21T16:00:01Z",
+    "2026-09-19T12:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0006"
+  },
+  {
+   "date": "2026-12-18T12:24:24Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "validation",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0007"
+  },
+  {
+   "date": "2026-12-18T12:24:25Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "test",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0008"
+  },
+  {
+   "date": "2026-12-18T12:24:25Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "stress_fee_x1.5",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0009"
+  },
+  {
+   "date": "2026-12-18T12:24:25Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "stress_fee_x2",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0010"
+  },
+  {
+   "date": "2026-12-18T12:24:26Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "stress_slippage",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0011"
+  },
+  {
+   "date": "2026-12-18T12:24:26Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "stress_latency",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0012"
+  },
+  {
+   "date": "2026-12-18T12:24:26Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "wf_fold_1",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-19T10:40:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0013"
+  },
+  {
+   "date": "2026-12-18T12:24:26Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "wf_fold_2",
+   "window": [
+    "2026-10-19T10:40:00Z",
+    "2026-11-18T09:20:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0014"
+  },
+  {
+   "date": "2026-12-18T12:24:27Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "wf_fold_3",
+   "window": [
+    "2026-11-18T09:20:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0015"
+  },
+  {
+   "date": "2026-12-18T12:24:27Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "sensitivity entry_edge_bps=7.5",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0016"
+  },
+  {
+   "date": "2026-12-18T12:24:27Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "sensitivity entry_edge_bps=12.5",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0017"
+  },
+  {
+   "date": "2026-12-18T12:24:27Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "sensitivity horizon_h=126",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0018"
+  },
+  {
+   "date": "2026-12-18T12:24:27Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "sensitivity horizon_h=210",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0019"
+  },
+  {
+   "date": "2026-12-18T12:24:28Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "sensitivity funding_ema_n=4",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0020"
+  },
+  {
+   "date": "2026-12-18T12:24:28Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "sensitivity funding_ema_n=8",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0021"
+  },
+  {
+   "date": "2026-12-18T12:24:28Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "sensitivity max_hold_h=540",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0022"
+  },
+  {
+   "date": "2026-12-18T12:24:28Z",
+   "experiment_id": "EXP-0001",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@baseline",
+   "role": "sensitivity max_hold_h=900",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0023"
+  },
+  {
+   "date": "2026-12-18T12:24:29Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "train",
+   "window": [
+    "2026-06-21T16:00:01Z",
+    "2026-09-19T12:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0024"
+  },
+  {
+   "date": "2026-12-18T12:24:29Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "validation",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0025"
+  },
+  {
+   "date": "2026-12-18T12:24:29Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "test",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0026"
+  },
+  {
+   "date": "2026-12-18T12:24:30Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "stress_fee_x1.5",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0027"
+  },
+  {
+   "date": "2026-12-18T12:24:30Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "stress_fee_x2",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0028"
+  },
+  {
+   "date": "2026-12-18T12:24:30Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "stress_slippage",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0029"
+  },
+  {
+   "date": "2026-12-18T12:24:31Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "stress_latency",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0030"
+  },
+  {
+   "date": "2026-12-18T12:24:31Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "wf_fold_1",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-19T10:40:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0031"
+  },
+  {
+   "date": "2026-12-18T12:24:31Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "wf_fold_2",
+   "window": [
+    "2026-10-19T10:40:00Z",
+    "2026-11-18T09:20:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0032"
+  },
+  {
+   "date": "2026-12-18T12:24:31Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "wf_fold_3",
+   "window": [
+    "2026-11-18T09:20:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0033"
+  },
+  {
+   "date": "2026-12-18T12:24:32Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "sensitivity entry_edge_bps=5.625",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0034"
+  },
+  {
+   "date": "2026-12-18T12:24:32Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "sensitivity entry_edge_bps=9.375",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0035"
+  },
+  {
+   "date": "2026-12-18T12:24:32Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "sensitivity horizon_h=126",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0036"
+  },
+  {
+   "date": "2026-12-18T12:24:32Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "sensitivity horizon_h=210",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0037"
+  },
+  {
+   "date": "2026-12-18T12:24:32Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "sensitivity funding_ema_n=4",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0038"
+  },
+  {
+   "date": "2026-12-18T12:24:33Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "sensitivity funding_ema_n=8",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0039"
+  },
+  {
+   "date": "2026-12-18T12:24:33Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "sensitivity max_hold_h=540",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0040"
+  },
+  {
+   "date": "2026-12-18T12:24:33Z",
+   "experiment_id": "EXP-0002",
+   "strategy": "perp_basis",
+   "family": "perp",
+   "version": "perp_basis@v1",
+   "role": "sensitivity max_hold_h=900",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1857
+   },
+   "id": "BT-0041"
+  },
+  {
+   "date": "2026-12-18T12:24:33Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "train",
+   "window": [
+    "2026-06-21T16:00:01Z",
+    "2026-09-19T12:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0042"
+  },
+  {
+   "date": "2026-12-18T12:24:33Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "validation",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0043"
+  },
+  {
+   "date": "2026-12-18T12:24:34Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "test",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0044"
+  },
+  {
+   "date": "2026-12-18T12:24:35Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "stress_fee_x1.5",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0045"
+  },
+  {
+   "date": "2026-12-18T12:24:36Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "stress_fee_x2",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0046"
+  },
+  {
+   "date": "2026-12-18T12:24:37Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "stress_slippage",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0047"
+  },
+  {
+   "date": "2026-12-18T12:24:38Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "stress_latency",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0048"
+  },
+  {
+   "date": "2026-12-18T12:24:38Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "wf_fold_1",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-19T10:40:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0049"
+  },
+  {
+   "date": "2026-12-18T12:24:38Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "wf_fold_2",
+   "window": [
+    "2026-10-19T10:40:00Z",
+    "2026-11-18T09:20:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0050"
+  },
+  {
+   "date": "2026-12-18T12:24:39Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "wf_fold_3",
+   "window": [
+    "2026-11-18T09:20:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0051"
+  },
+  {
+   "date": "2026-12-18T12:24:39Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "sensitivity entry_edge_bps=7.5",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0052"
+  },
+  {
+   "date": "2026-12-18T12:24:39Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "sensitivity entry_edge_bps=12.5",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0053"
+  },
+  {
+   "date": "2026-12-18T12:24:39Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "sensitivity horizon_h=126",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0054"
+  },
+  {
+   "date": "2026-12-18T12:24:40Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "sensitivity horizon_h=210",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0055"
+  },
+  {
+   "date": "2026-12-18T12:24:40Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "sensitivity funding_ema_n=4",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0056"
+  },
+  {
+   "date": "2026-12-18T12:24:40Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "sensitivity funding_ema_n=8",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0057"
+  },
+  {
+   "date": "2026-12-18T12:24:40Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "sensitivity max_hold_h=540",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0058"
+  },
+  {
+   "date": "2026-12-18T12:24:40Z",
+   "experiment_id": "EXP-0003",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@baseline",
+   "role": "sensitivity max_hold_h=900",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0059"
+  },
+  {
+   "date": "2026-12-18T12:24:41Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "train",
+   "window": [
+    "2026-06-21T16:00:01Z",
+    "2026-09-19T12:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0060"
+  },
+  {
+   "date": "2026-12-18T12:24:41Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "validation",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0061"
+  },
+  {
+   "date": "2026-12-18T12:24:42Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "test",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0062"
+  },
+  {
+   "date": "2026-12-18T12:24:43Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "stress_fee_x1.5",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0063"
+  },
+  {
+   "date": "2026-12-18T12:24:43Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "stress_fee_x2",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0064"
+  },
+  {
+   "date": "2026-12-18T12:24:44Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "stress_slippage",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0065"
+  },
+  {
+   "date": "2026-12-18T12:24:45Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "stress_latency",
+   "window": [
+    "2026-10-25T10:24:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0066"
+  },
+  {
+   "date": "2026-12-18T12:24:45Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "wf_fold_1",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-19T10:40:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0067"
+  },
+  {
+   "date": "2026-12-18T12:24:46Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "wf_fold_2",
+   "window": [
+    "2026-10-19T10:40:00Z",
+    "2026-11-18T09:20:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0068"
+  },
+  {
+   "date": "2026-12-18T12:24:46Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "wf_fold_3",
+   "window": [
+    "2026-11-18T09:20:00Z",
+    "2026-12-18T08:00:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0069"
+  },
+  {
+   "date": "2026-12-18T12:24:46Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "sensitivity entry_edge_bps=5.625",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0070"
+  },
+  {
+   "date": "2026-12-18T12:24:47Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "sensitivity entry_edge_bps=9.375",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0071"
+  },
+  {
+   "date": "2026-12-18T12:24:47Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "sensitivity horizon_h=126",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0072"
+  },
+  {
+   "date": "2026-12-18T12:24:47Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "sensitivity horizon_h=210",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0073"
+  },
+  {
+   "date": "2026-12-18T12:24:47Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "sensitivity funding_ema_n=4",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0074"
+  },
+  {
+   "date": "2026-12-18T12:24:47Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "sensitivity funding_ema_n=8",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0075"
+  },
+  {
+   "date": "2026-12-18T12:24:48Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "sensitivity max_hold_h=540",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0076"
+  },
+  {
+   "date": "2026-12-18T12:24:48Z",
+   "experiment_id": "EXP-0004",
+   "strategy": "perp_cross",
+   "family": "perp",
+   "version": "perp_cross@v1",
+   "role": "sensitivity max_hold_h=900",
+   "window": [
+    "2026-09-19T12:00:00Z",
+    "2026-10-25T10:24:00Z"
+   ],
+   "pnl": 0.0,
+   "trades": 0,
+   "max_drawdown": 0.0,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 1851
+   },
+   "id": "BT-0077"
+  },
+  {
+   "date": "2026-12-18T12:24:48Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "train",
+   "window": [
+    "2026-06-21T12:00:00Z",
+    "2026-09-19T11:29:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.056045455508172415,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0078"
+  },
+  {
+   "date": "2026-12-18T12:24:49Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "validation",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0079"
+  },
+  {
+   "date": "2026-12-18T12:24:49Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "test",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0080"
+  },
+  {
+   "date": "2026-12-18T12:24:49Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "stress_fee_x1.5",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0081"
+  },
+  {
+   "date": "2026-12-18T12:24:49Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "stress_fee_x2",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0082"
+  },
+  {
+   "date": "2026-12-18T12:24:50Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "stress_slippage",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0083"
+  },
+  {
+   "date": "2026-12-18T12:24:50Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "stress_latency",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0084"
+  },
+  {
+   "date": "2026-12-18T12:24:50Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "wf_fold_1",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-19T11:19:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04134605301091332,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0085"
+  },
+  {
+   "date": "2026-12-18T12:24:50Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "wf_fold_2",
+   "window": [
+    "2026-10-19T11:20:00Z",
+    "2026-11-18T11:09:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.1327406889600926,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0086"
+  },
+  {
+   "date": "2026-12-18T12:24:50Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "wf_fold_3",
+   "window": [
+    "2026-11-18T11:10:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.17761557933161698,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0087"
+  },
+  {
+   "date": "2026-12-18T12:24:51Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "sensitivity lookback=126",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0088"
+  },
+  {
+   "date": "2026-12-18T12:24:51Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "sensitivity lookback=210",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0089"
+  },
+  {
+   "date": "2026-12-18T12:24:51Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "sensitivity entry_z=1.875",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0090"
+  },
+  {
+   "date": "2026-12-18T12:24:51Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "sensitivity entry_z=3.125",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0091"
+  },
+  {
+   "date": "2026-12-18T12:24:51Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "sensitivity exit_z=0.375",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0092"
+  },
+  {
+   "date": "2026-12-18T12:24:51Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "sensitivity exit_z=0.625",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0093"
+  },
+  {
+   "date": "2026-12-18T12:24:52Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "sensitivity stop_z=3.75",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0094"
+  },
+  {
+   "date": "2026-12-18T12:24:52Z",
+   "experiment_id": "EXP-0005",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@baseline",
+   "role": "sensitivity stop_z=6.25",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0095"
+  },
+  {
+   "date": "2026-12-18T12:24:52Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "train",
+   "window": [
+    "2026-06-21T12:00:00Z",
+    "2026-09-19T11:29:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.056045455508172415,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0096"
+  },
+  {
+   "date": "2026-12-18T12:24:52Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "validation",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0097"
+  },
+  {
+   "date": "2026-12-18T12:24:53Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "test",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0098"
+  },
+  {
+   "date": "2026-12-18T12:24:53Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "stress_fee_x1.5",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0099"
+  },
+  {
+   "date": "2026-12-18T12:24:53Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "stress_fee_x2",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0100"
+  },
+  {
+   "date": "2026-12-18T12:24:54Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "stress_slippage",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0101"
+  },
+  {
+   "date": "2026-12-18T12:24:54Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "stress_latency",
+   "window": [
+    "2026-10-25T11:18:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.24933669791480373,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0102"
+  },
+  {
+   "date": "2026-12-18T12:24:54Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "wf_fold_1",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-19T11:19:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04134605301091332,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0103"
+  },
+  {
+   "date": "2026-12-18T12:24:54Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "wf_fold_2",
+   "window": [
+    "2026-10-19T11:20:00Z",
+    "2026-11-18T11:09:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.1327406889600926,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0104"
+  },
+  {
+   "date": "2026-12-18T12:24:54Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "wf_fold_3",
+   "window": [
+    "2026-11-18T11:10:00Z",
+    "2026-12-18T11:00:00Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.17761557933161698,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0105"
+  },
+  {
+   "date": "2026-12-18T12:24:54Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "sensitivity lookback=126",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0106"
+  },
+  {
+   "date": "2026-12-18T12:24:55Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "sensitivity lookback=210",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0107"
+  },
+  {
+   "date": "2026-12-18T12:24:55Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "sensitivity entry_z=1.875",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0108"
+  },
+  {
+   "date": "2026-12-18T12:24:55Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "sensitivity entry_z=3.125",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0109"
+  },
+  {
+   "date": "2026-12-18T12:24:55Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "sensitivity exit_z=0.375",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0110"
+  },
+  {
+   "date": "2026-12-18T12:24:55Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "sensitivity exit_z=0.625",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0111"
+  },
+  {
+   "date": "2026-12-18T12:24:55Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "sensitivity stop_z=3.75",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0112"
+  },
+  {
+   "date": "2026-12-18T12:24:56Z",
+   "experiment_id": "EXP-0006",
+   "strategy": "xstat",
+   "family": "xstat",
+   "version": "xstat@v1",
+   "role": "sensitivity stop_z=6.25",
+   "window": [
+    "2026-09-19T11:30:00Z",
+    "2026-10-25T11:17:59Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.04372662901526314,
+   "status": "ok",
+   "data_provenance": {
+    "historical_exchange": 2
+   },
+   "id": "BT-0113"
+  }
+ ]
 }
