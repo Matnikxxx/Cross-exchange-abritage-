@@ -1,0 +1,2083 @@
+{
+ "generated": "2026-12-18T12:06:36Z",
+ "ws_seconds": 20.0,
+ "runtime_s": 46.6,
+ "disabled": [
+  "bybit",
+  "whitebit",
+  "bingx",
+  "poloniex",
+  "lbank"
+ ],
+ "exchanges": {
+  "binance": {
+   "exchange": "binance",
+   "steps": {
+    "health": {
+     "ok": false,
+     "category": "restricted",
+     "latency_ms": 212,
+     "detail": "restricted: ExchangeNotAvailable on fetchTime: binance GET https://api.binance.com/api/v3/time 451  {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please c"
+    },
+    "markets": {
+     "ok": false,
+     "category": "restricted",
+     "latency_ms": 4,
+     "detail": "restricted: ExchangeNotAvailable on load_markets: binance GET https://api.binance.com/api/v3/exchangeInfo 451  {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. "
+    }
+   },
+   "status": "restricted",
+   "spot_pairs": null,
+   "total_markets": null,
+   "test_symbols": [],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 50,
+   "ws": {
+    "ok": false,
+    "status": "skipped",
+    "detail": "REST status restricted"
+   }
+  },
+  "binanceus": {
+   "exchange": "binanceus",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 555,
+     "detail": {
+      "ok": true,
+      "source": "fetch_time",
+      "latency_ms": 555,
+      "server_time_ms": 1797595549931,
+      "clock_offset_ms": 200
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 403,
+     "detail": {
+      "spot": 262,
+      "total": 633
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 16,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 157,
+     "detail": {
+      "bid": 44557.37,
+      "ask": 44557.71,
+      "last": 44561.67,
+      "spread_bps": 0.07630611950312766,
+      "exchange_ts_ms": 1797595548961
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 1096,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 217,
+     "detail": {
+      "bid": 44547.23,
+      "ask": 44552.55,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 181,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": null,
+      "nonce": 3631369579
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 157,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 325,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 158,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 262,
+   "total_markets": 633,
+   "test_symbols": [
+    "BTC/USDT",
+    "BTC/USD"
+   ],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 50,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 371,
+   "precision_sample": {
+    "symbol": "BTC/USDT",
+    "price_precision": 0.01,
+    "amount_precision": 1e-05,
+    "precision_mode": 4,
+    "min_amount": 1e-05,
+    "min_cost": 1.0,
+    "taker": 0.001,
+    "maker": 0.001
+   },
+   "timeframes": [
+    "12h",
+    "15m",
+    "1M",
+    "1d",
+    "1h",
+    "1m",
+    "1s",
+    "1w",
+    "2h",
+    "30m",
+    "3d",
+    "3m",
+    "4h",
+    "5m",
+    "6h",
+    "8h"
+   ],
+   "latency_ms": {
+    "health": 555,
+    "markets": 403,
+    "timeframes": 0,
+    "ticker": 157,
+    "tickers_bulk": 1096,
+    "best_bid_ask": 217,
+    "order_book": 181,
+    "order_book_depth": 157,
+    "trades": 325,
+    "ohlcv": 158
+   },
+   "retries_used": 0,
+   "calls": 10,
+   "ws": {
+    "exchange": "binanceus",
+    "ok": true,
+    "status": "connected",
+    "connects": 1,
+    "messages": 331,
+    "snapshots": 2,
+    "book_updates": 175,
+    "bba_updates": 152,
+    "first_book_s": 2.8003132343292236,
+    "latency_median_ms": 80,
+    "latency_p95_ms": 80,
+    "symbols_with_book": [
+     "BTC/USD",
+     "BTC/USDT"
+    ],
+    "errors": [],
+    "ws_vs_rest_mid_ok": true
+   }
+  },
+  "okx": {
+   "exchange": "okx",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 219,
+     "detail": {
+      "ok": true,
+      "source": "fetch_time",
+      "latency_ms": 220,
+      "server_time_ms": 1797595549598,
+      "clock_offset_ms": 29
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 1738,
+     "detail": {
+      "spot": 1256,
+      "total": 4900
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 14,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 175,
+     "detail": {
+      "bid": 44553.1,
+      "ask": 44553.2,
+      "last": 44554.4,
+      "spread_bps": 0.022445127274767596,
+      "exchange_ts_ms": 1797595550970
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 455,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 182,
+     "detail": {
+      "bid": 44553.1,
+      "ask": 44553.2,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 201,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": 1797595552358,
+      "nonce": null
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 197,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 397,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 173,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 1256,
+   "total_markets": 4900,
+   "test_symbols": [
+    "BTC/USDT",
+    "ETH/USDT"
+   ],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 110,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 1,
+   "precision_sample": {
+    "symbol": "BTC/USDT",
+    "price_precision": 0.1,
+    "amount_precision": 1e-08,
+    "precision_mode": 4,
+    "min_amount": 1e-05,
+    "min_cost": null,
+    "taker": 0.0015,
+    "maker": 0.001
+   },
+   "timeframes": [
+    "12h",
+    "15m",
+    "1M",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "2h",
+    "30m",
+    "3M",
+    "3m",
+    "4h",
+    "5m",
+    "6h"
+   ],
+   "latency_ms": {
+    "health": 219,
+    "markets": 1738,
+    "timeframes": 0,
+    "ticker": 175,
+    "tickers_bulk": 455,
+    "best_bid_ask": 182,
+    "order_book": 201,
+    "order_book_depth": 197,
+    "trades": 397,
+    "ohlcv": 173
+   },
+   "retries_used": 0,
+   "calls": 10,
+   "ws": {
+    "exchange": "okx",
+    "ok": true,
+    "status": "connected",
+    "connects": 1,
+    "messages": 355,
+    "book_updates": 352,
+    "first_book_s": 1.9473719596862793,
+    "latency_median_ms": 92.0,
+    "latency_p95_ms": 94,
+    "symbols_with_book": [
+     "BTC/USDT",
+     "ETH/USDT"
+    ],
+    "errors": [],
+    "ws_vs_rest_mid_ok": true
+   }
+  },
+  "kraken": {
+   "exchange": "kraken",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 138,
+     "detail": {
+      "ok": true,
+      "source": "fetch_time",
+      "latency_ms": 137,
+      "server_time_ms": 1797595549000,
+      "clock_offset_ms": -530
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 1969,
+     "detail": {
+      "spot": 1340,
+      "total": 1440
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 9,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 909,
+     "detail": {
+      "bid": 44499.9,
+      "ask": 44500.0,
+      "last": 44500.0,
+      "spread_bps": 0.02247196061082043,
+      "exchange_ts_ms": null
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 1068,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 1053,
+     "detail": {
+      "bid": 44499.9,
+      "ask": 44500.0,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 1083,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": null,
+      "nonce": null
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 1334,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 2279,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 1206,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 1340,
+   "total_markets": 1440,
+   "test_symbols": [
+    "BTC/USD",
+    "BTC/USDT"
+   ],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 1000,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 100,
+   "precision_sample": {
+    "symbol": "BTC/USD",
+    "price_precision": 0.1,
+    "amount_precision": 1e-08,
+    "precision_mode": 4,
+    "min_amount": 6e-05,
+    "min_cost": 0.5,
+    "taker": 0.0026,
+    "maker": 0.0016
+   },
+   "timeframes": [
+    "15m",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "2w",
+    "30m",
+    "4h",
+    "5m"
+   ],
+   "latency_ms": {
+    "health": 138,
+    "markets": 1969,
+    "timeframes": 0,
+    "ticker": 909,
+    "tickers_bulk": 1068,
+    "best_bid_ask": 1053,
+    "order_book": 1083,
+    "order_book_depth": 1334,
+    "trades": 2279,
+    "ohlcv": 1206
+   },
+   "retries_used": 0,
+   "calls": 10,
+   "ws": {
+    "exchange": "kraken",
+    "ok": true,
+    "status": "connected",
+    "connects": 1,
+    "messages": 4515,
+    "checksum_ok": 4493,
+    "book_updates": 4493,
+    "first_book_s": 0.8262333869934082,
+    "latency_median_ms": 65.0,
+    "latency_p95_ms": 112,
+    "symbols_with_book": [
+     "BTC/USD",
+     "BTC/USDT"
+    ],
+    "errors": [],
+    "ws_vs_rest_mid_ok": true
+   }
+  },
+  "coinbase": {
+   "exchange": "coinbase",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 44,
+     "detail": {
+      "ok": true,
+      "source": "fetch_time",
+      "latency_ms": 44,
+      "server_time_ms": 1797595549000,
+      "clock_offset_ms": -486
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 1331,
+     "detail": {
+      "spot": 900,
+      "total": 1065
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 8,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 87,
+     "detail": {
+      "bid": 44502.25,
+      "ask": 44502.26,
+      "last": 44502.26,
+      "spread_bps": 0.002247077395420966,
+      "exchange_ts_ms": 1797595550502
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 131,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 33,
+     "detail": {
+      "bid": 44502.25,
+      "ask": 44502.26,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 137,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": 1797595549831,
+      "nonce": null
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 108,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 214,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 121,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 900,
+   "total_markets": 1065,
+   "test_symbols": [
+    "BTC/USD",
+    "BTC/USDT"
+   ],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 34,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 6,
+   "precision_sample": {
+    "symbol": "BTC/USD",
+    "price_precision": 0.01,
+    "amount_precision": 1e-08,
+    "precision_mode": 4,
+    "min_amount": 1e-08,
+    "min_cost": 1.0,
+    "taker": 0.012,
+    "maker": 0.006
+   },
+   "timeframes": [
+    "15m",
+    "1d",
+    "1h",
+    "1m",
+    "2h",
+    "30m",
+    "5m",
+    "6h"
+   ],
+   "latency_ms": {
+    "health": 44,
+    "markets": 1331,
+    "timeframes": 0,
+    "ticker": 87,
+    "tickers_bulk": 131,
+    "best_bid_ask": 33,
+    "order_book": 137,
+    "order_book_depth": 108,
+    "trades": 214,
+    "ohlcv": 121
+   },
+   "retries_used": 0,
+   "calls": 10,
+   "ws": {
+    "exchange": "coinbase",
+    "ok": true,
+    "status": "connected",
+    "connects": 1,
+    "messages": 714,
+    "book_updates": 692,
+    "first_book_s": 0.2030482292175293,
+    "latency_median_ms": 20.0,
+    "latency_p95_ms": 51,
+    "symbols_with_book": [
+     "BTC/USD",
+     "BTC/USDT"
+    ],
+    "errors": [],
+    "ws_vs_rest_mid_ok": true
+   }
+  },
+  "kucoin": {
+   "exchange": "kucoin",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 217,
+     "detail": {
+      "ok": true,
+      "source": "fetch_time",
+      "latency_ms": 217,
+      "server_time_ms": 1797595549602,
+      "clock_offset_ms": 25
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 2212,
+     "detail": {
+      "spot": 968,
+      "total": 1704
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 14,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 195,
+     "detail": {
+      "bid": 44545.5,
+      "ask": 44546.3,
+      "last": 44545.6,
+      "spread_bps": 0.179591653478558,
+      "exchange_ts_ms": 1797595551935
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 281,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 193,
+     "detail": {
+      "bid": 44545.5,
+      "ask": 44545.6,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 181,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": 1797595552635,
+      "nonce": 42989726439
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 251,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 501,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 192,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 968,
+   "total_markets": 1704,
+   "test_symbols": [
+    "BTC/USDT",
+    "BTC/USDC"
+   ],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 7.5,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 0,
+   "precision_sample": {
+    "symbol": "BTC/USDT",
+    "price_precision": 0.1,
+    "amount_precision": 1e-08,
+    "precision_mode": 4,
+    "min_amount": 1e-05,
+    "min_cost": 0.1,
+    "taker": 0.001,
+    "maker": 0.001
+   },
+   "timeframes": [
+    "12h",
+    "15m",
+    "1M",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "2h",
+    "30m",
+    "3m",
+    "4h",
+    "5m",
+    "6h",
+    "8h"
+   ],
+   "latency_ms": {
+    "health": 217,
+    "markets": 2212,
+    "timeframes": 0,
+    "ticker": 195,
+    "tickers_bulk": 281,
+    "best_bid_ask": 193,
+    "order_book": 181,
+    "order_book_depth": 251,
+    "trades": 501,
+    "ohlcv": 192
+   },
+   "retries_used": 0,
+   "calls": 10,
+   "ws": {
+    "ok": false,
+    "status": "not_tested",
+    "detail": "ws disabled in config"
+   }
+  },
+  "gate": {
+   "exchange": "gate",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 859,
+     "detail": {
+      "ok": true,
+      "source": "fetch_time",
+      "latency_ms": 858,
+      "server_time_ms": 1797595550448,
+      "clock_offset_ms": 349
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 6362,
+     "detail": {
+      "spot": 2117,
+      "total": 6335
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 12,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 225,
+     "detail": {
+      "bid": 44549.3,
+      "ask": 44549.4,
+      "last": 44557.5,
+      "spread_bps": 0.02244704181626755,
+      "exchange_ts_ms": null
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 298,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 162,
+     "detail": {
+      "bid": 44549.3,
+      "ask": 44549.4,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 166,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": 1797595557317,
+      "nonce": 43029345198
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 172,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 384,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 225,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 2117,
+   "total_markets": 6335,
+   "test_symbols": [
+    "BTC/USDT",
+    "BTC/USD"
+   ],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 50,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 2,
+   "precision_sample": {
+    "symbol": "BTC/USDT",
+    "price_precision": 0.1,
+    "amount_precision": 1e-06,
+    "precision_mode": 4,
+    "min_amount": 1e-06,
+    "min_cost": 3.0,
+    "taker": 0.002,
+    "maker": 0.002
+   },
+   "timeframes": [
+    "10s",
+    "15m",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "2h",
+    "30m",
+    "4h",
+    "5m",
+    "7d",
+    "8h"
+   ],
+   "latency_ms": {
+    "health": 859,
+    "markets": 6362,
+    "timeframes": 0,
+    "ticker": 225,
+    "tickers_bulk": 298,
+    "best_bid_ask": 162,
+    "order_book": 166,
+    "order_book_depth": 172,
+    "trades": 384,
+    "ohlcv": 225
+   },
+   "retries_used": 0,
+   "calls": 10,
+   "ws": {
+    "ok": false,
+    "status": "not_tested",
+    "detail": "ws disabled in config"
+   }
+  },
+  "bitget": {
+   "exchange": "bitget",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 583,
+     "detail": {
+      "ok": true,
+      "source": "fetch_time",
+      "latency_ms": 583,
+      "server_time_ms": 1797595552175,
+      "clock_offset_ms": 205
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 3843,
+     "detail": {
+      "spot": 3648,
+      "total": 4632
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 14,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 189,
+     "detail": {
+      "bid": 44552.73,
+      "ask": 44552.74,
+      "last": 44552.74,
+      "spread_bps": 0.0022445313664867022,
+      "exchange_ts_ms": 1797595555293
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 895,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 193,
+     "detail": {
+      "bid": 44554.22,
+      "ask": 44554.23,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 189,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": 1797595557423,
+      "nonce": null
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 186,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 400,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 179,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 3648,
+   "total_markets": 4632,
+   "test_symbols": [
+    "BTC/USDT",
+    "BTC/USDC"
+   ],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 50,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 6,
+   "precision_sample": {
+    "symbol": "BTC/USDT",
+    "price_precision": 0.01,
+    "amount_precision": 1e-06,
+    "precision_mode": 4,
+    "min_amount": 0.0,
+    "min_cost": 1.0,
+    "taker": 0.002,
+    "maker": 0.002
+   },
+   "timeframes": [
+    "12h",
+    "15m",
+    "1M",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "2h",
+    "30m",
+    "3d",
+    "3m",
+    "4h",
+    "5m",
+    "6h"
+   ],
+   "latency_ms": {
+    "health": 583,
+    "markets": 3843,
+    "timeframes": 0,
+    "ticker": 189,
+    "tickers_bulk": 895,
+    "best_bid_ask": 193,
+    "order_book": 189,
+    "order_book_depth": 186,
+    "trades": 400,
+    "ohlcv": 179
+   },
+   "retries_used": 0,
+   "calls": 10,
+   "ws": {
+    "ok": false,
+    "status": "not_tested",
+    "detail": "ws disabled in config"
+   }
+  },
+  "bitstamp": {
+   "exchange": "bitstamp",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 414,
+     "detail": {
+      "ok": true,
+      "source": "load_markets",
+      "latency_ms": 414.28967800000294,
+      "server_time_ms": null,
+      "clock_offset_ms": null
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 3,
+     "detail": {
+      "spot": 252,
+      "total": 278
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 12,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 315,
+     "detail": {
+      "bid": 44495.9,
+      "ask": 44495.91,
+      "last": 44500.81,
+      "spread_bps": 0.0022473980753366643,
+      "exchange_ts_ms": 1797595551000
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 54,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 34,
+     "detail": {
+      "bid": 44495.9,
+      "ask": 44495.91,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 80,
+     "detail": {
+      "bids": 1337,
+      "asks": 5045,
+      "exchange_ts_ms": 1797595552709,
+      "nonce": 1797595552709286
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 82,
+     "detail": {
+      "levels": 1337
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 176,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 164,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 252,
+   "total_markets": 278,
+   "test_symbols": [
+    "BTC/USD",
+    "BTC/EUR"
+   ],
+   "declared": {
+    "fetchTime": false,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 75,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 2,
+   "precision_sample": {
+    "symbol": "BTC/USD",
+    "price_precision": 0.01,
+    "amount_precision": 1e-08,
+    "precision_mode": 4,
+    "min_amount": null,
+    "min_cost": 10.0,
+    "taker": 0.004,
+    "maker": 0.004
+   },
+   "timeframes": [
+    "12h",
+    "15m",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "2h",
+    "30m",
+    "3m",
+    "4h",
+    "5m",
+    "6h"
+   ],
+   "latency_ms": {
+    "health": 414,
+    "markets": 3,
+    "timeframes": 0,
+    "ticker": 315,
+    "tickers_bulk": 54,
+    "best_bid_ask": 34,
+    "order_book": 80,
+    "order_book_depth": 82,
+    "trades": 176,
+    "ohlcv": 164
+   },
+   "retries_used": 0,
+   "calls": 9,
+   "ws": {
+    "ok": false,
+    "status": "not_tested",
+    "detail": "ws disabled in config"
+   }
+  },
+  "mexc": {
+   "exchange": "mexc",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 345,
+     "detail": {
+      "ok": true,
+      "source": "fetch_time",
+      "latency_ms": 345,
+      "server_time_ms": 1797595553474,
+      "clock_offset_ms": 90
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 2956,
+     "detail": {
+      "spot": 1499,
+      "total": 2743
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 10,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 332,
+     "detail": {
+      "bid": 44551.52,
+      "ask": 44551.53,
+      "last": 44560.74,
+      "spread_bps": 0.0022445923286202735,
+      "exchange_ts_ms": 1797595556334
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 1146,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 1577,
+     "detail": {
+      "bid": 44551.52,
+      "ask": 44551.53,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 163,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": 1797595559393,
+      "nonce": 89813757969
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 177,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 333,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 193,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 1499,
+   "total_markets": 2743,
+   "test_symbols": [
+    "BTC/USDT",
+    "BTC/USDC"
+   ],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 50,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 58,
+   "precision_sample": {
+    "symbol": "BTC/USDT",
+    "price_precision": 0.01,
+    "amount_precision": 1e-08,
+    "precision_mode": 4,
+    "min_amount": 1e-06,
+    "min_cost": 1.0,
+    "taker": 0.0005,
+    "maker": 0.0
+   },
+   "timeframes": [
+    "15m",
+    "1M",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "30m",
+    "4h",
+    "5m",
+    "8h"
+   ],
+   "latency_ms": {
+    "health": 345,
+    "markets": 2956,
+    "timeframes": 0,
+    "ticker": 332,
+    "tickers_bulk": 1146,
+    "best_bid_ask": 1577,
+    "order_book": 163,
+    "order_book_depth": 177,
+    "trades": 333,
+    "ohlcv": 193
+   },
+   "retries_used": 0,
+   "calls": 10,
+   "ws": {
+    "ok": false,
+    "status": "not_tested",
+    "detail": "ws disabled in config"
+   }
+  },
+  "htx": {
+   "exchange": "htx",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 281,
+     "detail": {
+      "ok": true,
+      "source": "fetch_time",
+      "latency_ms": 281,
+      "server_time_ms": 1797595553904,
+      "clock_offset_ms": 63
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 2965,
+     "detail": {
+      "spot": 632,
+      "total": 2668
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 10,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 191,
+     "detail": {
+      "bid": 44560.76,
+      "ask": 44562.51,
+      "last": 44561.62,
+      "spread_bps": 0.3927222067128119,
+      "exchange_ts_ms": 1797595557035
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 89,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 177,
+     "detail": {
+      "bid": 44560.76,
+      "ask": 44562.51,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 158,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": 1797595556134,
+      "nonce": 196695828247
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 159,
+     "detail": {
+      "levels": 150
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 325,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 161,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 632,
+   "total_markets": 2668,
+   "test_symbols": [
+    "BTC/USDT",
+    "BTC/USDC"
+   ],
+   "declared": {
+    "fetchTime": true,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 100,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 1577,
+   "precision_sample": {
+    "symbol": "BTC/USDT",
+    "price_precision": 0.01,
+    "amount_precision": 1e-06,
+    "precision_mode": 4,
+    "min_amount": 1e-05,
+    "min_cost": 1.0,
+    "taker": 0.002,
+    "maker": 0.002
+   },
+   "timeframes": [
+    "15m",
+    "1M",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "1y",
+    "30m",
+    "4h",
+    "5m"
+   ],
+   "latency_ms": {
+    "health": 281,
+    "markets": 2965,
+    "timeframes": 0,
+    "ticker": 191,
+    "tickers_bulk": 89,
+    "best_bid_ask": 177,
+    "order_book": 158,
+    "order_book_depth": 159,
+    "trades": 325,
+    "ohlcv": 161
+   },
+   "retries_used": 0,
+   "calls": 11,
+   "ws": {
+    "ok": false,
+    "status": "not_tested",
+    "detail": "ws disabled in config"
+   }
+  },
+  "cryptocom": {
+   "exchange": "cryptocom",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 454,
+     "detail": {
+      "ok": true,
+      "source": "load_markets",
+      "latency_ms": 453.6724519999922,
+      "server_time_ms": null,
+      "clock_offset_ms": null
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 110,
+     "detail": {
+      "spot": 520,
+      "total": 937
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 12,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 179,
+     "detail": {
+      "bid": 44549.07,
+      "ask": 44549.08,
+      "last": 44554.0,
+      "spread_bps": 0.002244715771179346,
+      "exchange_ts_ms": 1797595554130
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 182,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 289,
+     "detail": {
+      "bid": 44549.07,
+      "ask": 44549.08,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 196,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": 1797595555334,
+      "nonce": null
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 191,
+     "detail": {
+      "levels": 50
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 429,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 200,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 520,
+   "total_markets": 937,
+   "test_symbols": [
+    "BTC/USDT",
+    "BTC/USD"
+   ],
+   "declared": {
+    "fetchTime": false,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 10,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 0,
+   "precision_sample": {
+    "symbol": "BTC/USDT",
+    "price_precision": 0.01,
+    "amount_precision": 1e-05,
+    "precision_mode": 4,
+    "min_amount": null,
+    "min_cost": null,
+    "taker": 0.005,
+    "maker": 0.0025
+   },
+   "timeframes": [
+    "12h",
+    "15m",
+    "1M",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "2w",
+    "30m",
+    "4h",
+    "5m",
+    "6h"
+   ],
+   "latency_ms": {
+    "health": 454,
+    "markets": 110,
+    "timeframes": 0,
+    "ticker": 179,
+    "tickers_bulk": 182,
+    "best_bid_ask": 289,
+    "order_book": 196,
+    "order_book_depth": 191,
+    "trades": 429,
+    "ohlcv": 200
+   },
+   "retries_used": 0,
+   "calls": 9,
+   "ws": {
+    "ok": false,
+    "status": "not_tested",
+    "detail": "ws disabled in config"
+   }
+  },
+  "gemini": {
+   "exchange": "gemini",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 861,
+     "detail": {
+      "ok": true,
+      "source": "load_markets",
+      "latency_ms": 861.45578,
+      "server_time_ms": null,
+      "clock_offset_ms": null
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 3,
+     "detail": {
+      "spot": 0,
+      "total": 346
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 7,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 345,
+     "detail": {
+      "bid": 44494.28,
+      "ask": 44511.68,
+      "last": 44504.0,
+      "spread_bps": 3.9106150273701377,
+      "exchange_ts_ms": 1797595500000
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 519,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 482,
+     "detail": {
+      "bid": 44494.28,
+      "ask": 44512.1,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 498,
+     "detail": {
+      "bids": 20,
+      "asks": 20,
+      "exchange_ts_ms": null,
+      "nonce": null
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 501,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 998,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 518,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797523200000,
+      "last_ts_ms": 1797591600000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 0,
+   "total_markets": 346,
+   "test_symbols": [
+    "BTC/USD"
+   ],
+   "declared": {
+    "fetchTime": false,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 100,
+   "spot_pairs_unknown_status": 333,
+   "spot_pairs_inactive": 0,
+   "precision_sample": {
+    "symbol": "BTC/USD",
+    "price_precision": 0.01,
+    "amount_precision": 1e-08,
+    "precision_mode": 4,
+    "min_amount": 1e-05,
+    "min_cost": null,
+    "taker": 0.004,
+    "maker": 0.002
+   },
+   "timeframes": [
+    "15m",
+    "1d",
+    "1h",
+    "1m",
+    "30m",
+    "5m",
+    "6h"
+   ],
+   "latency_ms": {
+    "health": 861,
+    "markets": 3,
+    "timeframes": 0,
+    "ticker": 345,
+    "tickers_bulk": 519,
+    "best_bid_ask": 482,
+    "order_book": 498,
+    "order_book_depth": 501,
+    "trades": 998,
+    "ohlcv": 518
+   },
+   "retries_used": 0,
+   "calls": 9,
+   "ws": {
+    "ok": false,
+    "status": "not_tested",
+    "detail": "ws disabled in config"
+   }
+  },
+  "bitfinex": {
+   "exchange": "bitfinex",
+   "steps": {
+    "health": {
+     "ok": true,
+     "latency_ms": 698,
+     "detail": {
+      "ok": true,
+      "source": "load_markets",
+      "latency_ms": 698.3953390000011,
+      "server_time_ms": null,
+      "clock_offset_ms": null
+     }
+    },
+    "markets": {
+     "ok": true,
+     "latency_ms": 3,
+     "detail": {
+      "spot": 196,
+      "total": 290
+     }
+    },
+    "timeframes": {
+     "ok": true,
+     "latency_ms": 0,
+     "detail": {
+      "n": 13,
+      "has_cfg_tf": true
+     }
+    },
+    "ticker": {
+     "ok": true,
+     "latency_ms": 662,
+     "detail": {
+      "bid": 44545.0,
+      "ask": 44565.0,
+      "last": 44564.0,
+      "spread_bps": 4.489841733078909,
+      "exchange_ts_ms": null
+     }
+    },
+    "tickers_bulk": {
+     "ok": true,
+     "latency_ms": 782,
+     "detail": {
+      "n": 1
+     }
+    },
+    "best_bid_ask": {
+     "ok": true,
+     "latency_ms": 567,
+     "detail": {
+      "bid": 44545.0,
+      "ask": 44565.0,
+      "source": "ticker"
+     }
+    },
+    "order_book": {
+     "ok": true,
+     "latency_ms": 608,
+     "detail": {
+      "bids": 25,
+      "asks": 25,
+      "exchange_ts_ms": null,
+      "nonce": null
+     }
+    },
+    "order_book_depth": {
+     "ok": true,
+     "latency_ms": 240,
+     "detail": {
+      "levels": 100
+     }
+    },
+    "trades": {
+     "ok": true,
+     "latency_ms": 1253,
+     "detail": {
+      "n": 20
+     }
+    },
+    "ohlcv": {
+     "ok": true,
+     "latency_ms": 784,
+     "detail": {
+      "n": 20,
+      "first_ts_ms": 1797526800000,
+      "last_ts_ms": 1797595200000
+     }
+    }
+   },
+   "status": "connected",
+   "spot_pairs": 196,
+   "total_markets": 290,
+   "test_symbols": [
+    "BTC/USDT",
+    "BTC/USD"
+   ],
+   "declared": {
+    "fetchTime": false,
+    "fetchTicker": true,
+    "fetchTickers": true,
+    "fetchOrderBook": true,
+    "fetchTrades": true,
+    "fetchOHLCV": true
+   },
+   "rate_limit_ms": 250,
+   "spot_pairs_unknown_status": 0,
+   "spot_pairs_inactive": 0,
+   "precision_sample": {
+    "symbol": "BTC/USDT",
+    "price_precision": 5.0,
+    "amount_precision": 8.0,
+    "precision_mode": 3,
+    "min_amount": 4e-05,
+    "min_cost": null,
+    "taker": 0.0,
+    "maker": 0.0
+   },
+   "timeframes": [
+    "12h",
+    "15m",
+    "1M",
+    "1d",
+    "1h",
+    "1m",
+    "1w",
+    "2w",
+    "30m",
+    "3h",
+    "4h",
+    "5m",
+    "6h"
+   ],
+   "latency_ms": {
+    "health": 698,
+    "markets": 3,
+    "timeframes": 0,
+    "ticker": 662,
+    "tickers_bulk": 782,
+    "best_bid_ask": 567,
+    "order_book": 608,
+    "order_book_depth": 240,
+    "trades": 1253,
+    "ohlcv": 784
+   },
+   "retries_used": 0,
+   "calls": 10,
+   "ws": {
+    "ok": false,
+    "status": "not_tested",
+    "detail": "ws disabled in config"
+   }
+  }
+ }
+}
