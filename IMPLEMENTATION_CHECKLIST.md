@@ -76,6 +76,7 @@ A file existing is never counted as done.
 | Item | Status | Where |
 |---|---|---|
 | Paper only; no order path exists | done | test `test_no_live_trading_code_paths` |
+| Risk limits on strategy PnL, inventory exposure tracked separately | verified (backtests 50366949316 and 50366958266; cycles 50367585729 and 50368162332) | `risk/manager.py`, `Portfolio.strategy_equity` |
 | Risk controls and emergency stop | verified (emergency stop: runs 50365161619, 50365350520 and 50365566324) | `risk/`, `paper.engine --emergency-stop` |
 | Paper vs backtest comparison | done (ingest of the real paper session: see `docs/TEST_REPORT.md`) | `learning.analyze.paper` via ingest |
 

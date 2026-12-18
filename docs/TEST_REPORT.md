@@ -164,6 +164,25 @@ The backtests were run again on Actions after the risk change.
 - **xarb.** The daily-loss halt no longer blocks trading. The one trade that executed lost money after slippage. 2 valid opportunities were found in 9,071,480 evaluations.
 - **xstat.** It still makes no trades: costs exceed the expected reversion. Its −24 % comes entirely from holding BTC inventory for a year, and it is now reported as inventory exposure, not strategy loss.
 
+### Research cycles under evaluation model 2 (runs 50367585729 and 50368162332)
+
+Baselines were measured again under the new risk basis. The old records are kept.
+
+| Baseline | Model 1 (equity basis) | Model 2 (strategy basis) |
+|---|---|---|
+| perp_basis (EXP-0001 → EXP-0013) | 3/8 gates, maxDD 0 | identical. No inventory, so nothing changes. |
+| perp_cross (EXP-0003 → EXP-0015) | 3/8, maxDD 0 | identical |
+| xstat (EXP-0005 → EXP-0017) | 2/8, maxDD −24.9 %, risk_halt finding | **3/8**: the risk gate now passes, the risk_halt finding is gone, and only `no_trades` remains |
+| xarb_prefunded (EXP-0008 → EXP-0019) | 4/8, maxDD −3.17 %, risk_halt finding (FAIL-0007, earlier run) | 4/8, strategy maxDD −0.38 % (equity −3.17 % reported alongside), no risk_halt finding |
+
+- **xarb_prefunded still fails** fee_slippage, out_of_sample, walk_forward and baseline_comparison. Its single test trade lost 0.0067 after costs: positive gross, but costs were larger (FAIL-0058).
+- **Remaining findings** (FAIL-0054 to FAIL-0058):
+  - unverified binance fee
+  - stale books (179,320 of 3,202,962 evaluations)
+  - insufficient liquidity (21,336)
+  - inventory-limited evaluations (7,406)
+- **Repeated experiments** (EXP-0014, EXP-0016, EXP-0018, EXP-0020 and EXP-0021) re-run earlier parameter changes under model 2. All are inconclusive, with too few trades.
+
 ## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
