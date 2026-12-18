@@ -1,0 +1,94 @@
+name: 7. Scanner - start
+
+# Manual only. Bounded live scan of PUBLIC order books (spot strategies A/B) and perpetual funding/basis (C/D).
+# Nothing is traded. Runs for `minutes` (max 340), then saves results and stops; stop it early with "8. Scanner - stop"
+# (cancels this run; partial results are still saved by the final step). Recorded books go into the cached market DB
+# so later backtests can use them.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Runtime in minutes (1-340)"
+        type: string
+        default: "20"
+      every_s:
+        description: "Seconds between scans (>= 2)"
+        type: string
+        default: "10"
+      exchanges:
+        description: "Spot exchanges (empty = scanner.exchanges)"
+        type: string
+        default: ""
+      assets:
+        description: "Assets (empty = scanner.assets)"
+        type: string
+        default: ""
+      perp_exchanges:
+        description: "Perpetual exchanges for the funding/basis snapshot (empty = scanner.perp_exchanges; 'none' = skip)"
+        type: string
+        default: ""
+      record_books:
+        description: "Record scanned order books into the market database"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-db            # the scan writes recorded books into the cached database
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: scripts/results_branch.sh pull
+      - run: python -m reporting.results scan running run_id=${{ github.run_id }}
+      - name: Restore market database
+        uses: actions/cache/restore@v4
+        with:
+          path: data/market.sqlite
+          key: market-db-${{ github.run_id }}
+          restore-keys: market-db-
+      - name: Scan (bounded)
+        env:
+          MINUTES: ${{ inputs.minutes }}
+          EVERY: ${{ inputs.every_s }}
+          EXCHANGES: ${{ inputs.exchanges }}
+          ASSETS: ${{ inputs.assets }}
+          PERP: ${{ inputs.perp_exchanges }}
+          RECORD: ${{ inputs.record_books }}
+        run: |
+          set -- --minutes "$MINUTES" --every "$EVERY"
+          [ -n "$EXCHANGES" ] && set -- "$@" --exchanges "$EXCHANGES"
+          [ -n "$ASSETS" ] && set -- "$@" --assets "$ASSETS"
+          [ "$PERP" = "none" ] && set -- "$@" --perp-exchanges ""
+          [ -n "$PERP" ] && [ "$PERP" != "none" ] && set -- "$@" --perp-exchanges "$PERP"
+          [ "$RECORD" != "true" ] && set -- "$@" --no-record
+          python -m scanner.live "$@"
+      - name: Save market database
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/market.sqlite
+          key: market-db-${{ github.run_id }}
+      - name: Record status and persist results
+        if: always()
+        run: |
+          python -m reporting.results scan ${{ job.status == 'success' && 'completed' || (job.status == 'cancelled' && 'cancelled' || 'failed') }} run_id=${{ github.run_id }}
+          scripts/results_branch.sh push "scan run ${{ github.run_id }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scan-results
+          path: results/scan
+          retention-days: 30
+          if-no-files-found: ignore

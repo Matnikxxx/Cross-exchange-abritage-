@@ -6,7 +6,7 @@ on:
     inputs:
       strategy:
         type: choice
-        options: [statarb, xarb]
+        options: [statarb, xarb, perp_basis, perp_cross, xstat, latency]
         default: statarb
       exchange:
         description: "statarb exchange"
@@ -19,8 +19,12 @@ on:
       timeframe:
         type: string
         default: "1h"
+      exchanges:
+        description: "perp_basis / perp_cross / xstat exchanges (empty = research_universe)"
+        type: string
+        default: ""
       assets:
-        description: "xarb assets, e.g. BTC,ETH (empty = all recorded)"
+        description: "xarb / perp / xstat / latency assets, e.g. BTC,ETH (empty = all recorded / research_universe)"
         type: string
         default: ""
       start:
@@ -86,8 +90,26 @@ jobs:
           SLIP: ${{ inputs.slippage_bps }}
           PARAMS: ${{ inputs.params }}
           SETS: ${{ inputs.set }}
+          EXCHANGES: ${{ inputs.exchanges }}
         run: |
           test -f data/market.sqlite || { echo "No market database in cache: run '2. Historical data collection' first."; exit 1; }
+          if [ "$STRATEGY" = latency ]; then
+            set --
+            [ -n "$ASSETS" ] && set -- "$@" --assets "$ASSETS"
+            [ -n "$START" ] && set -- "$@" --start "$START"
+            [ -n "$END" ] && set -- "$@" --end "$END"
+            python -m latency.analysis "$@"; exit $?
+          fi
+          if [ "$STRATEGY" = perp_basis ] || [ "$STRATEGY" = perp_cross ] || [ "$STRATEGY" = xstat ]; then
+            set -- --strategy "$STRATEGY" --capital "$CAPITAL" --timeframe "$TF" --label "run ${{ github.run_id }}"
+            [ -n "$EXCHANGES" ] && set -- "$@" --exchanges "$EXCHANGES"
+            [ -n "$ASSETS" ] && set -- "$@" --assets "$ASSETS"
+            [ -n "$START" ] && set -- "$@" --start "$START"
+            [ -n "$END" ] && set -- "$@" --end "$END"
+            [ -n "$PARAMS" ] && set -- "$@" --params "$PARAMS"
+            for s in $SETS; do set -- "$@" --set "$s"; done
+            python -m perp.run "$@"; exit $?
+          fi
           set -- --strategy "$STRATEGY" --capital "$CAPITAL" --fee-mult "$FEEM" --label "run ${{ github.run_id }}"
           if [ "$STRATEGY" = statarb ]; then set -- "$@" --exchange "$EXCHANGE" --pair "$PAIR" --timeframe "$TF" --slippage-bps "$SLIP"; fi
           [ -n "$ASSETS" ] && set -- "$@" --assets "$ASSETS"

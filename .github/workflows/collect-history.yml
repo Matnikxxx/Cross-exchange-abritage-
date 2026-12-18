@@ -29,6 +29,22 @@ on:
         description: "Also record live order books for N minutes (0 = skip)"
         type: string
         default: "0"
+      perp_days:
+        description: "Also collect perpetual candles + realised funding for N days (0 = skip)"
+        type: string
+        default: "0"
+      perp_exchanges:
+        description: "Perpetual exchanges (empty = research_universe.perp_exchanges)"
+        type: string
+        default: ""
+      tardis_months:
+        description: "Also download N first-of-month free Tardis order-book days (0 = skip)"
+        type: string
+        default: "0"
+      tardis_exchanges:
+        description: "Tardis exchange ids (empty = module default)"
+        type: string
+        default: ""
       export_parquet:
         description: "Upload a Parquet export of the store as an artifact"
         type: boolean
@@ -75,6 +91,29 @@ jobs:
           [ -n "$TFS" ] && args="$args --timeframes $TFS"
           [ "$PARQUET" = "true" ] && args="$args --parquet"
           python -m marketdata.collect $args
+      - name: Collect perpetual candles and funding
+        if: ${{ inputs.perp_days != '0' && inputs.perp_days != '' }}
+        env:
+          DAYS: ${{ inputs.perp_days }}
+          EXCHANGES: ${{ inputs.perp_exchanges }}
+          ASSETS: ${{ inputs.assets }}
+          MAXREQ: ${{ inputs.max_requests }}
+        run: |
+          set -- --days "$DAYS" --max-requests "$MAXREQ" --out results/history
+          [ -n "$EXCHANGES" ] && set -- "$@" --exchanges "$EXCHANGES"
+          [ -n "$ASSETS" ] && set -- "$@" --assets "$ASSETS"
+          python -m marketdata.perp "$@"
+      - name: Download historical order books (Tardis free days)
+        if: ${{ inputs.tardis_months != '0' && inputs.tardis_months != '' }}
+        env:
+          MONTHS: ${{ inputs.tardis_months }}
+          EXCHANGES: ${{ inputs.tardis_exchanges }}
+          ASSETS: ${{ inputs.assets }}
+        run: |
+          set -- --months "$MONTHS" --out results/history
+          [ -n "$EXCHANGES" ] && set -- "$@" --exchanges "$EXCHANGES"
+          [ -n "$ASSETS" ] && set -- "$@" --assets "$ASSETS"
+          python -m marketdata.tardis "$@"
       - name: Record order books
         if: ${{ inputs.record_books_minutes != '0' && inputs.record_books_minutes != '' }}
         env:

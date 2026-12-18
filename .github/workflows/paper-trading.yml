@@ -34,6 +34,10 @@ on:
         description: "Discard saved paper accounts and start fresh"
         type: boolean
         default: false
+      clear_emergency_stop:
+        description: "Clear a persistent emergency stop set by '9. Paper trading - stop'"
+        type: boolean
+        default: false
       set:
         description: "Config overrides key=value, space separated (e.g. risk.max_drawdown_pct=0.1)"
         type: string
@@ -69,12 +73,14 @@ jobs:
           ALLOW: ${{ inputs.allow_unvalidated }}
           RESET: ${{ inputs.reset }}
           SETS: ${{ inputs.set }}
+          CLEAR: ${{ inputs.clear_emergency_stop }}
         run: |
           set -- --strategies "$STRATS" --minutes "$MINUTES" --capital "$CAPITAL"
           [ -n "$EXCHANGES" ] && set -- "$@" --exchanges "$EXCHANGES"
           [ -n "$ASSETS" ] && set -- "$@" --assets "$ASSETS"
           [ "$ALLOW" = "true" ] && set -- "$@" --allow-unvalidated
           [ "$RESET" = "true" ] && set -- "$@" --reset
+          [ "$CLEAR" = "true" ] && set -- "$@" --clear-emergency-stop
           for s in $SETS; do set -- "$@" --set "$s"; done
           python -m paper.engine "$@"
       - name: Record status and persist results

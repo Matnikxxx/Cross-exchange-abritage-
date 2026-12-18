@@ -1,0 +1,53 @@
+name: 9. Paper trading - stop
+
+# Manual only. Cancels running/queued "5. Paper trading" runs (their final step saves the paper accounts).
+# With emergency_stop, also sets a persistent emergency-stop flag on the results branch: no paper session starts
+# again until a paper run is started with clear_emergency_stop=true.
+on:
+  workflow_dispatch:
+    inputs:
+      emergency_stop:
+        description: "Also set the persistent emergency stop"
+        type: boolean
+        default: false
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: paper-stop
+  cancel-in-progress: false
+
+jobs:
+  stop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Cancel paper runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          n=0
+          for st in in_progress queued; do
+            for id in $(gh api "repos/$REPO/actions/workflows/paper-trading.yml/runs?status=$st&per_page=50" --jq '.workflow_runs[].id'); do
+              gh api -X POST "repos/$REPO/actions/runs/$id/cancel" && n=$((n+1)) && echo "cancelled run $id"
+            done
+          done
+          echo "cancelled $n paper run(s)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/checkout@v4
+        if: ${{ inputs.emergency_stop }}
+      - uses: actions/setup-python@v5
+        if: ${{ inputs.emergency_stop }}
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Set persistent emergency stop
+        if: ${{ inputs.emergency_stop }}
+        run: |
+          pip install -r requirements.txt
+          scripts/results_branch.sh pull
+          python -m paper.engine --emergency-stop
+          python -m reporting.results paper emergency_stop run_id=${{ github.run_id }}
+          scripts/results_branch.sh push "paper emergency stop ${{ github.run_id }}"

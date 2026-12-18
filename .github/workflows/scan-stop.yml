@@ -1,0 +1,27 @@
+name: 8. Scanner - stop
+
+# Manual only. Cancels every queued or running "7. Scanner - start" run. The cancelled run's final step still saves
+# its partial results. Uses only this repository's built-in GITHUB_TOKEN.
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  stop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Cancel scanner runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          n=0
+          for st in in_progress queued; do
+            for id in $(gh api "repos/$REPO/actions/workflows/scan-start.yml/runs?status=$st&per_page=50" --jq '.workflow_runs[].id'); do
+              gh api -X POST "repos/$REPO/actions/runs/$id/cancel" && n=$((n+1)) && echo "cancelled run $id"
+            done
+          done
+          echo "cancelled $n scanner run(s)" | tee -a "$GITHUB_STEP_SUMMARY"

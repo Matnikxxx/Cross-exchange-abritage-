@@ -264,7 +264,7 @@ class PaperRunner:
         return idx
 
     def run(self) -> dict:
-        if os.path.exists(os.path.join(STATE_DIR, EMERGENCY)):
+        if (read_json(os.path.join(STATE_DIR, EMERGENCY)) or {}).get("active"):
             self.stop_reason = "emergency stop active (results/paper/EMERGENCY_STOP); clear it explicitly to resume"
             self.notes.append(self.stop_reason)
             return self.save(final=True)
@@ -310,8 +310,8 @@ def main(argv=None):
         write_json(flag, {"active": True, "set": iso(now_ms()), "reason": "manual emergency stop"})
         print("emergency stop set: paper sessions will not start until it is cleared")
         return 0
-    if a.clear_emergency_stop and os.path.exists(flag):
-        os.remove(flag)
+    if a.clear_emergency_stop and os.path.exists(flag):    # kept as a record (results sync never deletes files)
+        write_json(flag, {"active": False, "cleared": iso(now_ms()), "previous": read_json(flag)})
     if a.minutes is not None and not 0 < a.minutes <= 340:
         ap.error("--minutes must be in (0, 340]: runs are bounded (GitHub Actions job limit)")
     cfg = PC.load(overrides=a.set)

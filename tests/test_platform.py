@@ -74,12 +74,26 @@ def test_dashboard_validator_matches_python():
 
 
 def test_workflows_manual_only_and_no_secrets():
+    """Every workflow except the mocked test suite is manual-only; no schedules; the only secret is the optional
+    ANTHROPIC_API_KEY of the research cycle; user inputs never reach a shell line directly (env only)."""
+    import glob
+    import re
     import yaml
-    for f in ("crypto-connectivity", "collect-history", "research", "backtest", "paper-trading", "reports"):
-        t = open(f".github/workflows/{f}.yml").read()
+    files = sorted(glob.glob(".github/workflows/*.yml"))
+    names = {f.split("/")[-1][:-4] for f in files}
+    assert {"crypto-connectivity", "collect-history", "research", "backtest", "paper-trading", "reports", "scan-start", "scan-stop",
+            "paper-stop", "research-cycle"} <= names
+    for f in files:
+        t = open(f).read()
         wf = yaml.safe_load(t)
-        assert set(wf.get("on") or wf.get(True)) == {"workflow_dispatch"}, f
-        assert "secrets." not in t and "schedule" not in t, f
+        on = set(wf.get("on") or wf.get(True))
+        assert "schedule" not in on and "schedule:" not in t, f
+        if not f.endswith("tests.yml"):
+            assert on == {"workflow_dispatch"}, f
+        assert set(re.findall(r"secrets\.(\w+)", t)) <= ({"ANTHROPIC_API_KEY"} if f.endswith("research-cycle.yml") else set()), f
+        for line in t.splitlines():
+            if "${{ inputs." in line:
+                assert re.match(r"^\s*(if: \$\{\{|[A-Z][A-Z0-9_]*: \$\{\{|path: |name: )", line), (f, line)
 
 
 # ---------------------------------------------------------------- storage & quality
