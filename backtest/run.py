@@ -82,6 +82,7 @@ def run_pairs(store: Store, cfg: dict, exchange, sym_y, sym_x, timeframe, start=
         out["partials"] = eng.partials[-200:]
         out["assumptions"] = assumptions("statarb", cfg)
         out["data_sources"] = {"store": store.path, "series": [[exchange, sym_y, timeframe], [exchange, sym_x, timeframe]]}
+    out["data_provenance"] = provenance({"exchange_ohlcv": 2})   # both legs are stored exchange candles (PLAT-7-019)
     return out
 
 

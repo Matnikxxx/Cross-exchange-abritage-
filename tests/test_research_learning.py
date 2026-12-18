@@ -192,6 +192,9 @@ def test_latency_analysis_measures_decay(store, cfg):
     dec = {x["delay_ms"]: x["still_valid_share"] for x in rep["decay"]}
     assert dec[0] == 1.0 and dec[2000] == 1.0 and dec[10000] == 0.0       # 6 s episodes die between 2 s and 10 s
     assert rep["data_provenance"]["synthetic"] and all(f["outages"] == 0 for f in rep["feeds"])
+    assert rep["truncated"] is False and rep["events_analysed"] == 400
+    cut = lat(store, cfg, max_events=100)
+    assert cut["truncated"] is True and "TRUNCATED" in cut["verdict"]
 
 
 # ---------------------------------------------------------------- regimes

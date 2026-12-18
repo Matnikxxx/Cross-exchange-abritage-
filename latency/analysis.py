@@ -11,7 +11,7 @@ Answers, from data only:
            later (both legs): the share that is still class A and its mean net edge. This is the honest answer to
            "how fast would we have to be": an edge that is gone after 250 ms is not capturable from a cloud runner.
 Snapshot spacing bounds the resolution: with 2 s snapshots nothing below ~2 s can be resolved (stated in the report).
-  python -m latency.analysis [--start ...] [--end ...] [--max-events 200000]"""
+  python -m latency.analysis [--start ...] [--end ...] [--max-events 2000000]"""
 from __future__ import annotations
 
 import argparse
@@ -52,7 +52,7 @@ def feed_stats(series: dict, max_age_ms: int, gap_factor=10.0) -> list[dict]:
     return out
 
 
-def analyze(store: Store, cfg: dict, start=None, end=None, assets=None, delays=DELAYS_MS, max_events=200_000, max_decay=3000) -> dict:
+def analyze(store: Store, cfg: dict, start=None, end=None, assets=None, delays=DELAYS_MS, max_events=2_000_000, max_decay=3000) -> dict:
     quote, groups = xarb_groups(store, cfg, assets)
     if not groups:
         return {"status": "no_data", "detail": "no recorded order books for an instrument on >= 2 exchanges"}
@@ -64,13 +64,14 @@ def analyze(store: Store, cfg: dict, start=None, end=None, assets=None, delays=D
         for ex, m in v.items():
             sym_group[(ex, m["symbol"])] = g
     series = defaultdict(list)                       # (ex, sym) -> [(local, exch_ts, bids, asks)]
-    n = 0
+    n, truncated = 0, False
     for ts, ex, sym, tsx, src, bids, asks in store.iter_snapshots(start, end, sorted({s for _, s in sym_group})):
         if (ex, sym) not in sym_group:
             continue
         series[(ex, sym)].append((ts, tsx, bids, asks))
         n += 1
         if n >= max_events:
+            truncated = True                         # reported: the analysis covers only the first max_events snapshots
             break
     feeds = feed_stats(series, p.max_age_ms)
     # chronological replay: latest book per series, evaluate the touched group
@@ -143,9 +144,11 @@ def analyze(store: Store, cfg: dict, start=None, end=None, assets=None, delays=D
                f"{len(episodes)} class-A episodes; median persistence {summary['duration_ms_median']:.0f} ms; "
                + (f"fewer than half survive a {half} ms delay" if half is not None else "most survive every tested delay")
                + f"; snapshot resolution ~{summary['snapshot_resolution_ms']:.0f} ms bounds these figures")
+    if truncated:
+        verdict += f" (TRUNCATED: only the first {n} snapshots were analysed; raise --max-events)"
     return {"status": "ok", "quote": quote, "instruments": {g: sorted(v) for g, v in groups.items()}, "feeds": feeds, "summary": summary,
             "episodes": sorted(episodes, key=lambda e: -e["duration_ms"])[:500], "decay": decay, "verdict": verdict,
-            "data_provenance": provenance(store.snapshot_sources(start, end)), "events_analysed": n,
+            "data_provenance": provenance(store.snapshot_sources(start, end)), "events_analysed": n, "truncated": truncated,
             "params": {"min_net_edge_bps": p.min_net_edge_bps, "max_notional": p.max_notional, "max_age_ms": p.max_age_ms}}
 
 
@@ -153,7 +156,7 @@ def main(argv=None):
     from reporting import results
     ap = argparse.ArgumentParser()
     ap.add_argument("--start", type=int); ap.add_argument("--end", type=int); ap.add_argument("--assets")
-    ap.add_argument("--max-events", type=int, default=200_000)
+    ap.add_argument("--max-events", type=int, default=2_000_000)
     a = ap.parse_args(argv)
     cfg = PC.load()
     rep = analyze(Store(cfg["storage"]["db_path"]), cfg, a.start, a.end, a.assets.split(",") if a.assets else None, max_events=a.max_events)
