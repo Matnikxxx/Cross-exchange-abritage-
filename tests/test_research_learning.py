@@ -419,3 +419,13 @@ def test_paper_emergency_stop_blocks_start_and_health_scores(tmp_path, monkeypat
     assert "emergency stop" in r["stop_reason"] and not r["slots"]
     s = PE.health_scores({"a": {"source": "failed"}, "b": {"rest_ok": 3, "rest_errors": 1}, "c": {"ws": {"status": "connected"}}})
     assert s == {"a": 0.0, "b": 0.75, "c": 1.0}
+
+
+def test_plan_keeps_every_instrument_unless_capped(monkeypatch):
+    from marketdata import capture
+    from types import SimpleNamespace as NS
+    fake = {f"A{i}/USDT": {ex: NS(symbol=f"A{i}/USDT") for ex in ("x", "y")} for i in range(15)}
+    monkeypatch.setattr(capture, "cross_exchange_groups", lambda mk, assets: dict(fake))
+    cf = lambda ex: NS(markets=lambda: {})
+    assert len(capture.plan(["x", "y"], None, cf)[1]) == 15        # scanner/paper: no silent drop
+    assert len(capture.plan(["x", "y"], None, cf, max_groups=12)[1]) == 12

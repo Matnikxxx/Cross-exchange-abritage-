@@ -64,6 +64,10 @@ class Scanner:
         sym, groups, fails = plan(self.exchanges, self.assets, self.cf)
         if fails:
             self.notes.append(f"exchanges unavailable: {fails}")
+        found = {g.split("/")[0] for g in groups}
+        missing = [a for a in self.assets if a not in found]
+        if missing:
+            self.notes.append(f"assets not listed on >= 2 reachable exchanges with the same base and quote: {missing}")
         lat = self.cfg["execution"]["latency_ms"]
         for g, venues in groups.items():
             self.meta[g] = {}

@@ -17,7 +17,7 @@ from .store import Store
 from .universe import cross_exchange_groups
 
 
-def plan(exchanges, assets, client_factory=None, max_groups=12) -> tuple[dict, dict, dict]:
+def plan(exchanges, assets, client_factory=None, max_groups=None) -> tuple[dict, dict, dict]:
     """Returns (symbols_by_exchange, groups, failures). Only instruments listed on >= 2 exchanges with the SAME
     base and quote are included."""
     cf = client_factory or (lambda ex: get_client(ex))
@@ -29,7 +29,8 @@ def plan(exchanges, assets, client_factory=None, max_groups=12) -> tuple[dict, d
         except Exception as e:
             fails[ex] = f"{type(e).__name__}: {str(e)[:160]}"
     groups = cross_exchange_groups(mk, assets)
-    groups = dict(sorted(groups.items(), key=lambda kv: -len(kv[1]))[:max_groups])
+    if max_groups:  # optional cap (capture CLI); callers that pass none get every instrument they asked for
+        groups = dict(sorted(groups.items(), key=lambda kv: -len(kv[1]))[:max_groups])
     sym = {}
     for g in groups.values():
         for ex, m in g.items():
