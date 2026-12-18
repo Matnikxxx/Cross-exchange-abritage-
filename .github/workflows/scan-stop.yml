@@ -1,6 +1,6 @@
-name: 8. Scanner - stop
+name: 12. Scanner - stop
 
-# Manual only. Cancels every queued or running "7. Scanner - start" run. The cancelled run's final step still saves
+# Manual only. Cancels every queued or running "11. Scanner - start" run. The cancelled run's final step still saves
 # its partial results. Uses only this repository's built-in GITHUB_TOKEN.
 on:
   workflow_dispatch:

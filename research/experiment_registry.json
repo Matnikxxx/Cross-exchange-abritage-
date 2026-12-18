@@ -1,0 +1,4 @@
+{
+ "_doc": "Experiment registry. Append-only: failed, inconclusive and rejected experiments are kept permanently.",
+ "experiments": []
+}

@@ -18,7 +18,15 @@ marketdata.collect  ->  data/market.sqlite  <-  marketdata.capture (order-book s
 marketdata.live (WS or REST, validated books) -> paper.engine -> results/paper/<strategy>/state.json
                                  |
                      reporting.build -> site/ (dashboard + data bundle)
+
+scanner.live (public books) -> results/scan
+results/{backtests,paper} --learning.ingest--> research/ (append-only memory) <-- learning.cycle
+learning.cycle -> validation.evaluate -> learning.catalog -> backtest/perp/xstat engines
+agent.research_agent (optional) -> hypotheses -> validated -> learning.cycle
+knowledge.rules (strategy Markdown -> rule IDs) -> knowledge.trace -> TRACEABILITY.md
 ```
+
+Rule IDs: every module cites the rule IDs it implements in a `rules:` line of its docstring. `knowledge/trace.py` turns those lines into the traceability map, and a test fails if a cited ID does not exist.
 
 Strategies, the risk manager and the simulated broker are the same objects in backtests and in paper trading. The only difference is the event source: stored candles or snapshots, or live validated books.
 
@@ -48,7 +56,15 @@ A candle with open time `t` is "known" only at `t + timeframe`. Decisions on bar
 | `risk` | limits, group checks, halts | backtest.portfolio |
 | `research` | search, walk-forward, out-of-sample, gates | backtest, statarb, xarb |
 | `paper` | bounded live paper runner | marketdata.live, xarb, statarb, risk, backtest.portfolio |
-| `reporting` | results storage, status, static site | core |
+| `reporting` | results storage, status, static site, CSV/MD exports | core |
+| `perp` | strategies C (cross-exchange perp) and D (spot-to-perp basis), candle runners | backtest, marketdata |
+| `xstat` | strategy E (statistical cross-exchange, same instrument) | perp.common, backtest |
+| `latency` | strategy F analysis: feed stats, opportunity episodes, decay with latency | marketdata |
+| `scanner` | bounded live opportunity scanner with status classification and episodes | xarb, marketdata, cryptoconn |
+| `validation` | split, walk-forward, stress, sensitivity, causal regime labels, eight gates | learning.catalog |
+| `knowledge` | rule registry from the strategy Markdown, baseline hash lock, traceability, search | - |
+| `learning` | permanent memory (`research/`), failure analysis, versions, ingest, the 10-step cycle | validation, knowledge |
+| `agent` | optional Claude research agent (hypotheses and notes only, validated by code) | anthropic SDK |
 
 ## Safety boundary (enforced in code, not only in the UI)
 
@@ -56,7 +72,8 @@ A candle with open time `t` is "known" only at `t + timeframe`. Decisions on bar
 2. **No private calls.** The only exchange methods called are public market-data methods: markets, ticker, order book, OHLCV, trades and time.
 3. **No order path.** The only "broker" is `backtest.broker.SimBroker`, which changes an in-memory `Portfolio`. Paper trading uses the same simulated broker. There is no live broker class to switch to.
 4. **Test guard.** `tests/test_platform.py::test_no_live_trading_code_paths` fails if any non-test module calls `create_order`, `cancel_order`, `withdraw`, `transfer`, `fetch_balance`, a `private_*` method, or passes `apiKey` or `secret`.
-5. **Workflows.** Workflows reference no secrets except `GITHUB_TOKEN`, which is used to push results. A test checks that none of them is scheduled or reads a secret.
+5. **Workflows.** Workflows reference no secrets except `GITHUB_TOKEN` (pushes results) and the optional `ANTHROPIC_API_KEY` (research cycle only). A test checks that none of them is scheduled and that no other secret is read.
+6. **Emergency stop.** `results/paper/EMERGENCY_STOP` with `active: true` blocks every paper session from starting.
 
 ## Persistence
 
@@ -66,3 +83,5 @@ A candle with open time `t` is "known" only at `t + timeframe`. Decisions on bar
 | Optional Parquet export | `data/parquet/` | Local or artifact |
 | Results (connectivity, history coverage, research, backtests, paper state, status) | `results/` locally; the `platform-results` branch in Actions | Permanent in git |
 | Dashboard site | `site/` | Artifact, or GitHub Pages if enabled |
+| Research memory (experiments, failures, lessons, versions, journal) | `research/*.json`, `research/*.md` on the working branch | Permanent in git, append-only |
+| Rule registry, baselines, traceability | `knowledge/` | Permanent in git; originals and baselines hash-locked |

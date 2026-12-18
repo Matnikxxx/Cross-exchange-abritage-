@@ -36,7 +36,7 @@ Orders with `opening=False` bypass the entry checks. This covers exits, residual
 - **Manual** halts:
   - `RiskManager.halt()`.
   - `paper.halt=true` in config.
-  - The STOP file. See `docs/PAPER_TRADING.md`.
+  - The STOP file. See `docs/PAPER_TRADING_GUIDE.md`.
 - `reset()` clears a halt. It is never called automatically.
 - Every halt is logged with its timestamp in `events`.
 

@@ -1,7 +1,7 @@
-name: 7. Scanner - start
+name: 11. Scanner - start
 
 # Manual only. Bounded live scan of PUBLIC order books (spot strategies A/B) and perpetual funding/basis (C/D).
-# Nothing is traded. Runs for `minutes` (max 340), then saves results and stops; stop it early with "8. Scanner - stop"
+# Nothing is traded. Runs for `minutes` (max 340), then saves results and stops; stop it early with "12. Scanner - stop"
 # (cancels this run; partial results are still saved by the final step). Recorded books go into the cached market DB
 # so later backtests can use them.
 on:

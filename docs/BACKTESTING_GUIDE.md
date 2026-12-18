@@ -64,3 +64,48 @@ Gross is never reported as profit.
 ## Running from the dashboard
 
 The Backtesting page builds a ready-to-paste `gh workflow run backtest.yml -f ...` command. A static site cannot start a workflow.
+
+## Strategies that run on stored history
+
+| Strategy | Spec | Command | Data |
+|---|---|---|---|
+| statarb (pairs) | `STATISTICAL_ARBITRAGE_STRATEGY.md` | `python -m backtest.run --strategy statarb ...` | spot candles |
+| xarb (A/B, book model) | `CROSS_EXCHANGE_ARBITRAGE_STRATEGY.md` | `python -m backtest.run --strategy xarb ...` | recorded or Tardis books |
+| perp_basis (D) | PLAT-D | `python -m perp.run --strategy perp_basis --exchanges okx --assets BTC` | spot + perp candles, realised funding |
+| perp_cross (C) | PLAT-C | `python -m perp.run --strategy perp_cross --exchanges okx,gate --assets BTC` | perp candles and funding on 2+ exchanges |
+| xstat (E) | PLAT-E | `python -m perp.run --strategy xstat --exchanges okx,kraken --assets BTC` | spot candles on 2 exchanges |
+| latency (F) | PLAT-F | `python -m latency.analysis` | recorded or Tardis books |
+
+If the store holds no data for a run, the result is `status: no_data`. Nothing is filled in.
+
+## What the simulator models
+
+- **Fees.** Taker fee per exchange and leg.
+- **Slippage.** Book walk (book model) or bps (candle model).
+- **Latency.** Fills only from data at or after `submit + latency`, per exchange.
+- **Partial fills.** Depth or volume-participation caps. The unfilled rest is reported, and a one-legged result is a leg mismatch.
+- **Inventory.** Balances per (exchange, asset). Perps use the alias `BTC-PERP/USDT`, so they never mix with spot.
+- **Funding.** Realised settlements become funding events at their timestamp.
+- **Liquidation.** A perp leg whose loss exceeds its collateral is closed at a penalty.
+- **Outages.** Missing or stale books make orders fail. They are never filled at a guessed price.
+
+Per-trade identity: `net_pnl = gross_pnl − slippage − fees − financing + funding`. The test suite checks this identity.
+
+## Validation (`validation/evaluate.py`)
+
+- **Split.** Chronological train / validation / untouched test. Never shuffled.
+- **Walk-forward.** `validation.wf_folds` consecutive windows after train.
+- **Stress.** Fees ×1.5 and ×2, slippage ×2, latency ×2.
+- **Sensitivity.** Each tunable ± `sensitivity_step`. A fragile parameter is flagged.
+- **Regimes.** Volatility, trend, liquidity, shock, session and disruption, all labelled causally. A profit that comes from one narrow condition is flagged `narrow_conditions`.
+- **The eight gates:**
+  1. correctness
+  2. fee_slippage
+  3. data_quality
+  4. out_of_sample
+  5. walk_forward
+  6. risk
+  7. sensitivity
+  8. baseline_comparison
+
+  Gates 1–4 make a version a candidate. All 8 make it validated.

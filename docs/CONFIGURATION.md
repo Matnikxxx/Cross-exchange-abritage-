@@ -4,7 +4,7 @@
 |---|---|
 | `configs/platform.json` | All platform settings (below) |
 | `configs/schema.json` | Validation rules: type, min, max, enum and min_items per dotted key, plus cross-field rules. Shared by Python (`core/config.py`) and the dashboard (`dashboard/validate.js`). |
-| `configs/crypto_exchanges.json` | Connectivity: enabled exchanges, native WS support, timeouts and retries (see `docs/EXCHANGE_CONNECTIVITY.md`) |
+| `configs/crypto_exchanges.json` | Connectivity: enabled exchanges, native WS support, timeouts and retries (see `docs/EXCHANGE_INTEGRATIONS.md`) |
 
 There are no credential, API-key or live-trading settings, by design.
 

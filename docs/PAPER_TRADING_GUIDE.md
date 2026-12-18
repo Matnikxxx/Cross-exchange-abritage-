@@ -1,4 +1,4 @@
-# Paper trading (`paper/`)
+# Paper trading guide (`paper/`)
 
 ```
 python -m paper.engine --strategies xarb[,statarb] --minutes 30 --capital 100 \
@@ -59,3 +59,24 @@ python -m paper.engine --strategies xarb[,statarb] --minutes 30 --capital 100 \
 - rejected orders
 - risk events
 - opportunities
+
+## Emergency stop
+
+- `python -m paper.engine --emergency-stop` writes `results/paper/EMERGENCY_STOP` with `active: true`. In Actions, use "9. Paper trading - stop" with `emergency_stop` ticked.
+- While the flag is active, `paper.engine` refuses to start.
+- Only `--clear-emergency-stop`, or the `clear_emergency_stop` input of "5. Paper trading", clears it. The flag file is kept with `active: false` and the previous state, as an audit trail.
+- "9. Paper trading - stop" also cancels every queued or running paper-trading run.
+
+## Exchange health
+
+Each order group carries both exchanges' health scores (see `docs/EXCHANGE_INTEGRATIONS.md`). Groups below `risk.min_exchange_health` are rejected and counted as rejections.
+
+## Paper versus backtest
+
+After a session completes, the research cycle (`learning.ingest.paper`) compares it with the backtest history of the same strategy, using:
+- win rate
+- net PnL per trade
+- slippage
+- rejection share
+
+Discrepancies become failure records (category `execution_error`, root cause `paper_vs_backtest_gap`, and related findings) and are investigated by the next cycles.

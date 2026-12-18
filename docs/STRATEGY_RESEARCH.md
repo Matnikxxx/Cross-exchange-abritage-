@@ -62,3 +62,82 @@ Reports are saved as `results/research/research-<family>-<timestamp>.json`, with
 ## Interpreting results
 
 Most configurations should fail, and that is the system working. Small capital (100 USDT) makes minimum order sizes and fixed costs bind. The capital examples (100, 1,000 and 10,000) in reports scale linearly and are labelled as such: real depth, fees and market impact do not scale linearly.
+
+## Strategies A–F (`strategies/PLATFORM_REQUIREMENTS_SPEC.md` section 4)
+
+Each strategy is researched separately. Each has its own immutable baseline in `knowledge/baselines/`, its own code and its own versions. The numeric baseline parameters are **not** given by the owner's documents. They are platform defaults that implement the rules, frozen as the comparison point. Results per strategy are on the dashboard's Strategies page and in `research/`.
+
+### A. Spot-to-spot with transfers: `xarb_transfer` (`xarb/`, mode `transfer`)
+
+- **Uses:**
+  - executable book prices on both exchanges
+  - taker fees
+  - the book walk for liquidity
+  - a fixed withdrawal fee (`transfer_fee_quote`)
+  - a transfer delay (`transfer_delay_min`)
+  - a price-risk buffer for the delay: `transfer_risk_z × transfer_vol_bps_per_sqrt_min × √delay`
+- **Capital.** Capital is the notional plus the fee.
+- **Key limitation.** Public endpoints cannot verify that withdrawals and deposits are open, or what they cost now. Every transfer opportunity is therefore `potentially_valid` (class B). It is never simulated as executed, and it is never reported as profit.
+
+### B. Pre-funded: `xarb_prefunded` (`xarb/`, mode `prefunded`)
+
+- **Setup.** Balances are held on each exchange. Both legs are submitted together; each fills against the first book after its exchange's latency.
+- **Partial fills.** The book walk can partly fill a leg. A one-legged outcome is a leg mismatch (legging risk) and is reported as such.
+- **Inventory.** Drift is reported. Rebalancing is not simulated as free: the drift shows what would have to be moved.
+- **Data.** Needs order books: live recordings (`marketdata.capture`, scanner) or Tardis free samples.
+
+### C. Cross-exchange perpetuals: `perp_cross` (`perp/cross.py`)
+
+- **Position.** Long the linear perp on one exchange and short it on another, in equal base quantity, entered when the expected funding differential plus the price difference beats four taker fees and slippage over `horizon_h`.
+- **Costs and income.** Realised funding settlements are cash flows. Collateral is modelled as the full notional over leverage on each exchange.
+- **Liquidation.** Checked per leg on each candle, with a penalty `liq_fee_bps`.
+- **Contract sizes.** Normalised to base units.
+
+### D. Spot-to-perpetual: `perp_basis` (`perp/basis.py`)
+
+- **Position.** Long spot and short the linear perp on the same exchange, delta-neutral at entry.
+- **Income.** Funding received while it is positive, plus basis convergence (`basis_weight`).
+- **Exits:**
+  - expected carry falls below `exit_funding_bps`
+  - max hold
+  - stop-loss
+  - liquidation of the short leg
+
+### E. Statistical cross-exchange: `xstat` (`xstat/strategy.py`)
+
+- **Signal.** The same instrument on two exchanges, with pre-funded inventory on both. The spread is `ln(A) − ln(B)`, with a causal rolling z-score.
+- **Adaptive entry.** The entry threshold rises with the short-to-long volatility ratio (`adaptive_k`). A correlation filter (`corr_min`) applies, and the expected reversion must beat costs (`min_edge_bps`).
+- **Exits.** z exit, z stop and max hold.
+
+### F. Latency-sensitive: `latency_persistence` (`latency/analysis.py`, plus `xarb` with `persist_n`, `max_age_ms`)
+
+- **Measures from recorded books:**
+  - update intervals
+  - feed lag (receipt minus exchange time)
+  - stale share and outages
+  - how long each valid opportunity lasted
+  - how many would still be valid after a given latency (decay curve)
+- **Strategy.** Trade only opportunities that persist `persist_n` evaluations on books younger than `max_age_ms`.
+- **Limitation.** A cloud runner is not co-located. The latency baseline assumes 1 s per leg.
+
+### Statistical pairs (single exchange): `statarb_pairs` (`statarb/`)
+
+The original statistical arbitrage strategy (`STATISTICAL_ARBITRAGE_STRATEGY.md`). It is kept separate from E.
+
+## Live scanner (`scanner/live.py`)
+
+`python -m scanner.live --minutes 20 --every 10` runs a bounded scan.
+- **Spot.** Every equivalent instrument on 2 or more exchanges, every ordered exchange pair, is evaluated with executable book walks and full costs.
+- **Statuses.** Each evaluation gets one status:
+  - valid
+  - potentially_valid
+  - unprofitable
+  - stale
+  - insufficiently_liquid
+  - execution_risk_constrained
+  - rejected
+- **Episodes.** Continuous valid episodes and their durations are recorded.
+- **Perps.** An optional INDICATIVE snapshot of the current funding carry and the cross-exchange funding differential.
+- **Output.** `results/scan/`.
+
+A gross price difference is never shown as profit.
