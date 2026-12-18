@@ -150,6 +150,36 @@
     "PLAT-8-050",
     "PLAT-8-059"
    ]
+  },
+  {
+   "id": "LES-0011",
+   "date": "2026-12-18T19:26:27Z",
+   "status": "active",
+   "strategy": "xarb_prefunded",
+   "kind": "inconclusive",
+   "statement": "Increase persist_n (1 -> 2) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way",
+   "experiment_id": "EXP-0020",
+   "evidence": "test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0019: test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable",
+   "constraint": null,
+   "rule_ids": [
+    "PLAT-8-050",
+    "PLAT-8-059"
+   ]
+  },
+  {
+   "id": "LES-0012",
+   "date": "2026-12-18T19:34:49Z",
+   "status": "active",
+   "strategy": "xarb_prefunded",
+   "kind": "inconclusive",
+   "statement": "Decrease max_notional_quote (50.0 -> 25.0) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way",
+   "experiment_id": "EXP-0021",
+   "evidence": "test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0019: test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable",
+   "constraint": null,
+   "rule_ids": [
+    "PLAT-8-050",
+    "PLAT-8-059"
+   ]
   }
  ]
 }

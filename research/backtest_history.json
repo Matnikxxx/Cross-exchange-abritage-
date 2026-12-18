@@ -6735,6 +6735,1161 @@
     "historical_exchange": 2
    },
    "id": "BT-0333"
+  },
+  {
+   "date": "2026-12-18T19:12:12Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "train",
+   "window": [
+    "2026-10-01T00:00:01Z",
+    "2026-11-09T06:16:07Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.021956439681226625,
+   "status": "ok",
+   "data_provenance": {
+    "historical_vendor": 503832
+   },
+   "id": "BT-0334"
+  },
+  {
+   "date": "2026-12-18T19:12:12Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "validation",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0335"
+  },
+  {
+   "date": "2026-12-18T19:13:13Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "test",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.03165321031887747,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0336"
+  },
+  {
+   "date": "2026-12-18T19:14:14Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "stress_fee_x1.5",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.010156030799999998,
+   "trades": 1,
+   "max_drawdown": -0.031687708417169835,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0337"
+  },
+  {
+   "date": "2026-12-18T19:15:14Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "stress_fee_x2",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.013624724399999996,
+   "trades": 1,
+   "max_drawdown": -0.031722206515462426,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0338"
+  },
+  {
+   "date": "2026-12-18T19:16:15Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "stress_slippage",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.03165321031887747,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0339"
+  },
+  {
+   "date": "2026-12-18T19:17:16Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "stress_latency",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.03165321031887747,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0340"
+  },
+  {
+   "date": "2026-12-18T19:17:17Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "wf_fold_1",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-22T08:21:29Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0341"
+  },
+  {
+   "date": "2026-12-18T19:18:14Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "wf_fold_2",
+   "window": [
+    "2026-11-22T08:21:29Z",
+    "2026-12-05T10:26:51Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.006236341125744227,
+   "status": "ok",
+   "data_provenance": {
+    "historical_vendor": 258460
+   },
+   "id": "BT-0342"
+  },
+  {
+   "date": "2026-12-18T19:18:18Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "wf_fold_3",
+   "window": [
+    "2026-12-05T10:26:51Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.0014441329209061715,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496
+   },
+   "id": "BT-0343"
+  },
+  {
+   "date": "2026-12-18T19:18:18Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "sensitivity min_net_edge_bps=3.75",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0344"
+  },
+  {
+   "date": "2026-12-18T19:18:18Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "sensitivity min_net_edge_bps=6.25",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0345"
+  },
+  {
+   "date": "2026-12-18T19:18:18Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "sensitivity max_notional_quote=37.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0346"
+  },
+  {
+   "date": "2026-12-18T19:18:18Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "sensitivity max_notional_quote=62.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0347"
+  },
+  {
+   "date": "2026-12-18T19:18:18Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "sensitivity latency_ms=375",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0348"
+  },
+  {
+   "date": "2026-12-18T19:18:19Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "sensitivity latency_ms=625",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0349"
+  },
+  {
+   "date": "2026-12-18T19:18:19Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "sensitivity slippage_buffer_bps=1.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0350"
+  },
+  {
+   "date": "2026-12-18T19:18:19Z",
+   "experiment_id": "EXP-0019",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@baseline",
+   "role": "sensitivity slippage_buffer_bps=2.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0351"
+  },
+  {
+   "date": "2026-12-18T19:20:17Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "train",
+   "window": [
+    "2026-10-01T00:00:01Z",
+    "2026-11-09T06:16:07Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.021956439681226625,
+   "status": "ok",
+   "data_provenance": {
+    "historical_vendor": 503832
+   },
+   "id": "BT-0352"
+  },
+  {
+   "date": "2026-12-18T19:20:17Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "validation",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0353"
+  },
+  {
+   "date": "2026-12-18T19:21:17Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "test",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.03165321031887747,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0354"
+  },
+  {
+   "date": "2026-12-18T19:22:17Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "stress_fee_x1.5",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.010156030799999998,
+   "trades": 1,
+   "max_drawdown": -0.031687708417169835,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0355"
+  },
+  {
+   "date": "2026-12-18T19:23:17Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "stress_fee_x2",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.013624724399999996,
+   "trades": 1,
+   "max_drawdown": -0.031722206515462426,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0356"
+  },
+  {
+   "date": "2026-12-18T19:24:18Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "stress_slippage",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.03165321031887747,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0357"
+  },
+  {
+   "date": "2026-12-18T19:25:21Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "stress_latency",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.03165321031887747,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0358"
+  },
+  {
+   "date": "2026-12-18T19:25:21Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "wf_fold_1",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-22T08:21:29Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0359"
+  },
+  {
+   "date": "2026-12-18T19:26:21Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "wf_fold_2",
+   "window": [
+    "2026-11-22T08:21:29Z",
+    "2026-12-05T10:26:51Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.006236341125744227,
+   "status": "ok",
+   "data_provenance": {
+    "historical_vendor": 258460
+   },
+   "id": "BT-0360"
+  },
+  {
+   "date": "2026-12-18T19:26:24Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "wf_fold_3",
+   "window": [
+    "2026-12-05T10:26:51Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.0014441329209061715,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496
+   },
+   "id": "BT-0361"
+  },
+  {
+   "date": "2026-12-18T19:26:24Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "sensitivity min_net_edge_bps=3.75",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0362"
+  },
+  {
+   "date": "2026-12-18T19:26:24Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "sensitivity min_net_edge_bps=6.25",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0363"
+  },
+  {
+   "date": "2026-12-18T19:26:24Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "sensitivity max_notional_quote=37.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0364"
+  },
+  {
+   "date": "2026-12-18T19:26:24Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "sensitivity max_notional_quote=62.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0365"
+  },
+  {
+   "date": "2026-12-18T19:26:24Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "sensitivity latency_ms=375",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0366"
+  },
+  {
+   "date": "2026-12-18T19:26:24Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "sensitivity latency_ms=625",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0367"
+  },
+  {
+   "date": "2026-12-18T19:26:25Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "sensitivity slippage_buffer_bps=1.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0368"
+  },
+  {
+   "date": "2026-12-18T19:26:25Z",
+   "experiment_id": "EXP-0020",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v4",
+   "role": "sensitivity slippage_buffer_bps=2.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0369"
+  },
+  {
+   "date": "2026-12-18T19:28:25Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "train",
+   "window": [
+    "2026-10-01T00:00:01Z",
+    "2026-11-09T06:16:07Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.021956439681226625,
+   "status": "ok",
+   "data_provenance": {
+    "historical_vendor": 503832
+   },
+   "id": "BT-0370"
+  },
+  {
+   "date": "2026-12-18T19:28:25Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "validation",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0371"
+  },
+  {
+   "date": "2026-12-18T19:29:28Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "test",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.03165321031887747,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0372"
+  },
+  {
+   "date": "2026-12-18T19:30:32Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "stress_fee_x1.5",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.010156030799999998,
+   "trades": 1,
+   "max_drawdown": -0.031687708417169835,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0373"
+  },
+  {
+   "date": "2026-12-18T19:31:36Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "stress_fee_x2",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.013624724399999996,
+   "trades": 1,
+   "max_drawdown": -0.031722206515462426,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0374"
+  },
+  {
+   "date": "2026-12-18T19:32:39Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "stress_slippage",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.03165321031887747,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0375"
+  },
+  {
+   "date": "2026-12-18T19:33:43Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "stress_latency",
+   "window": [
+    "2026-11-24T23:10:33Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.03165321031887747,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496,
+    "historical_vendor": 258460
+   },
+   "id": "BT-0376"
+  },
+  {
+   "date": "2026-12-18T19:33:43Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "wf_fold_1",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-22T08:21:29Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0377"
+  },
+  {
+   "date": "2026-12-18T19:34:43Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "wf_fold_2",
+   "window": [
+    "2026-11-22T08:21:29Z",
+    "2026-12-05T10:26:51Z"
+   ],
+   "pnl": -0.006687337199999997,
+   "trades": 1,
+   "max_drawdown": -0.006236341125744227,
+   "status": "ok",
+   "data_provenance": {
+    "historical_vendor": 258460
+   },
+   "id": "BT-0378"
+  },
+  {
+   "date": "2026-12-18T19:34:46Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "wf_fold_3",
+   "window": [
+    "2026-12-05T10:26:51Z",
+    "2026-12-18T12:32:13Z"
+   ],
+   "pnl": 0,
+   "trades": 0,
+   "max_drawdown": -0.0014441329209061715,
+   "status": "ok",
+   "data_provenance": {
+    "live_recorded": 8496
+   },
+   "id": "BT-0379"
+  },
+  {
+   "date": "2026-12-18T19:34:46Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "sensitivity min_net_edge_bps=3.75",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0380"
+  },
+  {
+   "date": "2026-12-18T19:34:46Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "sensitivity min_net_edge_bps=6.25",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0381"
+  },
+  {
+   "date": "2026-12-18T19:34:46Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "sensitivity max_notional_quote=18.75",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0382"
+  },
+  {
+   "date": "2026-12-18T19:34:46Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "sensitivity max_notional_quote=31.25",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0383"
+  },
+  {
+   "date": "2026-12-18T19:34:46Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "sensitivity latency_ms=375",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0384"
+  },
+  {
+   "date": "2026-12-18T19:34:47Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "sensitivity latency_ms=625",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0385"
+  },
+  {
+   "date": "2026-12-18T19:34:47Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "sensitivity slippage_buffer_bps=1.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0386"
+  },
+  {
+   "date": "2026-12-18T19:34:47Z",
+   "experiment_id": "EXP-0021",
+   "strategy": "xarb_prefunded",
+   "family": "xarb",
+   "version": "xarb_prefunded@v5",
+   "role": "sensitivity slippage_buffer_bps=2.5",
+   "window": [
+    "2026-11-09T06:16:07Z",
+    "2026-11-24T23:10:33Z"
+   ],
+   "pnl": 0,
+   "trades": null,
+   "max_drawdown": null,
+   "status": "ok",
+   "data_provenance": {
+    "sources": {},
+    "kinds": {},
+    "synthetic": false
+   },
+   "id": "BT-0387"
   }
  ]
 }

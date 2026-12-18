@@ -94,3 +94,15 @@ Append-only. Every statement is labelled: FACT (measured by deterministic code i
 - [FACT] EXP-0018 xstat@v3: test pnl 0, trades 0, maxDD -3.3306690738754696e-16; validation pnl 0; gates passed 3/8 -> not_promotable
 - [FACT] EXP-0018 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0010
 - [FACT] xarb_prefunded: read 3 active lessons, 4 earlier experiments
+
+## 2026-12-18T19:34:49Z: Research cycle (2 experiments, 0 skipped)
+
+- [ASSUMPTION] Backtests use the stored data and the cost/latency model documented in docs/BACKTESTING_GUIDE.md
+- [FACT] xarb_prefunded: read 3 active lessons, 4 earlier experiments
+- [FACT] EXP-0019 baseline xarb_prefunded@baseline: test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable; 5 findings recorded (FAIL-0054, FAIL-0055, FAIL-0056, FAIL-0057, FAIL-0058)
+- [HYPOTHESIS] EXP-0020 (catalog): persistence across snapshots discounts stale single quotes [problem FAIL-0055]
+- [FACT] EXP-0020 xarb_prefunded@v4: test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable
+- [FACT] EXP-0020 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0011
+- [HYPOTHESIS] EXP-0021 (catalog): smaller orders fit displayed depth and minimums [problem FAIL-0056]
+- [FACT] EXP-0021 xarb_prefunded@v5: test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable
+- [FACT] EXP-0021 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0012

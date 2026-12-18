@@ -62,3 +62,15 @@ Generated from `research/lessons.json` (the machine-readable copy the research c
 - Evidence: experiment EXP-0018; test pnl 0, trades 0, maxDD -3.3306690738754696e-16; validation pnl 0; gates passed 3/8 -> not_promotable vs baseline EXP-0017: test pnl 0, trades 0, maxDD -3.3306690738754696e-16; validation pnl 0; gates passed 3/8 -> not_promotable
 - Rules: PLAT-8-050, PLAT-8-059
 
+## LES-0011: Increase persist_n (1 -> 2) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way
+
+- Date: 2026-12-18T19:26:27Z  |  Strategy: `xarb_prefunded`  |  Status: active  |  Kind: inconclusive
+- Evidence: experiment EXP-0020; test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0019: test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable
+- Rules: PLAT-8-050, PLAT-8-059
+
+## LES-0012: Decrease max_notional_quote (50.0 -> 25.0) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way
+
+- Date: 2026-12-18T19:34:49Z  |  Strategy: `xarb_prefunded`  |  Status: active  |  Kind: inconclusive
+- Evidence: experiment EXP-0021; test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0019: test pnl -0.006687337199999997, trades 1, maxDD -0.0038404612720001063; validation pnl 0; gates passed 4/8 -> not_promotable
+- Rules: PLAT-8-050, PLAT-8-059
+

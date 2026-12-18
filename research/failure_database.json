@@ -1104,6 +1104,328 @@
    "fingerprint": "strategy_error:no_trades",
    "recurrence_of": "FAIL-0014",
    "occurrences": 5
+  },
+  {
+   "id": "FAIL-0054",
+   "date": "2026-12-18T19:18:21Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@baseline",
+   "experiment_id": "EXP-0019",
+   "category": "fee_calculation_error",
+   "severity": "medium",
+   "description": "Fees taken from the configured default, not the exchange's schedule",
+   "root_cause": "fee_schedule_unverified",
+   "evidence": "default fee used for ['binance']",
+   "corrective_action": "Verify the exchange's taker fee (public market metadata) or set fees.overrides_taker_bps",
+   "rule_ids": [
+    "XARB-3.3-013"
+   ],
+   "fingerprint": "fee_calculation_error:fee_schedule_unverified",
+   "recurrence_of": "FAIL-0019",
+   "occurrences": 5
+  },
+  {
+   "id": "FAIL-0055",
+   "date": "2026-12-18T19:18:21Z",
+   "validation_status": "unresolved",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@baseline",
+   "experiment_id": "EXP-0019",
+   "category": "data_error",
+   "severity": "medium",
+   "description": "Many evaluations used stale order books",
+   "root_cause": "stale_books",
+   "evidence": "179320 of 3202962 evaluations stale",
+   "corrective_action": "Record books more frequently or lower max_data_age only with fresher feeds",
+   "rule_ids": [
+    "PLAT-F-004",
+    "XARB-13-005"
+   ],
+   "fingerprint": "data_error:stale_books",
+   "recurrence_of": "FAIL-0020",
+   "occurrences": 5,
+   "history": [
+    {
+     "date": "2026-12-18T19:26:27Z",
+     "validation_status": "unresolved",
+     "tested_by": "EXP-0020"
+    }
+   ],
+   "tested_by": "EXP-0020"
+  },
+  {
+   "id": "FAIL-0056",
+   "date": "2026-12-18T19:18:21Z",
+   "validation_status": "unresolved",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@baseline",
+   "experiment_id": "EXP-0019",
+   "category": "liquidity_error",
+   "severity": "medium",
+   "description": "Displayed depth or exchange minimums limited execution",
+   "root_cause": "insufficient_liquidity",
+   "evidence": "21336 evaluations lacked depth/minimums; 0 partial fills",
+   "corrective_action": "Lower max notional or require more depth (risk.min_liquidity_quote)",
+   "rule_ids": [
+    "XARB-3.4-006",
+    "XARB-12-007"
+   ],
+   "fingerprint": "liquidity_error:insufficient_liquidity",
+   "recurrence_of": "FAIL-0021",
+   "occurrences": 5,
+   "history": [
+    {
+     "date": "2026-12-18T19:34:49Z",
+     "validation_status": "unresolved",
+     "tested_by": "EXP-0021"
+    }
+   ],
+   "tested_by": "EXP-0021"
+  },
+  {
+   "id": "FAIL-0057",
+   "date": "2026-12-18T19:18:21Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@baseline",
+   "experiment_id": "EXP-0019",
+   "category": "inventory_issue",
+   "severity": "medium",
+   "description": "Pre-funded inventory ran out on one side",
+   "root_cause": "inventory_exhausted",
+   "evidence": "7406 evaluations inventory-limited",
+   "corrective_action": "Model rebalancing (cost) or split inventory differently",
+   "rule_ids": [
+    "PLAT-B-003",
+    "PLAT-B-006",
+    "XARB-4.2-001"
+   ],
+   "fingerprint": "inventory_issue:inventory_exhausted",
+   "recurrence_of": "FAIL-0022",
+   "occurrences": 5
+  },
+  {
+   "id": "FAIL-0058",
+   "date": "2026-12-18T19:18:21Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@baseline",
+   "experiment_id": "EXP-0019",
+   "category": "fee_calculation_error",
+   "severity": "medium",
+   "description": "1 of 1 trades lost money",
+   "root_cause": "losing_trades_costs_exceeded_positive_gross",
+   "evidence": "{'costs_exceeded_positive_gross': 1}",
+   "corrective_action": "See worst trades; adjust the rule that admitted them",
+   "rule_ids": [],
+   "fingerprint": "fee_calculation_error:losing_trades_costs_exceeded_positive_gross",
+   "recurrence_of": "FAIL-0023",
+   "occurrences": 5
+  },
+  {
+   "id": "FAIL-0059",
+   "date": "2026-12-18T19:26:27Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v4",
+   "experiment_id": "EXP-0020",
+   "category": "fee_calculation_error",
+   "severity": "medium",
+   "description": "Fees taken from the configured default, not the exchange's schedule",
+   "root_cause": "fee_schedule_unverified",
+   "evidence": "default fee used for ['binance']",
+   "corrective_action": "Verify the exchange's taker fee (public market metadata) or set fees.overrides_taker_bps",
+   "rule_ids": [
+    "XARB-3.3-013"
+   ],
+   "fingerprint": "fee_calculation_error:fee_schedule_unverified",
+   "recurrence_of": "FAIL-0019",
+   "occurrences": 6
+  },
+  {
+   "id": "FAIL-0060",
+   "date": "2026-12-18T19:26:27Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v4",
+   "experiment_id": "EXP-0020",
+   "category": "data_error",
+   "severity": "medium",
+   "description": "Many evaluations used stale order books",
+   "root_cause": "stale_books",
+   "evidence": "179320 of 3202968 evaluations stale",
+   "corrective_action": "Record books more frequently or lower max_data_age only with fresher feeds",
+   "rule_ids": [
+    "PLAT-F-004",
+    "XARB-13-005"
+   ],
+   "fingerprint": "data_error:stale_books",
+   "recurrence_of": "FAIL-0020",
+   "occurrences": 6
+  },
+  {
+   "id": "FAIL-0061",
+   "date": "2026-12-18T19:26:27Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v4",
+   "experiment_id": "EXP-0020",
+   "category": "liquidity_error",
+   "severity": "medium",
+   "description": "Displayed depth or exchange minimums limited execution",
+   "root_cause": "insufficient_liquidity",
+   "evidence": "21336 evaluations lacked depth/minimums; 0 partial fills",
+   "corrective_action": "Lower max notional or require more depth (risk.min_liquidity_quote)",
+   "rule_ids": [
+    "XARB-3.4-006",
+    "XARB-12-007"
+   ],
+   "fingerprint": "liquidity_error:insufficient_liquidity",
+   "recurrence_of": "FAIL-0021",
+   "occurrences": 6
+  },
+  {
+   "id": "FAIL-0062",
+   "date": "2026-12-18T19:26:27Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v4",
+   "experiment_id": "EXP-0020",
+   "category": "inventory_issue",
+   "severity": "medium",
+   "description": "Pre-funded inventory ran out on one side",
+   "root_cause": "inventory_exhausted",
+   "evidence": "7405 evaluations inventory-limited",
+   "corrective_action": "Model rebalancing (cost) or split inventory differently",
+   "rule_ids": [
+    "PLAT-B-003",
+    "PLAT-B-006",
+    "XARB-4.2-001"
+   ],
+   "fingerprint": "inventory_issue:inventory_exhausted",
+   "recurrence_of": "FAIL-0022",
+   "occurrences": 6
+  },
+  {
+   "id": "FAIL-0063",
+   "date": "2026-12-18T19:26:27Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v4",
+   "experiment_id": "EXP-0020",
+   "category": "fee_calculation_error",
+   "severity": "medium",
+   "description": "1 of 1 trades lost money",
+   "root_cause": "losing_trades_costs_exceeded_positive_gross",
+   "evidence": "{'costs_exceeded_positive_gross': 1}",
+   "corrective_action": "See worst trades; adjust the rule that admitted them",
+   "rule_ids": [],
+   "fingerprint": "fee_calculation_error:losing_trades_costs_exceeded_positive_gross",
+   "recurrence_of": "FAIL-0023",
+   "occurrences": 6
+  },
+  {
+   "id": "FAIL-0064",
+   "date": "2026-12-18T19:34:49Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v5",
+   "experiment_id": "EXP-0021",
+   "category": "fee_calculation_error",
+   "severity": "medium",
+   "description": "Fees taken from the configured default, not the exchange's schedule",
+   "root_cause": "fee_schedule_unverified",
+   "evidence": "default fee used for ['binance']",
+   "corrective_action": "Verify the exchange's taker fee (public market metadata) or set fees.overrides_taker_bps",
+   "rule_ids": [
+    "XARB-3.3-013"
+   ],
+   "fingerprint": "fee_calculation_error:fee_schedule_unverified",
+   "recurrence_of": "FAIL-0019",
+   "occurrences": 7
+  },
+  {
+   "id": "FAIL-0065",
+   "date": "2026-12-18T19:34:49Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v5",
+   "experiment_id": "EXP-0021",
+   "category": "data_error",
+   "severity": "medium",
+   "description": "Many evaluations used stale order books",
+   "root_cause": "stale_books",
+   "evidence": "179320 of 3202962 evaluations stale",
+   "corrective_action": "Record books more frequently or lower max_data_age only with fresher feeds",
+   "rule_ids": [
+    "PLAT-F-004",
+    "XARB-13-005"
+   ],
+   "fingerprint": "data_error:stale_books",
+   "recurrence_of": "FAIL-0020",
+   "occurrences": 7
+  },
+  {
+   "id": "FAIL-0066",
+   "date": "2026-12-18T19:34:49Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v5",
+   "experiment_id": "EXP-0021",
+   "category": "liquidity_error",
+   "severity": "medium",
+   "description": "Displayed depth or exchange minimums limited execution",
+   "root_cause": "insufficient_liquidity",
+   "evidence": "21336 evaluations lacked depth/minimums; 0 partial fills",
+   "corrective_action": "Lower max notional or require more depth (risk.min_liquidity_quote)",
+   "rule_ids": [
+    "XARB-3.4-006",
+    "XARB-12-007"
+   ],
+   "fingerprint": "liquidity_error:insufficient_liquidity",
+   "recurrence_of": "FAIL-0021",
+   "occurrences": 7
+  },
+  {
+   "id": "FAIL-0067",
+   "date": "2026-12-18T19:34:49Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v5",
+   "experiment_id": "EXP-0021",
+   "category": "inventory_issue",
+   "severity": "medium",
+   "description": "Pre-funded inventory ran out on one side",
+   "root_cause": "inventory_exhausted",
+   "evidence": "7406 evaluations inventory-limited",
+   "corrective_action": "Model rebalancing (cost) or split inventory differently",
+   "rule_ids": [
+    "PLAT-B-003",
+    "PLAT-B-006",
+    "XARB-4.2-001"
+   ],
+   "fingerprint": "inventory_issue:inventory_exhausted",
+   "recurrence_of": "FAIL-0022",
+   "occurrences": 7
+  },
+  {
+   "id": "FAIL-0068",
+   "date": "2026-12-18T19:34:49Z",
+   "validation_status": "open",
+   "strategy": "xarb_prefunded",
+   "strategy_version": "xarb_prefunded@v5",
+   "experiment_id": "EXP-0021",
+   "category": "fee_calculation_error",
+   "severity": "medium",
+   "description": "1 of 1 trades lost money",
+   "root_cause": "losing_trades_costs_exceeded_positive_gross",
+   "evidence": "{'costs_exceeded_positive_gross': 1}",
+   "corrective_action": "See worst trades; adjust the rule that admitted them",
+   "rule_ids": [],
+   "fingerprint": "fee_calculation_error:losing_trades_costs_exceeded_positive_gross",
+   "recurrence_of": "FAIL-0023",
+   "occurrences": 7
   }
  ]
 }

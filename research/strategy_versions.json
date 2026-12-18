@@ -1610,6 +1610,135 @@
          }
         }
        }
+      },
+      {
+       "date": "2026-12-18T19:18:21Z",
+       "validation_summary": {
+        "status": "ok",
+        "promotion": "not_promotable",
+        "gates_passed": [
+         "correctness",
+         "data_quality",
+         "risk",
+         "sensitivity"
+        ],
+        "train": {
+         "pnl": 0,
+         "trades": 0,
+         "win_rate": null,
+         "max_drawdown": -6.661338147750939e-16,
+         "equity_max_drawdown": -0.021956439681226625,
+         "fees": 0.0,
+         "slippage": 0.0,
+         "funding_pnl": null,
+         "roi": -0.017985350399603695,
+         "sharpe": null,
+         "profit_factor": null,
+         "liquidations": null,
+         "rejected_orders": 0,
+         "halted": null,
+         "exit_reasons": null,
+         "days": 32.0
+        },
+        "validation": {
+         "pnl": 0,
+         "trades": null,
+         "win_rate": null,
+         "max_drawdown": null,
+         "equity_max_drawdown": null,
+         "fees": null,
+         "slippage": null,
+         "funding_pnl": null,
+         "roi": null,
+         "sharpe": null,
+         "profit_factor": null,
+         "liquidations": null,
+         "rejected_orders": null,
+         "halted": null,
+         "exit_reasons": null,
+         "days": null
+        },
+        "test": {
+         "pnl": -0.006687337199999997,
+         "trades": 1,
+         "win_rate": 0.0,
+         "max_drawdown": -0.0038404612720001063,
+         "equity_max_drawdown": -0.03165321031887747,
+         "fees": 0.006937387199999999,
+         "slippage": 0.011752350000000078,
+         "funding_pnl": null,
+         "roi": -0.026206805682577716,
+         "sharpe": null,
+         "profit_factor": 0.0,
+         "liquidations": null,
+         "rejected_orders": 0,
+         "halted": null,
+         "exit_reasons": null,
+         "days": 17.522
+        },
+        "walk_forward": [
+         0,
+         -0.006687337199999997,
+         0
+        ],
+        "stress": {
+         "fee_x1.5": -0.010156030799999998,
+         "fee_x2": -0.013624724399999996,
+         "slippage_x2": -0.006687337199999997,
+         "latency_x2": -0.006687337199999997
+        },
+        "narrow_conditions": [],
+        "regimes": {
+         "volatility": {
+          "high": {
+           "trades": 1,
+           "net_pnl": -0.006687337199999997,
+           "wins": 0,
+           "win_rate": 0.0
+          }
+         },
+         "trend": {
+          "sideways": {
+           "trades": 1,
+           "net_pnl": -0.006687337199999997,
+           "wins": 0,
+           "win_rate": 0.0
+          }
+         },
+         "liquidity": {
+          "high": {
+           "trades": 1,
+           "net_pnl": -0.006687337199999997,
+           "wins": 0,
+           "win_rate": 0.0
+          }
+         },
+         "shock": {
+          "normal": {
+           "trades": 1,
+           "net_pnl": -0.006687337199999997,
+           "wins": 0,
+           "win_rate": 0.0
+          }
+         },
+         "session": {
+          "us": {
+           "trades": 1,
+           "net_pnl": -0.006687337199999997,
+           "wins": 0,
+           "win_rate": 0.0
+          }
+         },
+         "disruption": {
+          "normal": {
+           "trades": 1,
+           "net_pnl": -0.006687337199999997,
+           "wins": 0,
+           "win_rate": 0.0
+          }
+         }
+        }
+       }
       }
      ]
     },
@@ -2042,6 +2171,316 @@
        "trades": 1,
        "win_rate": 0.0,
        "max_drawdown": -0.03165321031887747,
+       "fees": 0.006937387199999999,
+       "slippage": 0.011752350000000078,
+       "funding_pnl": null,
+       "roi": -0.026206805682577716,
+       "sharpe": null,
+       "profit_factor": 0.0,
+       "liquidations": null,
+       "rejected_orders": 0,
+       "halted": null,
+       "exit_reasons": null,
+       "days": 17.522
+      },
+      "walk_forward": [
+       0,
+       -0.006687337199999997,
+       0
+      ]
+     },
+     "gates_passed": [
+      "correctness",
+      "data_quality",
+      "risk",
+      "sensitivity"
+     ],
+     "approval_status": "pending_validation",
+     "history": []
+    },
+    {
+     "version": "xarb_prefunded@v4",
+     "status": "experimental",
+     "immutable": false,
+     "created": "2026-12-18T19:18:21Z",
+     "previous_version": "xarb_prefunded@baseline",
+     "params": {
+      "mode": "prefunded",
+      "min_net_edge_bps": 5.0,
+      "max_notional_quote": 50.0,
+      "latency_ms": 500,
+      "slippage_buffer_bps": 2.0,
+      "persist_n": 2
+     },
+     "rule_changes": [
+      {
+       "param": "persist_n",
+       "old": 1,
+       "new": 2
+      }
+     ],
+     "rule_ids": [
+      "XARB-3.3-001",
+      "XARB-3.3-002",
+      "XARB-3.3-003",
+      "XARB-3.3-004",
+      "XARB-3.3-005",
+      "XARB-3.3-006",
+      "XARB-3.3-007",
+      "XARB-3.3-008",
+      "XARB-3.3-009",
+      "XARB-3.3-010",
+      "XARB-3.3-011",
+      "XARB-3.3-012",
+      "XARB-3.3-013",
+      "XARB-3.4-001",
+      "XARB-3.4-002",
+      "XARB-3.4-003",
+      "XARB-3.4-004",
+      "XARB-3.4-005",
+      "XARB-3.4-006",
+      "XARB-3.4-007",
+      "XARB-3.4-008",
+      "XARB-4.1-001",
+      "XARB-4.1-002",
+      "XARB-4.1-003",
+      "XARB-4.1-004",
+      "XARB-4.1-005",
+      "XARB-4.1-006",
+      "XARB-4.1-007",
+      "XARB-4.1-008",
+      "XARB-4.1-009",
+      "XARB-4.1-010",
+      "XARB-4.1-011",
+      "XARB-4.2-001",
+      "XARB-4.2-002",
+      "XARB-4.2-003",
+      "XARB-4.2-004",
+      "XARB-4.2-005",
+      "XARB-4.2-006",
+      "XARB-10-001",
+      "XARB-ClassA-001",
+      "XARB-ClassA-002",
+      "XARB-ClassA-003",
+      "XARB-ClassA-004",
+      "XARB-ClassA-005",
+      "PLAT-B-001",
+      "PLAT-B-002",
+      "PLAT-B-003",
+      "PLAT-B-004",
+      "PLAT-B-005",
+      "PLAT-B-006",
+      "ADAPT-CrossExchangeArb-001",
+      "ADAPT-CrossExchangeArb-002",
+      "ADAPT-CrossExchangeArb-003",
+      "ADAPT-CrossExchangeArb-004",
+      "ADAPT-CrossExchangeArb-005",
+      "ADAPT-CrossExchangeArb-006",
+      "ADAPT-CrossExchangeArb-007",
+      "ADAPT-CrossExchangeArb-008"
+     ],
+     "reason": "persistence across snapshots discounts stale single quotes",
+     "experiment_id": "EXP-0020",
+     "backtest_results": {
+      "train": {
+       "pnl": 0,
+       "trades": 0,
+       "win_rate": null,
+       "max_drawdown": -6.661338147750939e-16,
+       "equity_max_drawdown": -0.021956439681226625,
+       "fees": 0.0,
+       "slippage": 0.0,
+       "funding_pnl": null,
+       "roi": -0.017985350399603695,
+       "sharpe": null,
+       "profit_factor": null,
+       "liquidations": null,
+       "rejected_orders": 0,
+       "halted": null,
+       "exit_reasons": null,
+       "days": 32.0
+      },
+      "validation": {
+       "pnl": 0,
+       "trades": null,
+       "win_rate": null,
+       "max_drawdown": null,
+       "equity_max_drawdown": null,
+       "fees": null,
+       "slippage": null,
+       "funding_pnl": null,
+       "roi": null,
+       "sharpe": null,
+       "profit_factor": null,
+       "liquidations": null,
+       "rejected_orders": null,
+       "halted": null,
+       "exit_reasons": null,
+       "days": null
+      }
+     },
+     "out_of_sample_results": {
+      "test": {
+       "pnl": -0.006687337199999997,
+       "trades": 1,
+       "win_rate": 0.0,
+       "max_drawdown": -0.0038404612720001063,
+       "equity_max_drawdown": -0.03165321031887747,
+       "fees": 0.006937387199999999,
+       "slippage": 0.011752350000000078,
+       "funding_pnl": null,
+       "roi": -0.026206805682577716,
+       "sharpe": null,
+       "profit_factor": 0.0,
+       "liquidations": null,
+       "rejected_orders": 0,
+       "halted": null,
+       "exit_reasons": null,
+       "days": 17.522
+      },
+      "walk_forward": [
+       0,
+       -0.006687337199999997,
+       0
+      ]
+     },
+     "gates_passed": [
+      "correctness",
+      "data_quality",
+      "risk",
+      "sensitivity"
+     ],
+     "approval_status": "pending_validation",
+     "history": []
+    },
+    {
+     "version": "xarb_prefunded@v5",
+     "status": "experimental",
+     "immutable": false,
+     "created": "2026-12-18T19:26:27Z",
+     "previous_version": "xarb_prefunded@baseline",
+     "params": {
+      "mode": "prefunded",
+      "min_net_edge_bps": 5.0,
+      "max_notional_quote": 25.0,
+      "latency_ms": 500,
+      "slippage_buffer_bps": 2.0,
+      "persist_n": 1
+     },
+     "rule_changes": [
+      {
+       "param": "max_notional_quote",
+       "old": 50.0,
+       "new": 25.0
+      }
+     ],
+     "rule_ids": [
+      "XARB-3.3-001",
+      "XARB-3.3-002",
+      "XARB-3.3-003",
+      "XARB-3.3-004",
+      "XARB-3.3-005",
+      "XARB-3.3-006",
+      "XARB-3.3-007",
+      "XARB-3.3-008",
+      "XARB-3.3-009",
+      "XARB-3.3-010",
+      "XARB-3.3-011",
+      "XARB-3.3-012",
+      "XARB-3.3-013",
+      "XARB-3.4-001",
+      "XARB-3.4-002",
+      "XARB-3.4-003",
+      "XARB-3.4-004",
+      "XARB-3.4-005",
+      "XARB-3.4-006",
+      "XARB-3.4-007",
+      "XARB-3.4-008",
+      "XARB-4.1-001",
+      "XARB-4.1-002",
+      "XARB-4.1-003",
+      "XARB-4.1-004",
+      "XARB-4.1-005",
+      "XARB-4.1-006",
+      "XARB-4.1-007",
+      "XARB-4.1-008",
+      "XARB-4.1-009",
+      "XARB-4.1-010",
+      "XARB-4.1-011",
+      "XARB-4.2-001",
+      "XARB-4.2-002",
+      "XARB-4.2-003",
+      "XARB-4.2-004",
+      "XARB-4.2-005",
+      "XARB-4.2-006",
+      "XARB-10-001",
+      "XARB-ClassA-001",
+      "XARB-ClassA-002",
+      "XARB-ClassA-003",
+      "XARB-ClassA-004",
+      "XARB-ClassA-005",
+      "PLAT-B-001",
+      "PLAT-B-002",
+      "PLAT-B-003",
+      "PLAT-B-004",
+      "PLAT-B-005",
+      "PLAT-B-006",
+      "ADAPT-CrossExchangeArb-001",
+      "ADAPT-CrossExchangeArb-002",
+      "ADAPT-CrossExchangeArb-003",
+      "ADAPT-CrossExchangeArb-004",
+      "ADAPT-CrossExchangeArb-005",
+      "ADAPT-CrossExchangeArb-006",
+      "ADAPT-CrossExchangeArb-007",
+      "ADAPT-CrossExchangeArb-008"
+     ],
+     "reason": "smaller orders fit displayed depth and minimums",
+     "experiment_id": "EXP-0021",
+     "backtest_results": {
+      "train": {
+       "pnl": 0,
+       "trades": 0,
+       "win_rate": null,
+       "max_drawdown": -6.661338147750939e-16,
+       "equity_max_drawdown": -0.021956439681226625,
+       "fees": 0.0,
+       "slippage": 0.0,
+       "funding_pnl": null,
+       "roi": -0.017985350399603695,
+       "sharpe": null,
+       "profit_factor": null,
+       "liquidations": null,
+       "rejected_orders": 0,
+       "halted": null,
+       "exit_reasons": null,
+       "days": 32.0
+      },
+      "validation": {
+       "pnl": 0,
+       "trades": null,
+       "win_rate": null,
+       "max_drawdown": null,
+       "equity_max_drawdown": null,
+       "fees": null,
+       "slippage": null,
+       "funding_pnl": null,
+       "roi": null,
+       "sharpe": null,
+       "profit_factor": null,
+       "liquidations": null,
+       "rejected_orders": null,
+       "halted": null,
+       "exit_reasons": null,
+       "days": null
+      }
+     },
+     "out_of_sample_results": {
+      "test": {
+       "pnl": -0.006687337199999997,
+       "trades": 1,
+       "win_rate": 0.0,
+       "max_drawdown": -0.0038404612720001063,
+       "equity_max_drawdown": -0.03165321031887747,
        "fees": 0.006937387199999999,
        "slippage": 0.011752350000000078,
        "funding_pnl": null,

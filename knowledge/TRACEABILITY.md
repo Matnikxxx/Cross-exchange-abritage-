@@ -69,45 +69,45 @@ Rules: 824; with an implementation reference: 263; assigned to a strategy: 210; 
 | XARB-3.1-005 | The system must use timestamp-aligned exchange rates. | — | — | — | — | — |
 | XARB-3.1-006 | It must not compare prices using an outdated currency conversion rate. | — | — | — | — | — |
 | XARB-3.2-001 | The agent must verify the conversion ratio using authoritative instrument metadata. | — | — | — | — | — |
-| XARB-3.3-001 | The system must compare actual executable prices rather than last-traded prices. | knowledge/trace.py:4, learning/conformance.py:4, learning/conformance.py:46 (+1) | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-002 | All Costs must include applicable: | learning/analyze.py:68 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-003 | Exchange fees. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-004 | Brokerage commissions. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-005 | Bid/ask spread effects. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-006 | Currency conversion costs. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-007 | Taxes. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-008 | Depositary fees. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-009 | Transfer costs. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-010 | Borrow costs if short-selling is required. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-011 | Market impact. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-012 | Execution slippage. | learning/analyze.py:163, learning/analyze.py:81 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.3-013 | The agent must model fees separately for each market. | learning/analyze.py:74, xarb/opportunity.py:13 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.4-001 | The system must inspect the order book and calculate the volume-weighted execution price. | xarb/opportunity.py:13 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.4-002 | Exchange A\| $100.00\| 50 | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.4-003 | Exchange A\| $100.10\| 100 | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.4-004 | Exchange B bid\| $100.50\| 30 | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.4-005 | Exchange B bid\| $100.40\| 100 | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.4-006 | A trade for 100 shares cannot assume that all 100 shares can be bought for $100.00 or sold | learning/analyze.py:92 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.4-007 | The simulator must consume available order-book levels and calculate actual volume-weighte | learning/analyze.py:81, xarb/opportunity.py:13 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-3.4-008 | Where full depth is unavailable, it must use conservative assumptions and mark the result  | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
+| XARB-3.3-001 | The system must compare actual executable prices rather than last-traded prices. | knowledge/trace.py:4, learning/conformance.py:4, learning/conformance.py:46 (+1) | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-002 | All Costs must include applicable: | learning/analyze.py:68 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-003 | Exchange fees. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-004 | Brokerage commissions. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-005 | Bid/ask spread effects. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-006 | Currency conversion costs. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-007 | Taxes. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-008 | Depositary fees. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-009 | Transfer costs. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-010 | Borrow costs if short-selling is required. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-011 | Market impact. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-012 | Execution slippage. | learning/analyze.py:163, learning/analyze.py:81 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.3-013 | The agent must model fees separately for each market. | learning/analyze.py:74, xarb/opportunity.py:13 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.4-001 | The system must inspect the order book and calculate the volume-weighted execution price. | xarb/opportunity.py:13 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.4-002 | Exchange A\| $100.00\| 50 | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.4-003 | Exchange A\| $100.10\| 100 | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.4-004 | Exchange B bid\| $100.50\| 30 | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.4-005 | Exchange B bid\| $100.40\| 100 | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.4-006 | A trade for 100 shares cannot assume that all 100 shares can be bought for $100.00 or sold | learning/analyze.py:92 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.4-007 | The simulator must consume available order-book levels and calculate actual volume-weighte | learning/analyze.py:81, xarb/opportunity.py:13 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-3.4-008 | Where full depth is unavailable, it must use conservative assumptions and mark the result  | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
 | XARB-4-001 | The agent must investigate two execution approaches. | — | — | — | — | — |
-| XARB-4.1-001 | A relatively cheaper venue. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-002 | A relatively more expensive venue. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-003 | Both legs should be coordinated. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-004 | The system must model: | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-005 | Different execution speeds. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-006 | Partial fills. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-007 | Unfilled orders. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-008 | Price changes between legs. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-009 | Order cancellation. | latency/analysis.py:2, learning/analyze.py:98, learning/conformance.py:4 (+1) | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-010 | Residual exposure. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.1-011 | The two legs must not be assumed to execute simultaneously simply because they were submit | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+1) | 90 | LES-0005, LES-0006, LES-0007 |
-| XARB-4.2-001 | When securities cannot be transferred immediately between markets, the system must model s | learning/analyze.py:103, perp/cross.py:2 | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+5) | 162 | LES-0003, LES-0004, LES-0005, LES-0006 (+2) |
-| XARB-4.2-002 | USD capital allocated to the US venue. | learning/conformance.py:4, learning/conformance.py:50, xstat/strategy.py:3 | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+5) | 162 | LES-0003, LES-0004, LES-0005, LES-0006 (+2) |
-| XARB-4.2-003 | GBP capital allocated to the UK venue. | — | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+5) | 162 | LES-0003, LES-0004, LES-0005, LES-0006 (+2) |
-| XARB-4.2-004 | The system must not assume that cash or securities can move instantly between exchanges. | — | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+5) | 162 | LES-0003, LES-0004, LES-0005, LES-0006 (+2) |
-| XARB-4.2-005 | If a strategy requires short selling, it must model borrowing availability and associated  | — | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+5) | 162 | LES-0003, LES-0004, LES-0005, LES-0006 (+2) |
-| XARB-4.2-006 | The system should investigate whether pre-positioned securities and cash are required for  | — | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+5) | 162 | LES-0003, LES-0004, LES-0005, LES-0006 (+2) |
+| XARB-4.1-001 | A relatively cheaper venue. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-002 | A relatively more expensive venue. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-003 | Both legs should be coordinated. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-004 | The system must model: | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-005 | Different execution speeds. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-006 | Partial fills. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-007 | Unfilled orders. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-008 | Price changes between legs. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-009 | Order cancellation. | latency/analysis.py:2, learning/analyze.py:98, learning/conformance.py:4 (+1) | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-010 | Residual exposure. | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.1-011 | The two legs must not be assumed to execute simultaneously simply because they were submit | — | latency_persistence, xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+4) | 144 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-4.2-001 | When securities cannot be transferred immediately between markets, the system must model s | learning/analyze.py:103, perp/cross.py:2 | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+8) | 216 | LES-0003, LES-0004, LES-0005, LES-0006 (+4) |
+| XARB-4.2-002 | USD capital allocated to the US venue. | learning/conformance.py:4, learning/conformance.py:50, xstat/strategy.py:3 | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+8) | 216 | LES-0003, LES-0004, LES-0005, LES-0006 (+4) |
+| XARB-4.2-003 | GBP capital allocated to the UK venue. | — | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+8) | 216 | LES-0003, LES-0004, LES-0005, LES-0006 (+4) |
+| XARB-4.2-004 | The system must not assume that cash or securities can move instantly between exchanges. | — | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+8) | 216 | LES-0003, LES-0004, LES-0005, LES-0006 (+4) |
+| XARB-4.2-005 | If a strategy requires short selling, it must model borrowing availability and associated  | — | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+8) | 216 | LES-0003, LES-0004, LES-0005, LES-0006 (+4) |
+| XARB-4.2-006 | The system should investigate whether pre-positioned securities and cash are required for  | — | xarb_prefunded, xarb_transfer, xstat | EXP-0005, EXP-0006, EXP-0007, EXP-0008 (+8) | 216 | LES-0003, LES-0004, LES-0005, LES-0006 (+4) |
 | XARB-5-001 | The agent must create an instrument-equivalence registry. | — | — | — | — | — |
 | XARB-5-002 | Each candidate should include: | — | — | — | — | — |
 | XARB-5-003 | Company name. | — | — | — | — | — |
@@ -229,12 +229,12 @@ Rules: 824; with an implementation reference: 263; assigned to a strategy: 210; 
 | XARB-9-018 | Available liquidity disappears. | — | latency_persistence | EXP-0012 | 18 | — |
 | XARB-9-019 | The security becomes temporarily restricted. | — | latency_persistence | EXP-0012 | 18 | — |
 | XARB-9-020 | The agent must retain unsuccessful experiments. | — | latency_persistence | EXP-0012 | 18 | — |
-| XARB-10-001 | Every detected opportunity must receive one of the following classifications. | scanner/live.py:2, xarb/opportunity.py:13 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-ClassA-001 | Economically equivalent securities. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-ClassA-002 | Valid timestamped prices. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-ClassA-003 | Sufficient order-book depth. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-ClassA-004 | Positive net spread after all modelled costs. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| XARB-ClassA-005 | Feasible execution and settlement assumptions. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
+| XARB-10-001 | Every detected opportunity must receive one of the following classifications. | scanner/live.py:2, xarb/opportunity.py:13 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-ClassA-001 | Economically equivalent securities. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-ClassA-002 | Valid timestamped prices. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-ClassA-003 | Sufficient order-book depth. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-ClassA-004 | Positive net spread after all modelled costs. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| XARB-ClassA-005 | Feasible execution and settlement assumptions. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
 | XARB-ClassB-001 | Equivalent instruments. | — | xarb_transfer | — | — | — |
 | XARB-ClassB-002 | Apparent positive net spread. | — | xarb_transfer | — | — | — |
 | XARB-ClassB-003 | Missing or incomplete execution information. | — | xarb_transfer | — | — | — |
@@ -555,12 +555,12 @@ Rules: 824; with an implementation reference: 263; assigned to a strategy: 210; 
 | PLAT-A-005 | Withdrawal and deposit costs. | — | xarb_transfer | — | — | — |
 | PLAT-A-006 | Transfer delays. | — | xarb_transfer | — | — | — |
 | PLAT-A-007 | Capital requirements. | — | xarb_transfer | — | — | — |
-| PLAT-B-001 | Maintaining balances on multiple exchanges. | risk/manager.py:5 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| PLAT-B-002 | Simultaneous buy/sell execution simulation. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| PLAT-B-003 | Inventory management. | learning/analyze.py:103, risk/manager.py:5 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| PLAT-B-004 | Partial fills. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| PLAT-B-005 | Legging risk. | learning/analyze.py:98 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| PLAT-B-006 | Rebalancing costs. | learning/analyze.py:103 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
+| PLAT-B-001 | Maintaining balances on multiple exchanges. | risk/manager.py:5 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| PLAT-B-002 | Simultaneous buy/sell execution simulation. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| PLAT-B-003 | Inventory management. | learning/analyze.py:103, risk/manager.py:5 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| PLAT-B-004 | Partial fills. | — | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| PLAT-B-005 | Legging risk. | learning/analyze.py:98 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| PLAT-B-006 | Rebalancing costs. | learning/analyze.py:103 | xarb_prefunded | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
 | PLAT-C-001 | Perpetual contract price differences. | perp/cross.py:2, scanner/live.py:2 | perp_basis, perp_cross | EXP-0001, EXP-0002, EXP-0003, EXP-0004 (+4) | 146 | LES-0001, LES-0002, LES-0008, LES-0009 |
 | PLAT-C-002 | Funding rates. | perp/cross.py:2, scanner/live.py:2 | perp_basis, perp_cross | EXP-0001, EXP-0002, EXP-0003, EXP-0004 (+4) | 146 | LES-0001, LES-0002, LES-0008, LES-0009 |
 | PLAT-C-003 | Basis differences. | perp/cross.py:2 | perp_basis, perp_cross | EXP-0001, EXP-0002, EXP-0003, EXP-0004 (+4) | 146 | LES-0001, LES-0002, LES-0008, LES-0009 |
@@ -672,7 +672,7 @@ Rules: 824; with an implementation reference: 263; assigned to a strategy: 210; 
 | PLAT-8-047 | Keep or reject the modification. | knowledge/trace.py:4, learning/cycle.py:1, learning/cycle.py:3 | — | — | — | — |
 | PLAT-8-048 | Never silently change strategy rules. | learning/cycle.py:3, learning/versions.py:2 | — | — | — | — |
 | PLAT-8-049 | Never delete unsuccessful experiments. | learning/cycle.py:3, learning/records.py:9 | — | — | — | — |
-| PLAT-8-050 | Never claim the system has learned something unless a specific lesson has been recorded an | learning/cycle.py:280, learning/cycle.py:3 | — | — | — | LES-0001, LES-0002, LES-0003, LES-0004 (+6) |
+| PLAT-8-050 | Never claim the system has learned something unless a specific lesson has been recorded an | learning/cycle.py:280, learning/cycle.py:3 | — | — | — | LES-0001, LES-0002, LES-0003, LES-0004 (+8) |
 | PLAT-8-051 | Maintain: | — | — | — | — | — |
 | PLAT-8-052 | research/experiment_registry.json | knowledge/trace.py:2, learning/records.py:9 | — | — | — | — |
 | PLAT-8-053 | research/failure_database.json | knowledge/trace.py:2, learning/records.py:9 | — | — | — | — |
@@ -681,7 +681,7 @@ Rules: 824; with an implementation reference: 263; assigned to a strategy: 210; 
 | PLAT-8-056 | research/backtest_history.json | knowledge/trace.py:2, learning/records.py:9 | — | — | — | — |
 | PLAT-8-057 | research/research_journal.md | knowledge/trace.py:2, learning/records.py:9 | — | — | — | — |
 | PLAT-8-058 | Read these records before proposing new experiments. | learning/cycle.py:3 | — | — | — | — |
-| PLAT-8-059 | Avoid repeating previous failed experiments without a documented justification. | learning/cycle.py:280, learning/cycle.py:3 | — | — | — | LES-0001, LES-0002, LES-0003, LES-0004 (+6) |
+| PLAT-8-059 | Avoid repeating previous failed experiments without a documented justification. | learning/cycle.py:280, learning/cycle.py:3 | — | — | — | LES-0001, LES-0002, LES-0003, LES-0004 (+8) |
 | PLAT-9-001 | Create an immutable baseline from my original strategy documentation. | learning/versions.py:2 | — | — | — | — |
 | PLAT-9-002 | The original rules must never be overwritten by AI experimentation. | knowledge/baseline.py:2, learning/cycle.py:3, learning/records.py:9 (+1) | — | — | — | — |
 | PLAT-9-003 | Every modification must have: | learning/versions.py:2 | — | — | — | — |
@@ -754,14 +754,14 @@ Rules: 824; with an implementation reference: 263; assigned to a strategy: 210; 
 | ADAPT-Scope-001 | `STATISTICAL_ARBITRAGE_STRATEGY.md` | — | — | — | — | — |
 | ADAPT-Scope-002 | `CROSS_EXCHANGE_ARBITRAGE_STRATEGY.md` | — | — | — | — | — |
 | ADAPT-Scope-003 | They were written for stocks. The repository is now cryptocurrency-only. This file records | — | — | — | — | — |
-| ADAPT-CrossExchangeArb-001 | \| §1 "equivalent securities in different markets" \| The same spot pair (canonical base and | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| ADAPT-CrossExchangeArb-002 | \| §1.3 "convert prices into a common currency" \| **Not done.** USD, USDT and USDC are neve | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| ADAPT-CrossExchangeArb-003 | \| §1.4 "share ratios, instrument differences" \| Not applicable to spot. Derivatives are ex | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| ADAPT-CrossExchangeArb-004 | \| §2 types (ADR, dual listing, ...) \| Only "identical fungible instrument" applies \| No AD | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| ADAPT-CrossExchangeArb-005 | \| §5 equivalence classes \| Class 1 only (identical fungible). Symbols that merely look ali | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| ADAPT-CrossExchangeArb-006 | \| Settlement and transfer \| Pre-funded inventory is the default. The transfer mode models  | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| ADAPT-CrossExchangeArb-007 | \| §10 classes \| A (executable, net > 0 after book walk, fees, buffer and latency risk), B  | xarb/opportunity.py:13 | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
-| ADAPT-CrossExchangeArb-008 | \| §6 data \| Recorded order-book snapshots are needed for executable research. Candle-close | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 | 72 | LES-0005, LES-0006, LES-0007 |
+| ADAPT-CrossExchangeArb-001 | \| §1 "equivalent securities in different markets" \| The same spot pair (canonical base and | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| ADAPT-CrossExchangeArb-002 | \| §1.3 "convert prices into a common currency" \| **Not done.** USD, USDT and USDC are neve | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| ADAPT-CrossExchangeArb-003 | \| §1.4 "share ratios, instrument differences" \| Not applicable to spot. Derivatives are ex | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| ADAPT-CrossExchangeArb-004 | \| §2 types (ADR, dual listing, ...) \| Only "identical fungible instrument" applies \| No AD | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| ADAPT-CrossExchangeArb-005 | \| §5 equivalence classes \| Class 1 only (identical fungible). Symbols that merely look ali | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| ADAPT-CrossExchangeArb-006 | \| Settlement and transfer \| Pre-funded inventory is the default. The transfer mode models  | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| ADAPT-CrossExchangeArb-007 | \| §10 classes \| A (executable, net > 0 after book walk, fees, buffer and latency risk), B  | xarb/opportunity.py:13 | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
+| ADAPT-CrossExchangeArb-008 | \| §6 data \| Recorded order-book snapshots are needed for executable research. Candle-close | — | xarb_prefunded, xarb_transfer | EXP-0008, EXP-0009, EXP-0010, EXP-0011 (+3) | 126 | LES-0005, LES-0006, LES-0007, LES-0011 (+1) |
 | ADAPT-StatisticalArbit-001 | \| Universe (§5) \| Spot pairs on one exchange, one quote currency \| Avoids cross-exchange a | — | statarb_pairs | — | — | — |
 | ADAPT-StatisticalArbit-002 | \| §5.8 spread stability \| Half-sample mean shift (> 1 sd) and variance ratio (outside [1/3 | — | statarb_pairs | — | — | — |
 | ADAPT-StatisticalArbit-003 | \| §5.6 multiple testing \| Benjamini-Hochberg FDR on Engle-Granger p-values. Holm is availa | — | statarb_pairs | — | — | — |
