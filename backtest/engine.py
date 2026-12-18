@@ -33,6 +33,10 @@ class Context:
     def bar(self, exchange, symbol):
         return self._e.broker.bars.get((exchange, symbol))
 
+    def funding(self, exchange, asset):
+        """Realised funding settlements seen so far [(ts, rate)] (never future ones)."""
+        return self._e.funding_seen.get((exchange, asset), [])
+
     def pending(self, trade_id=None):
         return [o for o in self._e.pending if trade_id is None or o.trade_id == trade_id]
 
@@ -55,9 +59,10 @@ class Engine:
         self._last_rec = None
         self.ctx = Context(self)
         self.events = 0
+        self.funding_seen: dict[tuple, list] = {}
 
     # ---- one batch ------------------------------------------------------------------------
-    def step(self, ts: int, bars=(), books=()):
+    def step(self, ts: int, bars=(), books=(), fundings=()):
         self.now = ts + (self.bar_ms or 0) if bars else ts
         for ex, sym, bar in bars:
             self.broker.on_bar(ex, sym, bar)
@@ -73,6 +78,10 @@ class Engine:
         for ob in books:
             if ob.bids and ob.asks:
                 self.portfolio.mark(ob.exchange, ob.symbol, (ob.bids[0][0] + ob.asks[0][0]) / 2)
+        for ex, asset, rate in fundings:                  # settle at this timestamp's marks, before the strategy decides
+            self.portfolio.apply_funding(ex, asset, rate, self.now)
+            self.funding_seen.setdefault((ex, asset), []).append((self.now, rate))
+        self.events += len(fundings)
         if self.risk is not None:
             self.risk.update(self.portfolio, self.now)
         groups: dict[str, list] = {}
@@ -126,17 +135,17 @@ class Engine:
 
     # ---- drive from a chronological iterator -------------------------------------------------
     def run(self, events: Iterable[tuple]):
-        """events: chronological (ts, kind, payload); kind 'bar' payload (ex, sym, (ts,o,h,l,c,v)), kind 'book' payload OrderBook.
-        Raises if the iterator goes backwards in time (protects against leaked future data)."""
-        cur, bars, books = None, [], []
+        """events: chronological (ts, kind, payload); kind 'bar' payload (ex, sym, (ts,o,h,l,c,v)), kind 'book' payload OrderBook,
+        kind 'funding' payload (ex, asset, rate). Raises if the iterator goes backwards in time (protects against leaked future data)."""
+        cur, batch = None, {"bar": [], "book": [], "funding": []}
         for ts, kind, payload in events:
             if cur is not None and ts < cur:
                 raise ValueError(f"events out of order: {ts} after {cur}")
             if cur is not None and ts != cur:
-                self.step(cur, bars, books)
-                bars, books = [], []
+                self.step(cur, batch["bar"], batch["book"], batch["funding"])
+                batch = {"bar": [], "book": [], "funding": []}
             cur = ts
-            (bars if kind == "bar" else books).append(payload)
+            batch[kind].append(payload)
         if cur is not None:
-            self.step(cur, bars, books)
+            self.step(cur, batch["bar"], batch["book"], batch["funding"])
         return self

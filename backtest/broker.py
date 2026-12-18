@@ -16,16 +16,19 @@ from .portfolio import FillRec, Order
 
 class SimBroker:
     def __init__(self, fees_bps: dict, *, slippage_bps=5.0, latency_ms=500, max_participation=0.1, max_wait_ms=5000,
-                 tf_ms=None, latency_by_exchange=None, fee_multiplier=1.0):
+                 tf_ms=None, latency_by_exchange=None, fee_multiplier=1.0, fees_by_symbol=None):
         self.fees_bps, self.slip, self.latency = fees_bps, slippage_bps, latency_ms
         self.lat_ex = latency_by_exchange or {}
         self.part, self.max_wait, self.tf_ms, self.fee_mult = max_participation, max_wait_ms, tf_ms, fee_multiplier
         self.bars: dict[tuple, tuple] = {}      # (ex, sym) -> (ts, o, h, l, c, v) latest bar seen
         self.books: dict[tuple, object] = {}    # (ex, sym) -> OrderBook latest seen
         self.failed: list[dict] = []
+        self.fees_by_symbol = fees_by_symbol or {}  # (exchange, symbol) -> bps, e.g. spot vs perp taker on one exchange
 
-    def fee(self, exchange, notional):
-        bps = self.fees_bps.get(exchange, self.fees_bps.get("default", 10.0))
+    def fee(self, exchange, notional, symbol=None):
+        bps = self.fees_by_symbol.get((exchange, symbol)) if symbol else None
+        if bps is None:
+            bps = self.fees_bps.get(exchange, self.fees_bps.get("default", 10.0))
         return notional * bps * self.fee_mult / 1e4
 
     def lat(self, exchange):
@@ -52,7 +55,7 @@ class SimBroker:
             ref = o.ref_price or f.best
             slip = (f.notional - f.filled * ref) if o.side == "buy" else (f.filled * ref - f.notional)
             return FillRec(o.id, o.trade_id, ob.local_ts_ms, o.exchange, o.symbol, o.side, f.filled, f.avg,
-                           self.fee(o.exchange, f.notional), slip, o.qty, "book")
+                           self.fee(o.exchange, f.notional, o.symbol), slip, o.qty, "book")
         bar = self.bars.get(k)
         if bar is None:
             return None
@@ -72,4 +75,4 @@ class SimBroker:
             self.failed.append({"order": o.id, "ts": now, "reason": "zero_volume_bar"})
             return "failed"
         slip = abs(px - op) * qty
-        return FillRec(o.id, o.trade_id, ts, o.exchange, o.symbol, o.side, qty, px, self.fee(o.exchange, qty * px), slip, o.qty, "candle")
+        return FillRec(o.id, o.trade_id, ts, o.exchange, o.symbol, o.side, qty, px, self.fee(o.exchange, qty * px, o.symbol), slip, o.qty, "candle")

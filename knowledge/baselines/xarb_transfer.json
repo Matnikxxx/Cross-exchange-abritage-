@@ -1,0 +1,93 @@
+{
+ "strategy_id": "xarb_transfer",
+ "version": "xarb_transfer@baseline",
+ "status": "baseline",
+ "immutable": true,
+ "letter": "A",
+ "title": "Spot-to-spot arbitrage with transfers (withdraw/deposit between exchanges)",
+ "family": "xarb",
+ "runner": "xarb",
+ "data": "order books",
+ "spec": [
+  "strategies/CROSS_EXCHANGE_ARBITRAGE_STRATEGY.md",
+  "strategies/PLATFORM_REQUIREMENTS_SPEC.md#A",
+  "strategies/CRYPTO_ADAPTATION.md"
+ ],
+ "rule_ids": [
+  "XARB-4.2-001",
+  "XARB-4.2-002",
+  "XARB-4.2-003",
+  "XARB-4.2-004",
+  "XARB-4.2-005",
+  "XARB-4.2-006",
+  "XARB-ClassB-001",
+  "XARB-ClassB-002",
+  "XARB-ClassB-003",
+  "PLAT-A-001",
+  "PLAT-A-002",
+  "PLAT-A-003",
+  "PLAT-A-004",
+  "PLAT-A-005",
+  "PLAT-A-006",
+  "PLAT-A-007",
+  "ADAPT-CrossExchangeArb-001",
+  "ADAPT-CrossExchangeArb-002",
+  "ADAPT-CrossExchangeArb-003",
+  "ADAPT-CrossExchangeArb-004",
+  "ADAPT-CrossExchangeArb-005",
+  "ADAPT-CrossExchangeArb-006",
+  "ADAPT-CrossExchangeArb-007",
+  "ADAPT-CrossExchangeArb-008"
+ ],
+ "params": {
+  "mode": "transfer",
+  "min_net_edge_bps": 5.0,
+  "max_notional_quote": 50.0,
+  "latency_ms": 500,
+  "slippage_buffer_bps": 2.0,
+  "transfer_delay_min": 30,
+  "transfer_fee_quote": 5.0,
+  "transfer_risk_z": 2.0,
+  "transfer_vol_bps_per_sqrt_min": 15.0,
+  "persist_n": 1
+ },
+ "param_space": {
+  "min_net_edge_bps": {
+   "type": "number",
+   "min": 0,
+   "max": 100
+  },
+  "max_notional_quote": {
+   "type": "number",
+   "min": 10,
+   "max": 5000
+  },
+  "latency_ms": {
+   "type": "int",
+   "min": 50,
+   "max": 10000
+  },
+  "slippage_buffer_bps": {
+   "type": "number",
+   "min": 0,
+   "max": 50
+  },
+  "persist_n": {
+   "type": "int",
+   "min": 1,
+   "max": 20
+  },
+  "transfer_delay_min": {
+   "type": "number",
+   "min": 1,
+   "max": 1440
+  },
+  "transfer_fee_quote": {
+   "type": "number",
+   "min": 0,
+   "max": 100
+  }
+ },
+ "note": "Withdrawal/deposit status cannot be verified from public endpoints, so every transfer opportunity is class B (potentially valid) and is never executed in simulation (spec section 10).",
+ "derivation": "Numeric thresholds are NOT given by the owner's Markdown; these are the platform's documented defaults that implement the listed rules. They are frozen here as the permanent comparison point."
+}

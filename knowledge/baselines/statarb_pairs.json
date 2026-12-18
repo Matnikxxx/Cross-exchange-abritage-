@@ -1,0 +1,107 @@
+{
+ "strategy_id": "statarb_pairs",
+ "version": "statarb_pairs@baseline",
+ "status": "baseline",
+ "immutable": true,
+ "letter": "STAT",
+ "title": "Statistical arbitrage pairs (single exchange, cointegration)",
+ "family": "statarb",
+ "runner": "statarb",
+ "data": "spot candles, one exchange",
+ "spec": [
+  "strategies/STATISTICAL_ARBITRAGE_STRATEGY.md",
+  "strategies/CRYPTO_ADAPTATION.md"
+ ],
+ "rule_ids": [
+  "STAT-3.3-001",
+  "STAT-3.3-002",
+  "STAT-3.3-003",
+  "STAT-3.3-004",
+  "STAT-3.3-005",
+  "STAT-3.3-006",
+  "STAT-3.3-007",
+  "STAT-3.5-001",
+  "STAT-3.5-002",
+  "STAT-3.5-003",
+  "STAT-3.5-004",
+  "STAT-3.5-005",
+  "STAT-3.5-006",
+  "STAT-3.5-007",
+  "STAT-3.5-008",
+  "STAT-3.5-009",
+  "STAT-4-001",
+  "STAT-4-002",
+  "STAT-4-003",
+  "STAT-4-004",
+  "STAT-4-005",
+  "STAT-4-006",
+  "STAT-4-007",
+  "STAT-4-008",
+  "STAT-4-009",
+  "STAT-4-010",
+  "STAT-4-011",
+  "STAT-4-012",
+  "STAT-4-013",
+  "STAT-4-014",
+  "STAT-4-015",
+  "STAT-4-016",
+  "STAT-4-017",
+  "ADAPT-StatisticalArbit-001",
+  "ADAPT-StatisticalArbit-002",
+  "ADAPT-StatisticalArbit-003",
+  "ADAPT-StatisticalArbit-004",
+  "ADAPT-StatisticalArbit-005",
+  "ADAPT-StatisticalArbit-006",
+  "ADAPT-StatisticalArbit-007"
+ ],
+ "params": {
+  "z_entry": 2.0,
+  "z_exit": 0.5,
+  "z_stop": 3.5,
+  "lookback": 120,
+  "hedge_method": "rolling",
+  "spread_type": "hedge",
+  "max_hold_bars": 240,
+  "pair_notional_pct": 0.4,
+  "allow_short": true,
+  "exchange": "okx",
+  "pair": [
+   "ETH/USDT",
+   "BTC/USDT"
+  ],
+  "timeframe": "1h"
+ },
+ "param_space": {
+  "z_entry": {
+   "type": "number",
+   "min": 1,
+   "max": 4
+  },
+  "z_exit": {
+   "type": "number",
+   "min": 0,
+   "max": 2
+  },
+  "z_stop": {
+   "type": "number",
+   "min": 2,
+   "max": 10
+  },
+  "lookback": {
+   "type": "int",
+   "min": 20,
+   "max": 1000
+  },
+  "max_hold_bars": {
+   "type": "int",
+   "min": 5,
+   "max": 2000
+  },
+  "pair_notional_pct": {
+   "type": "number",
+   "min": 0.05,
+   "max": 0.9
+  }
+ },
+ "derivation": "Numeric thresholds are NOT given by the owner's Markdown; these are the platform's documented defaults that implement the listed rules. They are frozen here as the permanent comparison point."
+}

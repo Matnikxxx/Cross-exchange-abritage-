@@ -1,0 +1,104 @@
+{
+ "strategy_id": "latency_persistence",
+ "version": "latency_persistence@baseline",
+ "status": "baseline",
+ "immutable": true,
+ "letter": "F",
+ "title": "Latency-sensitive arbitrage: execute only persistent, fresh opportunities",
+ "family": "xarb",
+ "runner": "xarb",
+ "data": "order books with exchange and receipt timestamps",
+ "spec": [
+  "strategies/PLATFORM_REQUIREMENTS_SPEC.md#F"
+ ],
+ "rule_ids": [
+  "XARB-2.1-001",
+  "XARB-2.1-002",
+  "XARB-2.1-003",
+  "XARB-2.1-004",
+  "XARB-2.1-005",
+  "XARB-2.1-006",
+  "XARB-2.1-007",
+  "XARB-4.1-001",
+  "XARB-4.1-002",
+  "XARB-4.1-003",
+  "XARB-4.1-004",
+  "XARB-4.1-005",
+  "XARB-4.1-006",
+  "XARB-4.1-007",
+  "XARB-4.1-008",
+  "XARB-4.1-009",
+  "XARB-4.1-010",
+  "XARB-4.1-011",
+  "XARB-9-001",
+  "XARB-9-002",
+  "XARB-9-003",
+  "XARB-9-004",
+  "XARB-9-005",
+  "XARB-9-006",
+  "XARB-9-007",
+  "XARB-9-008",
+  "XARB-9-009",
+  "XARB-9-010",
+  "XARB-9-011",
+  "XARB-9-012",
+  "XARB-9-013",
+  "XARB-9-014",
+  "XARB-9-015",
+  "XARB-9-016",
+  "XARB-9-017",
+  "XARB-9-018",
+  "XARB-9-019",
+  "XARB-9-020",
+  "PLAT-F-001",
+  "PLAT-F-002",
+  "PLAT-F-003",
+  "PLAT-F-004",
+  "PLAT-F-005",
+  "PLAT-F-006",
+  "PLAT-F-007"
+ ],
+ "params": {
+  "mode": "prefunded",
+  "min_net_edge_bps": 5.0,
+  "max_notional_quote": 50.0,
+  "latency_ms": 1000,
+  "slippage_buffer_bps": 2.0,
+  "persist_n": 2,
+  "max_age_ms": 2000
+ },
+ "param_space": {
+  "min_net_edge_bps": {
+   "type": "number",
+   "min": 0,
+   "max": 100
+  },
+  "max_notional_quote": {
+   "type": "number",
+   "min": 10,
+   "max": 5000
+  },
+  "latency_ms": {
+   "type": "int",
+   "min": 50,
+   "max": 10000
+  },
+  "slippage_buffer_bps": {
+   "type": "number",
+   "min": 0,
+   "max": 50
+  },
+  "persist_n": {
+   "type": "int",
+   "min": 1,
+   "max": 20
+  },
+  "max_age_ms": {
+   "type": "int",
+   "min": 250,
+   "max": 30000
+  }
+ },
+ "note": "Baseline assumes a cloud runner (1 s per-leg latency) and requires the opportunity to persist 2 consecutive evaluations on books no older than 2 s.",
+ "derivation": "Numeric thresholds are NOT given by the owner's Markdown; these are the platform's documented defaults that implement the listed rules. They are frozen here as the permanent comparison point."
+}

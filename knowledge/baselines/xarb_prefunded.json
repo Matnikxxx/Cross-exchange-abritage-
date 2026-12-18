@@ -1,0 +1,112 @@
+{
+ "strategy_id": "xarb_prefunded",
+ "version": "xarb_prefunded@baseline",
+ "status": "baseline",
+ "immutable": true,
+ "letter": "B",
+ "title": "Pre-funded cross-exchange spot arbitrage",
+ "family": "xarb",
+ "runner": "xarb",
+ "data": "order books (live recordings or Tardis history)",
+ "spec": [
+  "strategies/CROSS_EXCHANGE_ARBITRAGE_STRATEGY.md",
+  "strategies/PLATFORM_REQUIREMENTS_SPEC.md#B",
+  "strategies/CRYPTO_ADAPTATION.md"
+ ],
+ "rule_ids": [
+  "XARB-3.3-001",
+  "XARB-3.3-002",
+  "XARB-3.3-003",
+  "XARB-3.3-004",
+  "XARB-3.3-005",
+  "XARB-3.3-006",
+  "XARB-3.3-007",
+  "XARB-3.3-008",
+  "XARB-3.3-009",
+  "XARB-3.3-010",
+  "XARB-3.3-011",
+  "XARB-3.3-012",
+  "XARB-3.3-013",
+  "XARB-3.4-001",
+  "XARB-3.4-002",
+  "XARB-3.4-003",
+  "XARB-3.4-004",
+  "XARB-3.4-005",
+  "XARB-3.4-006",
+  "XARB-3.4-007",
+  "XARB-3.4-008",
+  "XARB-4.1-001",
+  "XARB-4.1-002",
+  "XARB-4.1-003",
+  "XARB-4.1-004",
+  "XARB-4.1-005",
+  "XARB-4.1-006",
+  "XARB-4.1-007",
+  "XARB-4.1-008",
+  "XARB-4.1-009",
+  "XARB-4.1-010",
+  "XARB-4.1-011",
+  "XARB-4.2-001",
+  "XARB-4.2-002",
+  "XARB-4.2-003",
+  "XARB-4.2-004",
+  "XARB-4.2-005",
+  "XARB-4.2-006",
+  "XARB-10-001",
+  "XARB-ClassA-001",
+  "XARB-ClassA-002",
+  "XARB-ClassA-003",
+  "XARB-ClassA-004",
+  "XARB-ClassA-005",
+  "PLAT-B-001",
+  "PLAT-B-002",
+  "PLAT-B-003",
+  "PLAT-B-004",
+  "PLAT-B-005",
+  "PLAT-B-006",
+  "ADAPT-CrossExchangeArb-001",
+  "ADAPT-CrossExchangeArb-002",
+  "ADAPT-CrossExchangeArb-003",
+  "ADAPT-CrossExchangeArb-004",
+  "ADAPT-CrossExchangeArb-005",
+  "ADAPT-CrossExchangeArb-006",
+  "ADAPT-CrossExchangeArb-007",
+  "ADAPT-CrossExchangeArb-008"
+ ],
+ "params": {
+  "mode": "prefunded",
+  "min_net_edge_bps": 5.0,
+  "max_notional_quote": 50.0,
+  "latency_ms": 500,
+  "slippage_buffer_bps": 2.0,
+  "persist_n": 1
+ },
+ "param_space": {
+  "min_net_edge_bps": {
+   "type": "number",
+   "min": 0,
+   "max": 100
+  },
+  "max_notional_quote": {
+   "type": "number",
+   "min": 10,
+   "max": 5000
+  },
+  "latency_ms": {
+   "type": "int",
+   "min": 50,
+   "max": 10000
+  },
+  "slippage_buffer_bps": {
+   "type": "number",
+   "min": 0,
+   "max": 50
+  },
+  "persist_n": {
+   "type": "int",
+   "min": 1,
+   "max": 20
+  }
+ },
+ "derivation": "Numeric thresholds are NOT given by the owner's Markdown; these are the platform's documented defaults that implement the listed rules. They are frozen here as the permanent comparison point."
+}

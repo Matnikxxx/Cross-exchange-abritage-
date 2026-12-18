@@ -42,6 +42,8 @@ class XArbStrategy:
         self.class_counts, self.reason_counts = Counter(), Counter()
         self.leg_mismatches = 0
         self.evaluations = 0
+        self.streak: dict[tuple, int] = {}         # consecutive class-A evaluations per (group, buy, sell)
+        self.status_counts = Counter()
 
     def _inventory(self, pf, ctx, sym):
         b, q = base_quote(sym)
@@ -77,11 +79,15 @@ class XArbStrategy:
                                  inv(b)[0], inv(s)[1], now=ctx.now)
                     self.evaluations += 1
                     self.class_counts[r["class"]] += 1
+                    self.status_counts[r["status"]] += 1
+                    k = (g, b, s)
+                    self.streak[k] = self.streak.get(k, 0) + 1 if r["class"] == "A" else 0
+                    r["persistence"] = self.streak[k]
                     if r["reason"]:
                         self.reason_counts[r["reason"]] += 1
                     if r["class"] in ("A", "B") or r.get("gross_spread_bps", -1) > 0:
                         self._log(ctx.now, g, r)
-                    if r["class"] == "A" and (best is None or r["net_profit"] > best["net_profit"]):
+                    if r["class"] == "A" and r["persistence"] >= self.p.persist_n and (best is None or r["net_profit"] > best["net_profit"]):
                         best = r
             if best:
                 out += self._enter(ctx, g, best, books)
@@ -90,7 +96,8 @@ class XArbStrategy:
     def _log(self, ts, g, r):
         self.opps.append({"ts": ts, "instrument": g, **{k: r.get(k) for k in (
             "buy_exchange", "sell_exchange", "buy_price", "sell_price", "gross_spread_bps", "qty", "fees", "slippage_cost",
-            "latency_risk", "transfer_cost", "net_profit", "net_bps", "liquidity_quote", "required_capital", "class", "reason", "book_age_ms")}})
+            "latency_risk", "transfer_cost", "net_profit", "net_bps", "net_roi", "liquidity_quote", "required_capital", "class", "reason", "book_age_ms",
+            "status", "expected_latency_ms", "persistence")}})
         if len(self.opps) > self.keep * 2:
             self.opps = self.opps[-self.keep:]
 
@@ -101,7 +108,8 @@ class XArbStrategy:
         sym_b = self.groups[g][r["buy_exchange"]]["symbol"]
         sym_s = self.groups[g][r["sell_exchange"]]["symbol"]
         slip_bps = r["slippage_cost"] / max(r["buy_notional"], 1e-12) * 1e4
-        meta = {"net_bps": r["net_bps"], "slippage_bps": slip_bps, "liquidity_quote": r["liquidity_quote"], "data_age_ms": r["book_age_ms"]}
+        meta = {"net_bps": r["net_bps"], "slippage_bps": slip_bps, "liquidity_quote": r["liquidity_quote"], "data_age_ms": r["book_age_ms"],
+                "latency_ms": r["expected_latency_ms"]}
         return [ctx.order(exchange=r["buy_exchange"], symbol=sym_b, side="buy", qty=r["qty"], trade_id=tid, ref_price=r["buy_price"], meta=meta),
                 ctx.order(exchange=r["sell_exchange"], symbol=sym_s, side="sell", qty=r["qty"], trade_id=tid, ref_price=r["sell_price"], meta=meta)]
 
@@ -131,7 +139,8 @@ class XArbStrategy:
         return out
 
     def stats(self) -> dict:
-        return {"evaluations": self.evaluations, "classes": dict(self.class_counts), "reasons": dict(self.reason_counts.most_common(15)),
+        return {"evaluations": self.evaluations, "classes": dict(self.class_counts), "statuses": dict(self.status_counts),
+                "reasons": dict(self.reason_counts.most_common(15)),
                 "trades_started": self.n, "leg_mismatches": self.leg_mismatches}
 
 

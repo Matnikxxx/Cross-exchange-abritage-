@@ -30,6 +30,9 @@ CREATE TABLE IF NOT EXISTS collection_log(
   run_ms INTEGER, exchange TEXT, symbol TEXT, timeframe TEXT, requests INTEGER, fetched INTEGER, inserted INTEGER,
   rejected INTEGER, first_ts INTEGER, last_ts INTEGER, status TEXT, detail TEXT);
 CREATE INDEX IF NOT EXISTS snap_ts ON book_snapshots(ts_local);
+CREATE TABLE IF NOT EXISTS funding(
+  exchange TEXT, symbol TEXT, ts INTEGER, rate REAL, source TEXT,
+  PRIMARY KEY(exchange, symbol, ts)) WITHOUT ROWID;
 """
 
 CANDLE_COLS = ["ts", "open", "high", "low", "close", "volume"]
@@ -42,6 +45,10 @@ class Store:
         self.db = sqlite3.connect(path)
         self.db.execute("PRAGMA journal_mode=WAL")
         self.db.executescript(SCHEMA)
+        cols = {r[1] for r in self.db.execute("PRAGMA table_info(markets)")}
+        for c, t in (("contract_size", "REAL"), ("settle", "TEXT")):        # additive migration of older stores
+            if c not in cols:
+                self.db.execute(f"ALTER TABLE markets ADD COLUMN {c} {t}")
 
     def close(self):
         self.db.close()
@@ -103,9 +110,11 @@ class Store:
     # ---- markets ---------------------------------------------------------------------------
     def upsert_markets(self, markets) -> int:
         t = now_ms()
-        self.db.executemany("INSERT OR REPLACE INTO markets VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+        self.db.executemany("INSERT OR REPLACE INTO markets(exchange,symbol,base,quote,type,active,price_precision,amount_precision,"
+                            "precision_mode,min_amount,min_cost,maker,taker,updated_ms,contract_size,settle) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                             [(m.exchange, m.symbol, m.base, m.quote, m.type, None if m.active is None else int(m.active),
-                              m.price_precision, m.amount_precision, m.precision_mode, m.min_amount, m.min_cost, m.maker, m.taker, t)
+                              m.price_precision, m.amount_precision, m.precision_mode, m.min_amount, m.min_cost, m.maker, m.taker, t,
+                              getattr(m, "contract_size", None), getattr(m, "settle", None))
                              for m in markets])
         self.db.commit()
         return len(markets)
@@ -114,6 +123,31 @@ class Store:
         cur = self.db.execute("SELECT * FROM markets WHERE exchange=? AND symbol=?", (exchange, symbol))
         r = cur.fetchone()
         return dict(zip([d[0] for d in cur.description], r)) if r else None
+
+    # ---- funding (perpetual swaps) ----------------------------------------------------------
+    def insert_funding(self, exchange, symbol, rows, source="exchange_history") -> int:
+        """rows: [(ts_ms, rate)] realised funding settlements. Append-only (existing rows kept)."""
+        before = self.db.total_changes
+        self.db.executemany("INSERT OR IGNORE INTO funding VALUES (?,?,?,?,?)",
+                            [(exchange, symbol, int(t), float(r), source) for t, r in rows])
+        self.db.commit()
+        return self.db.total_changes - before
+
+    def last_funding_ts(self, exchange, symbol):
+        return self.db.execute("SELECT MAX(ts) FROM funding WHERE exchange=? AND symbol=?", (exchange, symbol)).fetchone()[0]
+
+    def funding(self, exchange, symbol, start=None, end=None) -> pd.Series:
+        q, a = "SELECT ts, rate FROM funding WHERE exchange=? AND symbol=?", [exchange, symbol]
+        if start is not None:
+            q += " AND ts>=?"; a.append(int(start))
+        if end is not None:
+            q += " AND ts<?"; a.append(int(end))
+        rows = self.db.execute(q + " ORDER BY ts", a).fetchall()
+        return pd.Series([r[1] for r in rows], index=[r[0] for r in rows], dtype=float, name="rate")
+
+    def funding_stats(self) -> pd.DataFrame:
+        return pd.read_sql_query("SELECT exchange,symbol,COUNT(*) n,MIN(ts) first_ts,MAX(ts) last_ts,AVG(rate) mean_rate FROM funding "
+                                 "GROUP BY exchange,symbol", self.db)
 
     # ---- order-book snapshots --------------------------------------------------------------
     def insert_snapshot(self, ob, levels=20):
@@ -135,6 +169,15 @@ class Store:
             q += f" AND symbol IN ({','.join('?' * len(symbols))})"; a.extend(symbols)
         for r in self.db.execute(q + " ORDER BY ts_local", a):
             yield (r[0], r[1], r[2], r[3], r[4], json.loads(r[5]), json.loads(r[6]))
+
+    def snapshot_sources(self, start=None, end=None) -> dict:
+        """{source: count} of stored order-book snapshots: provenance (live recording vs historical vendor data)."""
+        q, a = "SELECT source, COUNT(*) FROM book_snapshots WHERE 1=1", []
+        if start is not None:
+            q += " AND ts_local>=?"; a.append(start)
+        if end is not None:
+            q += " AND ts_local<?"; a.append(end)
+        return {r[0]: r[1] for r in self.db.execute(q + " GROUP BY source", a)}
 
     def snapshot_stats(self) -> pd.DataFrame:
         return pd.read_sql_query("SELECT exchange,symbol,COUNT(*) n,MIN(ts_local) first_ts,MAX(ts_local) last_ts FROM book_snapshots "

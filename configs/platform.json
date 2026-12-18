@@ -1,21 +1,88 @@
 {
   "_doc": "Platform configuration. Every key is validated against configs/schema.json (python -m core.config validate). Exchange connectivity settings live in configs/crypto_exchanges.json. PAPER/RESEARCH ONLY: there is no live-trading switch anywhere.",
   "universe": {
-    "assets": ["BTC", "ETH", "SOL", "XRP", "ADA", "DOGE", "LTC", "LINK", "AVAX", "DOT", "BCH", "XLM", "ATOM", "UNI", "ETC"],
-    "quote_preference": ["USDT", "USD", "USDC"],
-    "quote_by_exchange": {"kraken": "USD", "coinbase": "USD", "bitstamp": "USD", "gemini": "USD"},
-    "exchanges": ["okx", "kraken", "coinbase", "binanceus", "kucoin", "gate", "bitstamp", "bitget", "mexc", "htx", "cryptocom", "bitfinex", "gemini"]
+    "assets": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "XRP",
+      "ADA",
+      "DOGE",
+      "LTC",
+      "LINK",
+      "AVAX",
+      "DOT",
+      "BCH",
+      "XLM",
+      "ATOM",
+      "UNI",
+      "ETC"
+    ],
+    "quote_preference": [
+      "USDT",
+      "USD",
+      "USDC"
+    ],
+    "quote_by_exchange": {
+      "kraken": "USD",
+      "coinbase": "USD",
+      "bitstamp": "USD",
+      "gemini": "USD"
+    },
+    "exchanges": [
+      "okx",
+      "kraken",
+      "coinbase",
+      "binanceus",
+      "kucoin",
+      "gate",
+      "bitstamp",
+      "bitget",
+      "mexc",
+      "htx",
+      "cryptocom",
+      "bitfinex",
+      "gemini"
+    ]
   },
   "history": {
-    "exchanges": ["okx", "kraken", "coinbase", "binanceus", "kucoin", "gate", "bitstamp"],
-    "timeframes": ["1h", "4h", "1d"],
+    "exchanges": [
+      "okx",
+      "kraken",
+      "coinbase",
+      "binanceus",
+      "kucoin",
+      "gate",
+      "bitstamp"
+    ],
+    "timeframes": [
+      "1h",
+      "4h",
+      "1d"
+    ],
     "days": 365,
     "max_requests_per_run": 3000,
-    "ohlcv_limit": {"default": 500, "coinbase": 300, "okx": 100, "kraken": 720, "bitstamp": 1000, "kucoin": 1500, "gate": 1000, "binanceus": 1000}
+    "ohlcv_limit": {
+      "default": 500,
+      "coinbase": 300,
+      "okx": 100,
+      "kraken": 720,
+      "bitstamp": 1000,
+      "kucoin": 1500,
+      "gate": 1000,
+      "binanceus": 1000
+    }
   },
-  "storage": {"db_path": "data/market.sqlite", "parquet_dir": "data/parquet"},
+  "storage": {
+    "db_path": "data/market.sqlite",
+    "parquet_dir": "data/parquet"
+  },
   "fees": {
-    "source_order": ["override", "ccxt_market", "default"],
+    "source_order": [
+      "override",
+      "ccxt_market",
+      "default"
+    ],
     "default_taker_bps": 10.0,
     "default_maker_bps": 8.0,
     "overrides_taker_bps": {}
@@ -38,7 +105,9 @@
     "min_net_profit_bps": 5.0,
     "max_slippage_bps": 30.0,
     "min_liquidity_quote": 500.0,
-    "max_data_age_ms": 5000
+    "max_data_age_ms": 5000,
+    "max_execution_latency_ms": 5000,
+    "min_exchange_health": 0.5
   },
   "xarb": {
     "mode": "prefunded",
@@ -47,7 +116,12 @@
     "inventory_split": 0.5,
     "latency_vol_bps_per_sqrt_s": 2.0,
     "book_depth": 20,
-    "transfer": {"default_delay_min": 30, "default_withdraw_fee_quote": 5.0, "risk_z": 2.0, "assumed_vol_bps_per_sqrt_min": 15.0}
+    "transfer": {
+      "default_delay_min": 30,
+      "default_withdraw_fee_quote": 5.0,
+      "risk_z": 2.0,
+      "assumed_vol_bps_per_sqrt_min": 15.0
+    }
   },
   "statarb": {
     "exchange": "okx",
@@ -81,9 +155,143 @@
     "wf_folds": 3,
     "min_trades": 10,
     "workers": 2,
-    "statarb_grid": {"z_entry": [1.5, 2.0, 2.5], "z_exit": [0.0, 0.5], "z_stop": [3.0, 4.0], "lookback": [60, 120, 240], "hedge_method": ["rolling", "static"]},
-    "xarb_grid": {"min_net_edge_bps": [0, 5, 10, 20], "max_notional_quote": [25, 50, 100, 250], "latency_ms": [250, 1000]}
+    "statarb_grid": {
+      "z_entry": [
+        1.5,
+        2.0,
+        2.5
+      ],
+      "z_exit": [
+        0.0,
+        0.5
+      ],
+      "z_stop": [
+        3.0,
+        4.0
+      ],
+      "lookback": [
+        60,
+        120,
+        240
+      ],
+      "hedge_method": [
+        "rolling",
+        "static"
+      ]
+    },
+    "xarb_grid": {
+      "min_net_edge_bps": [
+        0,
+        5,
+        10,
+        20
+      ],
+      "max_notional_quote": [
+        25,
+        50,
+        100,
+        250
+      ],
+      "latency_ms": [
+        250,
+        1000
+      ]
+    }
   },
-  "backtest": {"capital": 100.0, "fee_multiplier": 1.0, "candle_slippage_bps": 5.0, "monte_carlo_runs": 500},
-  "paper": {"capital": 100.0, "minutes": 30, "poll_s": 10, "snapshot_every_s": 60, "strategies": ["xarb", "statarb"], "halt": false}
+  "backtest": {
+    "capital": 100.0,
+    "fee_multiplier": 1.0,
+    "candle_slippage_bps": 5.0,
+    "monte_carlo_runs": 500
+  },
+  "paper": {
+    "capital": 100.0,
+    "minutes": 30,
+    "poll_s": 10,
+    "snapshot_every_s": 60,
+    "strategies": [
+      "xarb",
+      "statarb"
+    ],
+    "halt": false
+  },
+  "research_universe": {
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "perp_exchanges": [
+      "okx",
+      "gate",
+      "bitget"
+    ],
+    "spot_exchanges": [
+      "okx",
+      "kucoin",
+      "gate",
+      "binanceus"
+    ],
+    "timeframe": "1h"
+  },
+  "validation": {
+    "train_frac": 0.5,
+    "val_frac": 0.2,
+    "wf_folds": 3,
+    "min_trades": 5,
+    "sensitivity_step": 0.25,
+    "max_sensitivity_params": 4,
+    "fee_stress": [
+      1.5,
+      2.0
+    ],
+    "slippage_stress": 2.0,
+    "latency_stress": 2.0,
+    "fragile_share": 0.34,
+    "narrow_share": 0.8,
+    "improvement_min_pnl": 0.0
+  },
+  "learning": {
+    "max_experiments_per_cycle": 3,
+    "strategies": [
+      "perp_basis",
+      "perp_cross",
+      "xstat",
+      "xarb_prefunded",
+      "latency_persistence",
+      "xarb_transfer"
+    ]
+  },
+  "agent": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "max_tokens": 4000,
+    "timeout_s": 120,
+    "max_proposals": 3
+  },
+  "scanner": {
+    "minutes": 20,
+    "every_s": 10,
+    "assets": [
+      "BTC",
+      "ETH",
+      "SOL"
+    ],
+    "exchanges": [
+      "okx",
+      "kraken",
+      "coinbase",
+      "binanceus",
+      "kucoin",
+      "gate",
+      "bitstamp",
+      "bitget"
+    ],
+    "record_books": true,
+    "perp_every_s": 300,
+    "perp_exchanges": [
+      "okx",
+      "gate",
+      "bitget"
+    ]
+  }
 }

@@ -1,0 +1,135 @@
+{
+ "strategy_id": "perp_cross",
+ "version": "perp_cross@baseline",
+ "status": "baseline",
+ "immutable": true,
+ "letter": "C",
+ "title": "Cross-exchange perpetual arbitrage (funding differential + perp price difference)",
+ "family": "perp",
+ "runner": "perp_cross",
+ "data": "perp candles + realised funding",
+ "spec": [
+  "strategies/PLATFORM_REQUIREMENTS_SPEC.md#C"
+ ],
+ "rule_ids": [
+  "XARB-8-001",
+  "XARB-8-002",
+  "XARB-8-003",
+  "XARB-8-004",
+  "XARB-8-005",
+  "XARB-8-006",
+  "XARB-8-007",
+  "XARB-8-008",
+  "XARB-8-009",
+  "XARB-8-010",
+  "XARB-8-011",
+  "XARB-8-012",
+  "XARB-8-013",
+  "XARB-8-014",
+  "XARB-8-015",
+  "XARB-8-016",
+  "XARB-8-017",
+  "XARB-8-018",
+  "XARB-8-019",
+  "XARB-8-020",
+  "XARB-8-021",
+  "XARB-8-022",
+  "XARB-8-023",
+  "XARB-8-024",
+  "XARB-8-025",
+  "XARB-8-026",
+  "XARB-8-027",
+  "XARB-8-028",
+  "XARB-8-029",
+  "XARB-8-030",
+  "PLAT-C-001",
+  "PLAT-C-002",
+  "PLAT-C-003",
+  "PLAT-C-004",
+  "PLAT-C-005",
+  "PLAT-C-006",
+  "PLAT-C-007",
+  "PLAT-7-001",
+  "PLAT-7-002",
+  "PLAT-7-003",
+  "PLAT-7-004",
+  "PLAT-7-005",
+  "PLAT-7-006",
+  "PLAT-7-007",
+  "PLAT-7-008",
+  "PLAT-7-009",
+  "PLAT-7-010",
+  "PLAT-7-011",
+  "PLAT-7-012",
+  "PLAT-7-013",
+  "PLAT-7-014",
+  "PLAT-7-015",
+  "PLAT-7-016",
+  "PLAT-7-017",
+  "PLAT-7-018",
+  "PLAT-7-019",
+  "PLAT-7-020"
+ ],
+ "params": {
+  "entry_edge_bps": 10.0,
+  "horizon_h": 168.0,
+  "funding_ema_n": 6,
+  "exit_diff_bps": 0.0,
+  "max_hold_h": 720.0,
+  "notional_frac": 0.25,
+  "leverage": 3.0,
+  "maint_margin": 0.005,
+  "liq_fee_bps": 50.0,
+  "price_weight": 0.5,
+  "stop_loss_bps": 300.0,
+  "slippage_bps": 2.0
+ },
+ "param_space": {
+  "entry_edge_bps": {
+   "type": "number",
+   "min": 0,
+   "max": 200
+  },
+  "horizon_h": {
+   "type": "number",
+   "min": 8,
+   "max": 2160
+  },
+  "funding_ema_n": {
+   "type": "int",
+   "min": 1,
+   "max": 60
+  },
+  "exit_diff_bps": {
+   "type": "number",
+   "min": -20,
+   "max": 20
+  },
+  "max_hold_h": {
+   "type": "number",
+   "min": 8,
+   "max": 4320
+  },
+  "notional_frac": {
+   "type": "number",
+   "min": 0.01,
+   "max": 0.5
+  },
+  "leverage": {
+   "type": "number",
+   "min": 1,
+   "max": 20
+  },
+  "price_weight": {
+   "type": "number",
+   "min": 0,
+   "max": 1
+  },
+  "stop_loss_bps": {
+   "type": "number",
+   "min": 10,
+   "max": 5000
+  }
+ },
+ "derivation": "Numeric thresholds are NOT given by the owner's Markdown; these are the platform's documented defaults that implement the listed rules. They are frozen here as the permanent comparison point."
+}

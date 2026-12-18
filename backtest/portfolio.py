@@ -47,9 +47,19 @@ def base_quote(symbol):
     return b, q.split(":")[0]
 
 
+def underlying(asset: str) -> str:
+    """'BTC-PERP' -> 'BTC': a perpetual leg and its spot hedge are the same economic exposure."""
+    return asset.split("-PERP")[0]
+
+
 class Portfolio:
-    def __init__(self, quote: str, cash_by_exchange: dict, allow_short=False, short_cost_bps_per_day=0.0):
+    def __init__(self, quote: str, cash_by_exchange: dict, allow_short=False, short_cost_bps_per_day=0.0, leg_mode="asset"):
+        """leg_mode 'asset': a trade is closed when its net quantity per ASSET is zero (instant cross-exchange arbitrage:
+        buy A + sell B closes immediately). 'exchange': per (exchange, asset), for convergence and perpetual trades whose
+        legs stay open on each venue until reversed."""
         self.quote = quote
+        self.leg_mode = leg_mode
+        self.funding = 0.0
         self.bal = defaultdict(float)
         for ex, c in cash_by_exchange.items():
             self.bal[(ex, quote)] += c
@@ -94,7 +104,7 @@ class Portfolio:
             if a == self.quote or not v:
                 continue
             val = v * (self.price(ex, a) or 0.0)
-            per_asset[a] += val
+            per_asset[underlying(a)] += val
             per_ex[ex] += abs(val)
             gross += abs(val)
             net += val
@@ -117,9 +127,9 @@ class Portfolio:
         self.slippage += f.slippage
         self.fills.append(f)
         t = self.trades.setdefault(f.trade_id, {"trade_id": f.trade_id, "open_ts": f.ts, "legs": defaultdict(float), "cash": 0.0,
-                                                "fees": 0.0, "slippage": 0.0, "financing": 0.0, "notional": 0.0, "fills": 0})
+                                                "fees": 0.0, "slippage": 0.0, "financing": 0.0, "funding": 0.0, "notional": 0.0, "fills": 0})
         sgn = 1 if f.side == "buy" else -1
-        t["legs"][b] += sgn * f.qty
+        t["legs"][self.leg_key(f.exchange, b)] += sgn * f.qty
         t["cash"] += -sgn * n
         t["fees"] += f.fee
         t["slippage"] += f.slippage
@@ -129,13 +139,53 @@ class Portfolio:
         if all(abs(v) <= 1e-9 * max(1.0, t["notional"]) for v in t["legs"].values()):
             self._close(f.trade_id, f.ts)
 
+    def leg_key(self, exchange, asset):
+        return f"{exchange}:{asset}" if self.leg_mode == "exchange" else asset
+
     def _close(self, tid, ts):
         t = self.trades.pop(tid)
         gross = t["cash"]                                 # after slippage, before fees
-        net = gross - t["fees"] - t["financing"]
+        fund = t.get("funding", 0.0)
+        net = gross - t["fees"] - t["financing"] + fund
         self.closed.append({"trade_id": tid, "open_ts": t["open_ts"], "close_ts": ts, "gross_pnl": gross + t["slippage"],
-                            "slippage": t["slippage"], "fees": t["fees"], "financing": t["financing"], "net_pnl": net,
+                            "slippage": t["slippage"], "fees": t["fees"], "financing": t["financing"], "funding": fund, "net_pnl": net,
                             "notional": t["notional"], "fills": t["fills"]})
+
+    def apply_funding(self, exchange, asset, rate, ts=None) -> float:
+        """Perpetual funding settlement: a position of `q` contracts (base units, linear) at mark `p` pays q*p*rate
+        (longs pay shorts when rate > 0). Returns the quote cash flow (+ = received)."""
+        q = self.bal.get((exchange, asset), 0.0)
+        p = self.price(exchange, asset)
+        if not q or not p:
+            return 0.0
+        flow = -q * p * rate
+        self.bal[(exchange, self.quote)] += flow
+        self.funding += flow
+        k = self.leg_key(exchange, asset)
+        for t in self.trades.values():
+            if abs(t["legs"].get(k, 0.0)) > 1e-12:
+                t["funding"] = t.get("funding", 0.0) + flow
+                break
+        return flow
+
+    def trade_value(self, tid) -> float | None:
+        """Mark-to-market net PnL of an OPEN trade: cash flows + open legs at current marks - fees + funding."""
+        t = self.trades.get(tid)
+        if t is None:
+            return None
+        legs = 0.0
+        for k, q in t["legs"].items():
+            ex, _, a = k.rpartition(":") if self.leg_mode == "exchange" else (None, "", k)
+            p = self.price(ex, a) if ex else self.price(next(iter(e for (e, aa) in self.marks if aa == a), None), a)
+            legs += q * (p or 0.0)
+        return t["cash"] + legs - t["fees"] - t["financing"] + t.get("funding", 0.0)
+
+    def charge(self, exchange, amount, tid=None):
+        """Extra modelled cost (e.g. liquidation penalty) booked as a fee on the trade."""
+        self.bal[(exchange, self.quote)] -= amount
+        self.fees += amount
+        if tid in self.trades:
+            self.trades[tid]["fees"] += amount
 
     def open_legs(self, tid) -> dict:
         t = self.trades.get(tid)
@@ -163,13 +213,15 @@ class Portfolio:
 def dump(pf: Portfolio) -> dict:
     """JSON-safe portfolio state (paper trading persistence between bounded runs)."""
     return {"quote": pf.quote, "initial": pf.initial, "allow_short": pf.allow_short, "short_bps_day": pf.short_bps_day,
+            "leg_mode": pf.leg_mode, "funding": pf.funding,
             "bal": [[ex, a, v] for (ex, a), v in pf.bal.items() if v], "marks": [[ex, a, v] for (ex, a), v in pf.marks.items()],
             "fees": pf.fees, "slippage": pf.slippage, "financing": pf.financing, "closed": pf.closed[-1000:],
             "trades": {k: {**t, "legs": dict(t["legs"])} for k, t in pf.trades.items()}}
 
 
 def load(d: dict) -> Portfolio:
-    pf = Portfolio(d["quote"], {}, d.get("allow_short", False), d.get("short_bps_day", 0.0))
+    pf = Portfolio(d["quote"], {}, d.get("allow_short", False), d.get("short_bps_day", 0.0), d.get("leg_mode", "asset"))
+    pf.funding = d.get("funding", 0.0)
     pf.initial = d["initial"]
     for ex, a, v in d["bal"]:
         pf.bal[(ex, a)] = v

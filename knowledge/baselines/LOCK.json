@@ -1,0 +1,21 @@
+{
+ "_doc": "Hashes of the owner's strategy Markdown and the immutable strategy baselines. See knowledge/baseline.py.",
+ "files": {
+  "knowledge/baselines/latency_persistence.json": "7f9e425bc5741f6bb37eb59e3389cbf7192e4330ce6e4fd94c3d7d78f99f335e",
+  "knowledge/baselines/perp_basis.json": "cf020a85a9f3d0d2c3dc84b0ca1febefb76854c1987adea73790ecf45d72bcfd",
+  "knowledge/baselines/perp_cross.json": "13b8d26f098e477001cd9684eb17956d8158004a9dcc8e748ad2c5b93cbb6dfa",
+  "knowledge/baselines/statarb_pairs.json": "c80a05f1883cfbff54541653e5d4c63cbe6067b0e5c84d2a6c012dc5fecbfc09",
+  "knowledge/baselines/xarb_prefunded.json": "70d1a5b07289b829c64c5d909ca8212a1b68af04407feb720e241c94b57ab41d",
+  "knowledge/baselines/xarb_transfer.json": "a7bb06b5bb32de272381935858ee2ae3221d7e3c6edc49b7d4befe0cfb26a1ba",
+  "knowledge/baselines/xstat.json": "6417983b75bbaa6877126e331a55b9ba90d6d70463042b6bb5cd6310c9768e7b",
+  "strategies/CONSENSUS_MOMENTUM_V6_STRATEGY.md": "41074ddda2b7348d3101e2f9be2640fc7846406310363b3b691f0668e65649a5",
+  "strategies/CROSS_EXCHANGE_ARBITRAGE_STRATEGY.md": "78daba4f383ab4fe1fb986cfa65ddcc389d2274b7ef79db42b23d73282b4f348",
+  "strategies/CRYPTO_ADAPTATION.md": "bca069b6058cd3767d30d5beaa4f6c02ef6230a03be66f80a9cecf38a719dd31",
+  "strategies/PLATFORM_REQUIREMENTS_SPEC.md": "0c7468d7a6e0472e68e7c4d8e18bedad00e23c1c8096e942aa3df5942c7a9737",
+  "strategies/S76_KELTNER_VOLUME_REGIME_STRATEGY.md": "ca61ec5cd21a557b9ee50f5443441b7b937c7f212559dba50bb935a2717fb0e4",
+  "strategies/S77_DONCHIAN_VR_REGIME_STRATEGY.md": "c77f3584d9d6080603fa71cb20b088c3c57c83d150bdadbfc301738b1fe88b83",
+  "strategies/STATISTICAL_ARBITRAGE_STRATEGY.md": "a4f997fc2a62091a530c58ff00d20397df3bb10e4b804dd5f62c475c064dc9a3"
+ },
+ "locked": "2026-12-18T11:50:25Z",
+ "revisions": []
+}

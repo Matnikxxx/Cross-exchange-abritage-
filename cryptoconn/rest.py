@@ -159,6 +159,25 @@ class RestClient:
         r = self._call("fetchOHLCV", self.ex.fetch_ohlcv, symbol, timeframe, since, limit)
         return [Candle(self.id, symbol, timeframe, int(c[0]), float(c[1]), float(c[2]), float(c[3]), float(c[4]), float(c[5] or 0)) for c in r]
 
+    # ---- perpetuals (public endpoints only) ---------------------------------------------------
+    def perp_markets(self, quote="USDT") -> list[Market]:
+        """Active linear perpetual swaps settled in `quote` (e.g. BTC/USDT:USDT). Inverse and dated futures excluded."""
+        return [m for m in self.markets() if m.contract and m.type == "swap" and m.linear and m.active is True
+                and (m.settle or "").upper() == quote and (m.quote or "").upper() == quote]
+
+    def funding_rate(self, symbol) -> dict:
+        """Current (predicted/next) funding rate of a perpetual. Public endpoint; fields the exchange does not give
+        stay None (never invented)."""
+        r = self._call("fetchFundingRate", self.ex.fetch_funding_rate, symbol)
+        return {"exchange": self.id, "symbol": symbol, "rate": _f(r.get("fundingRate")), "ts": r.get("timestamp"),
+                "funding_ts": r.get("fundingTimestamp"), "next_rate": _f(r.get("nextFundingRate")),
+                "mark": _f(r.get("markPrice")), "index": _f(r.get("indexPrice")), "interval": r.get("interval"), "local_ts": now_ms()}
+
+    def funding_history(self, symbol, since=None, limit=100) -> list[tuple]:
+        """Realised funding settlements [(ts_ms, rate)] ascending."""
+        r = self._call("fetchFundingRateHistory", self.ex.fetch_funding_rate_history, symbol, since, limit)
+        return sorted((int(x["timestamp"]), float(x["fundingRate"])) for x in r if x.get("timestamp") is not None and x.get("fundingRate") is not None)
+
     def close(self):
         c = getattr(self.ex, "close", None)
         if callable(c):

@@ -31,7 +31,8 @@ from .portfolio import Portfolio, base_quote
 
 
 def _ms(s):
-    return None if s is None else int(pd.Timestamp(s, tz="UTC").value // 1_000_000) if not isinstance(s, (int, float)) else int(s)
+    import numbers
+    return None if s is None else int(s) if isinstance(s, numbers.Number) else int(pd.Timestamp(s, tz="UTC").value // 1_000_000)
 
 
 def run_pairs(store: Store, cfg: dict, exchange, sym_y, sym_x, timeframe, start=None, end=None, params: dict | None = None,
@@ -157,12 +158,25 @@ def run_xarb(store: Store, cfg: dict, assets=None, start=None, end=None, params:
     out = {"family": "xarb", "strategy": "xarb-prefunded" if p.mode == "prefunded" else "xarb-transfer", "quote": quote,
            "instruments": {g: sorted(v) for g, v in groups.items()}, "params": {**vars(p)}, "metrics": m,
            "scan": st.stats(), "data_mode": "recorded_order_books", "risk": risk.summary(),
+           "data_provenance": provenance(store.snapshot_sources(_ms(start), _ms(end))),
            "execution_model": "book walk on the first recorded snapshot after per-exchange latency; partial fills from displayed depth",
            "fees": {ex: {"taker_bps": v["taker_bps"], "source": v["fee_source"]} for g in groups.values() for ex, v in g.items()}}
     if not light:
         out.update(equity_curve=M.downsample(eng.curve), trades=pf.closed[-500:], opportunities=st.opps[-300:],
                    rejected=eng.rejected[-200:], partials=eng.partials[-200:], monte_carlo=M.monte_carlo(pf.closed, eq0, cfg["backtest"]["monte_carlo_runs"]),
                    assumptions=assumptions("xarb", cfg), data_sources={"store": store.path, "symbols": symbols})
+    return out
+
+
+def provenance(sources: dict) -> dict:
+    """Label stored book sources: live recordings (ws/rest captured by this platform), historical vendor data (Tardis),
+    or test fixtures. Synthetic data must never reach a research or backtest report (PLAT-7-019)."""
+    kinds = {"ws": "live_recorded", "rest": "live_recorded", "tardis_historical": "historical_vendor", "test": "synthetic_test_fixture"}
+    out = {"sources": sources, "kinds": {}}
+    for s, n in sources.items():
+        k = kinds.get(s, "unknown")
+        out["kinds"][k] = out["kinds"].get(k, 0) + n
+    out["synthetic"] = out["kinds"].get("synthetic_test_fixture", 0) > 0
     return out
 
 

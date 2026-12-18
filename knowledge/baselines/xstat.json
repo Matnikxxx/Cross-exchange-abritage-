@@ -1,0 +1,116 @@
+{
+ "strategy_id": "xstat",
+ "version": "xstat@baseline",
+ "status": "baseline",
+ "immutable": true,
+ "letter": "E",
+ "title": "Statistical cross-exchange arbitrage (same instrument, two venues)",
+ "family": "xstat",
+ "runner": "xstat",
+ "data": "spot candles on two exchanges",
+ "spec": [
+  "strategies/PLATFORM_REQUIREMENTS_SPEC.md#E",
+  "strategies/STATISTICAL_ARBITRAGE_STRATEGY.md"
+ ],
+ "rule_ids": [
+  "XARB-4.2-001",
+  "XARB-4.2-002",
+  "XARB-4.2-003",
+  "XARB-4.2-004",
+  "XARB-4.2-005",
+  "XARB-4.2-006",
+  "STAT-3.5-001",
+  "STAT-3.5-002",
+  "STAT-3.5-003",
+  "STAT-3.5-004",
+  "STAT-3.5-005",
+  "STAT-3.5-006",
+  "STAT-3.5-007",
+  "STAT-3.5-008",
+  "STAT-3.5-009",
+  "STAT-4-001",
+  "STAT-4-002",
+  "STAT-4-003",
+  "STAT-4-004",
+  "STAT-4-005",
+  "STAT-4-006",
+  "STAT-4-007",
+  "STAT-4-008",
+  "STAT-4-009",
+  "STAT-4-010",
+  "STAT-4-011",
+  "STAT-4-012",
+  "STAT-4-013",
+  "STAT-4-014",
+  "STAT-4-015",
+  "STAT-4-016",
+  "STAT-4-017",
+  "PLAT-E-001",
+  "PLAT-E-002",
+  "PLAT-E-003",
+  "PLAT-E-004",
+  "PLAT-E-005",
+  "PLAT-E-006"
+ ],
+ "params": {
+  "lookback": 168,
+  "entry_z": 2.5,
+  "exit_z": 0.5,
+  "stop_z": 5.0,
+  "max_hold_bars": 72,
+  "notional_frac": 0.2,
+  "adaptive_k": 0.5,
+  "vol_short": 24,
+  "corr_min": 0.9,
+  "min_edge_bps": 5.0,
+  "slippage_bps": 2.0
+ },
+ "param_space": {
+  "lookback": {
+   "type": "int",
+   "min": 24,
+   "max": 2000
+  },
+  "entry_z": {
+   "type": "number",
+   "min": 1,
+   "max": 6
+  },
+  "exit_z": {
+   "type": "number",
+   "min": 0,
+   "max": 2
+  },
+  "stop_z": {
+   "type": "number",
+   "min": 2,
+   "max": 20
+  },
+  "max_hold_bars": {
+   "type": "int",
+   "min": 2,
+   "max": 2000
+  },
+  "notional_frac": {
+   "type": "number",
+   "min": 0.01,
+   "max": 0.5
+  },
+  "adaptive_k": {
+   "type": "number",
+   "min": 0,
+   "max": 3
+  },
+  "corr_min": {
+   "type": "number",
+   "min": 0,
+   "max": 0.999
+  },
+  "min_edge_bps": {
+   "type": "number",
+   "min": 0,
+   "max": 100
+  }
+ },
+ "derivation": "Numeric thresholds are NOT given by the owner's Markdown; these are the platform's documented defaults that implement the listed rules. They are frozen here as the permanent comparison point."
+}

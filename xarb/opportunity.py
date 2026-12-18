@@ -7,7 +7,10 @@ Classes (adapted from strategies/CROSS_EXCHANGE_ARBITRAGE_STRATEGY.md §10):
   B  potential: positive net but something is unverified (transfer path/withdrawals unverified).
 Size is capped by the pre-funded inventory actually available (flag `inventory_capped`); if that inventory cannot
 cover the exchange minimum order the opportunity is D (`below_min_order_*`).
-  D  invalid: stale/crossed/empty book, no gross spread, negative/below-threshold net, illiquid, below minimums."""
+  D  invalid: stale/crossed/empty book, no gross spread, negative/below-threshold net, illiquid, below minimums.
+Every result also carries `status`, the owner's detection vocabulary (PLAT-6): valid, potentially_valid, unprofitable,
+stale, insufficiently_liquid, execution_risk_constrained, rejected (see `status_of`).
+rules: XARB-3.3-001, XARB-3.3-013, XARB-3.4-001, XARB-3.4-007, XARB-10-001, XARB-ClassD-001, PLAT-6-003, PLAT-6-017, ADAPT-CrossExchangeArb-007"""
 from __future__ import annotations
 
 import dataclasses as dc
@@ -48,6 +51,7 @@ class Params:
     transfer_risk_z: float = 2.0
     transfer_vol_bps_per_sqrt_min: float = 15.0
     withdrawals_verified: bool = False
+    persist_n: int = 1                     # strategy F: enter only after the opportunity was class A this many consecutive evaluations
 
 
 def _candidate_qtys(asks, bids, qmax):
@@ -68,7 +72,32 @@ def evaluate(buy: Venue, sell: Venue, p: Params, quote_avail=math.inf, base_avai
     exchange; base_avail: base balance on the sell exchange (pre-funded model: no instant transfers)."""
     r = {"symbol": buy.symbol, "buy_exchange": buy.exchange, "sell_exchange": sell.exchange, "class": "D", "reason": "",
          "buy_fee_bps": buy.taker_bps, "sell_fee_bps": sell.taker_bps, "fee_sources": [buy.fee_source, sell.fee_source],
-         "mode": p.mode, "qty": 0.0, "net_profit": 0.0, "net_bps": None}
+         "mode": p.mode, "qty": 0.0, "net_profit": 0.0, "net_bps": None,
+         "expected_latency_ms": max(buy.latency_ms, sell.latency_ms)}
+    r = _evaluate(buy, sell, p, quote_avail, base_avail, now, r)
+    r["status"] = status_of(r)
+    return r
+
+
+def status_of(r: dict) -> str:
+    """Map class + reason to the detection vocabulary. A gross spread is never 'valid' by itself."""
+    if r["class"] == "A":
+        return "valid"
+    if r["class"] == "B":
+        return "potentially_valid"
+    why = r.get("reason", "")
+    if "stale" in why:
+        return "stale"
+    if why.startswith(("insufficient_depth", "below_min_order")) or "empty_side" in why or "min_liquidity" in why:
+        return "insufficiently_liquid"
+    if why in ("negative_net_after_costs", "below_min_net_edge") and r.get("latency_constrained"):
+        return "execution_risk_constrained"
+    if why in ("no_gross_spread", "negative_net_after_costs", "below_min_net_edge"):
+        return "unprofitable"
+    return "rejected"          # invalid book data, inventory, risk-engine vetoes
+
+
+def _evaluate(buy, sell, p, quote_avail, base_avail, now, r):
     probs = [f"buy_book_{x}" for x in book_problems(buy.book, p.max_age_ms, now)] + \
             [f"sell_book_{x}" for x in book_problems(sell.book, p.max_age_ms, now)]
     if probs:
@@ -124,6 +153,8 @@ def evaluate(buy: Venue, sell: Venue, p: Params, quote_avail=math.inf, base_avai
         if (v.min_amount and best["qty"] < v.min_amount) or (v.min_cost and n < v.min_cost):
             r["reason"] = f"below_min_order_{v.exchange}"
             return r
+    r["net_before_latency_bps"] = (best["net_profit"] + best["latency_risk"]) / best["buy_notional"] * 1e4
+    r["latency_constrained"] = r["net_before_latency_bps"] >= p.min_net_edge_bps and r["net_bps"] < p.min_net_edge_bps
     if r["net_profit"] <= 0:
         r["reason"] = "negative_net_after_costs"
         return r

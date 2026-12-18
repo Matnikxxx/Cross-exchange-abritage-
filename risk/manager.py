@@ -6,7 +6,7 @@ from __future__ import annotations
 
 import dataclasses as dc
 
-from backtest.portfolio import base_quote
+from backtest.portfolio import base_quote, underlying
 
 QUOTE_BUFFER = 1.002       # available quote must exceed order notional by this factor (fees/price drift margin)
 
@@ -24,6 +24,8 @@ class Limits:
     max_slippage_bps: float = 30.0
     min_liquidity_quote: float = 500.0
     max_data_age_ms: int = 5000
+    max_execution_latency_ms: int = 5000        # expected per-leg latency above this -> reject (PLAT-13-010)
+    min_exchange_health: float = 0.0            # 0..1 share of recent successful data updates per exchange (PLAT-13-011)
 
     @classmethod
     def from_cfg(cls, d: dict):
@@ -97,12 +99,17 @@ class RiskManager:
                 return self._no(f"max_slippage {m['slippage_bps']:.1f}bps")
             if m.get("liquidity_quote") is not None and m["liquidity_quote"] < L.min_liquidity_quote:
                 return self._no(f"min_liquidity {m['liquidity_quote']:.0f}")
+            if m.get("latency_ms") is not None and m["latency_ms"] > L.max_execution_latency_ms:
+                return self._no(f"max_execution_latency {m['latency_ms']:.0f}ms")
+            h = (m.get("exchange_health") or {}).get(o.exchange) if isinstance(m.get("exchange_health"), dict) else m.get("exchange_health")
+            if h is not None and h < L.min_exchange_health:
+                return self._no(f"exchange_health {o.exchange} {h:.2f}")
             if o.side == "buy" and pf.available(o.exchange, q) < notional * QUOTE_BUFFER:
                 return self._no(f"insufficient_{q}_on_{o.exchange}")
             if o.side == "sell" and pf.available(o.exchange, b) < o.qty * (1 - 1e-9) and not pf.allow_short:
                 return self._no(f"insufficient_{b}_on_{o.exchange}")
             delta = notional if o.side == "buy" else -notional
-            d_asset[b] = d_asset.get(b, 0.0) + delta
+            d_asset[underlying(b)] = d_asset.get(underlying(b), 0.0) + delta
             d_pos[(o.exchange, b)] = (d_pos.get((o.exchange, b), (px, 0.0))[0], d_pos.get((o.exchange, b), (px, 0.0))[1] + delta)
         ex = pf.exposure()
         for b, d in d_asset.items():
