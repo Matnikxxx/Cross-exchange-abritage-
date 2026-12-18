@@ -105,6 +105,51 @@
     "PLAT-8-050",
     "PLAT-8-059"
    ]
+  },
+  {
+   "id": "LES-0008",
+   "date": "2026-12-18T19:07:00Z",
+   "status": "active",
+   "strategy": "perp_basis",
+   "kind": "inconclusive",
+   "statement": "Decrease entry_edge_bps (10.0 -> 7.5) from perp_basis@baseline is inconclusive (too few trades or no data); not evidence either way",
+   "experiment_id": "EXP-0014",
+   "evidence": "test pnl 0.0, trades 0, maxDD 0.0; validation pnl 0.0; gates passed 3/8 -> not_promotable vs baseline EXP-0013: test pnl 0.0, trades 0, maxDD 0.0; validation pnl 0.0; gates passed 3/8 -> not_promotable",
+   "constraint": null,
+   "rule_ids": [
+    "PLAT-8-050",
+    "PLAT-8-059"
+   ]
+  },
+  {
+   "id": "LES-0009",
+   "date": "2026-12-18T19:07:07Z",
+   "status": "active",
+   "strategy": "perp_cross",
+   "kind": "inconclusive",
+   "statement": "Decrease entry_edge_bps (10.0 -> 7.5) from perp_cross@baseline is inconclusive (too few trades or no data); not evidence either way",
+   "experiment_id": "EXP-0016",
+   "evidence": "test pnl 0.0, trades 0, maxDD 0.0; validation pnl 0.0; gates passed 3/8 -> not_promotable vs baseline EXP-0015: test pnl 0.0, trades 0, maxDD 0.0; validation pnl 0.0; gates passed 3/8 -> not_promotable",
+   "constraint": null,
+   "rule_ids": [
+    "PLAT-8-050",
+    "PLAT-8-059"
+   ]
+  },
+  {
+   "id": "LES-0010",
+   "date": "2026-12-18T19:07:11Z",
+   "status": "active",
+   "strategy": "xstat",
+   "kind": "inconclusive",
+   "statement": "Decrease entry_z (2.5 -> 1.875) from xstat@baseline is inconclusive (too few trades or no data); not evidence either way",
+   "experiment_id": "EXP-0018",
+   "evidence": "test pnl 0, trades 0, maxDD -3.3306690738754696e-16; validation pnl 0; gates passed 3/8 -> not_promotable vs baseline EXP-0017: test pnl 0, trades 0, maxDD -3.3306690738754696e-16; validation pnl 0; gates passed 3/8 -> not_promotable",
+   "constraint": null,
+   "rule_ids": [
+    "PLAT-8-050",
+    "PLAT-8-059"
+   ]
   }
  ]
 }

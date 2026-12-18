@@ -65,3 +65,32 @@ Append-only. Every statement is labelled: FACT (measured by deterministic code i
 - [FACT] latency_persistence: read 0 active lessons, 0 earlier experiments
 - [FACT] EXP-0012 baseline latency_persistence@baseline: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable; 5 findings recorded (FAIL-0039, FAIL-0040, FAIL-0041, FAIL-0042, FAIL-0043)
 - [FACT] xarb_transfer: read 0 active lessons, 0 earlier experiments
+
+## 2026-12-18T19:06:55Z: Ingested completed backtests / paper sessions
+
+- [FACT] backtests: results/backtests/backtests-20261218T190318Z, results/backtests/backtests-20261218T190529Z
+- [FACT] paper_sessions: paper:xarb:2026-12-18T18:56:38Z
+
+## 2026-12-18T19:06:55Z: Research agent
+
+- [FACT] ANTHROPIC_API_KEY not set; deterministic hypothesis catalog only
+
+## 2026-12-18T19:07:11Z: Research cycle (3 experiments, 0 skipped)
+
+- [ASSUMPTION] Backtests use the stored data and the cost/latency model documented in docs/BACKTESTING_GUIDE.md
+- [FACT] perp_basis: read 1 active lessons, 2 earlier experiments
+- [FACT] EXP-0013 baseline perp_basis@baseline: test pnl 0.0, trades 0, maxDD 0.0; validation pnl 0.0; gates passed 3/8 -> not_promotable; 1 findings recorded (FAIL-0048)
+- [HYPOTHESIS] EXP-0014 (catalog): the entry threshold may be unreachable; a lower one tests whether any edge exists after costs [problem FAIL-0048]
+- [FACT] EXP-0014 perp_basis@v2: test pnl 0.0, trades 0, maxDD 0.0; validation pnl 0.0; gates passed 3/8 -> not_promotable
+- [FACT] EXP-0014 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0008
+- [FACT] perp_cross: read 1 active lessons, 2 earlier experiments
+- [FACT] EXP-0015 baseline perp_cross@baseline: test pnl 0.0, trades 0, maxDD 0.0; validation pnl 0.0; gates passed 3/8 -> not_promotable; 1 findings recorded (FAIL-0050)
+- [HYPOTHESIS] EXP-0016 (catalog): the entry threshold may be unreachable; a lower one tests whether any edge exists after costs [problem FAIL-0050]
+- [FACT] EXP-0016 perp_cross@v2: test pnl 0.0, trades 0, maxDD 0.0; validation pnl 0.0; gates passed 3/8 -> not_promotable
+- [FACT] EXP-0016 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0009
+- [FACT] xstat: read 2 active lessons, 3 earlier experiments
+- [FACT] EXP-0017 baseline xstat@baseline: test pnl 0, trades 0, maxDD -3.3306690738754696e-16; validation pnl 0; gates passed 3/8 -> not_promotable; 1 findings recorded (FAIL-0052)
+- [HYPOTHESIS] EXP-0018 (catalog): the entry threshold may be unreachable; a lower one tests whether any edge exists after costs [problem FAIL-0052]
+- [FACT] EXP-0018 xstat@v3: test pnl 0, trades 0, maxDD -3.3306690738754696e-16; validation pnl 0; gates passed 3/8 -> not_promotable
+- [FACT] EXP-0018 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0010
+- [FACT] xarb_prefunded: read 3 active lessons, 4 earlier experiments

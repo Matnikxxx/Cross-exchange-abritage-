@@ -883,6 +883,227 @@
    "corrective_action": "See worst trades; adjust the rule that admitted them",
    "rule_ids": [],
    "fingerprint": "fee_calculation_error:losing_trades_costs_exceeded_positive_gross"
+  },
+  {
+   "id": "FAIL-0044",
+   "date": "2026-12-18T19:06:55Z",
+   "validation_status": "open",
+   "strategy": "xarb",
+   "strategy_version": null,
+   "source_ref": "results/backtests/backtests-20261218T190529Z",
+   "category": "fee_calculation_error",
+   "severity": "medium",
+   "description": "Fees taken from the configured default, not the exchange's schedule",
+   "root_cause": "fee_schedule_unverified",
+   "evidence": "default fee used for ['binance']",
+   "corrective_action": "Verify the exchange's taker fee (public market metadata) or set fees.overrides_taker_bps",
+   "rule_ids": [
+    "XARB-3.3-013"
+   ],
+   "fingerprint": "fee_calculation_error:fee_schedule_unverified",
+   "recurrence_of": "FAIL-0005",
+   "occurrences": 2
+  },
+  {
+   "id": "FAIL-0045",
+   "date": "2026-12-18T19:06:55Z",
+   "validation_status": "open",
+   "strategy": "xarb",
+   "strategy_version": null,
+   "source_ref": "results/backtests/backtests-20261218T190529Z",
+   "category": "liquidity_error",
+   "severity": "medium",
+   "description": "Displayed depth or exchange minimums limited execution",
+   "root_cause": "insufficient_liquidity",
+   "evidence": "22457 evaluations lacked depth/minimums; 0 partial fills",
+   "corrective_action": "Lower max notional or require more depth (risk.min_liquidity_quote)",
+   "rule_ids": [
+    "XARB-3.4-006",
+    "XARB-12-007"
+   ],
+   "fingerprint": "liquidity_error:insufficient_liquidity",
+   "recurrence_of": "FAIL-0006",
+   "occurrences": 2
+  },
+  {
+   "id": "FAIL-0046",
+   "date": "2026-12-18T19:06:55Z",
+   "validation_status": "open",
+   "strategy": "xarb",
+   "strategy_version": null,
+   "source_ref": "results/backtests/backtests-20261218T190529Z",
+   "category": "inventory_issue",
+   "severity": "medium",
+   "description": "Pre-funded inventory ran out on one side",
+   "root_cause": "inventory_exhausted",
+   "evidence": "7406 evaluations inventory-limited",
+   "corrective_action": "Model rebalancing (cost) or split inventory differently",
+   "rule_ids": [
+    "PLAT-B-003",
+    "PLAT-B-006",
+    "XARB-4.2-001"
+   ],
+   "fingerprint": "inventory_issue:inventory_exhausted"
+  },
+  {
+   "id": "FAIL-0047",
+   "date": "2026-12-18T19:06:55Z",
+   "validation_status": "open",
+   "strategy": "xarb",
+   "strategy_version": null,
+   "source_ref": "results/backtests/backtests-20261218T190529Z",
+   "category": "fee_calculation_error",
+   "severity": "medium",
+   "description": "1 of 1 trades lost money",
+   "root_cause": "losing_trades_costs_exceeded_positive_gross",
+   "evidence": "{'costs_exceeded_positive_gross': 1}",
+   "corrective_action": "See worst trades; adjust the rule that admitted them",
+   "rule_ids": [],
+   "fingerprint": "fee_calculation_error:losing_trades_costs_exceeded_positive_gross"
+  },
+  {
+   "id": "FAIL-0048",
+   "date": "2026-12-18T19:06:57Z",
+   "validation_status": "unresolved",
+   "strategy": "perp_basis",
+   "strategy_version": "perp_basis@baseline",
+   "experiment_id": "EXP-0013",
+   "category": "strategy_error",
+   "severity": "low",
+   "description": "No trades in the untouched test window",
+   "root_cause": "no_trades",
+   "evidence": "test trades 0; skipped {'warmup_funding': 1260}",
+   "corrective_action": "Check whether thresholds are unreachable after costs (that may be the honest answer)",
+   "rule_ids": [
+    "PLAT-F-007"
+   ],
+   "fingerprint": "strategy_error:no_trades",
+   "recurrence_of": "FAIL-0009",
+   "occurrences": 3,
+   "history": [
+    {
+     "date": "2026-12-18T19:07:00Z",
+     "validation_status": "unresolved",
+     "tested_by": "EXP-0014"
+    }
+   ],
+   "tested_by": "EXP-0014"
+  },
+  {
+   "id": "FAIL-0049",
+   "date": "2026-12-18T19:07:00Z",
+   "validation_status": "open",
+   "strategy": "perp_basis",
+   "strategy_version": "perp_basis@v2",
+   "experiment_id": "EXP-0014",
+   "category": "strategy_error",
+   "severity": "low",
+   "description": "No trades in the untouched test window",
+   "root_cause": "no_trades",
+   "evidence": "test trades 0; skipped {'warmup_funding': 1260}",
+   "corrective_action": "Check whether thresholds are unreachable after costs (that may be the honest answer)",
+   "rule_ids": [
+    "PLAT-F-007"
+   ],
+   "fingerprint": "strategy_error:no_trades",
+   "recurrence_of": "FAIL-0009",
+   "occurrences": 4
+  },
+  {
+   "id": "FAIL-0050",
+   "date": "2026-12-18T19:07:03Z",
+   "validation_status": "unresolved",
+   "strategy": "perp_cross",
+   "strategy_version": "perp_cross@baseline",
+   "experiment_id": "EXP-0015",
+   "category": "strategy_error",
+   "severity": "low",
+   "description": "No trades in the untouched test window",
+   "root_cause": "no_trades",
+   "evidence": "test trades 0; skipped {'warmup_funding': 4504}",
+   "corrective_action": "Check whether thresholds are unreachable after costs (that may be the honest answer)",
+   "rule_ids": [
+    "PLAT-F-007"
+   ],
+   "fingerprint": "strategy_error:no_trades",
+   "recurrence_of": "FAIL-0011",
+   "occurrences": 3,
+   "history": [
+    {
+     "date": "2026-12-18T19:07:07Z",
+     "validation_status": "unresolved",
+     "tested_by": "EXP-0016"
+    }
+   ],
+   "tested_by": "EXP-0016"
+  },
+  {
+   "id": "FAIL-0051",
+   "date": "2026-12-18T19:07:07Z",
+   "validation_status": "open",
+   "strategy": "perp_cross",
+   "strategy_version": "perp_cross@v2",
+   "experiment_id": "EXP-0016",
+   "category": "strategy_error",
+   "severity": "low",
+   "description": "No trades in the untouched test window",
+   "root_cause": "no_trades",
+   "evidence": "test trades 0; skipped {'warmup_funding': 4504}",
+   "corrective_action": "Check whether thresholds are unreachable after costs (that may be the honest answer)",
+   "rule_ids": [
+    "PLAT-F-007"
+   ],
+   "fingerprint": "strategy_error:no_trades",
+   "recurrence_of": "FAIL-0011",
+   "occurrences": 4
+  },
+  {
+   "id": "FAIL-0052",
+   "date": "2026-12-18T19:07:09Z",
+   "validation_status": "unresolved",
+   "strategy": "xstat",
+   "strategy_version": "xstat@baseline",
+   "experiment_id": "EXP-0017",
+   "category": "strategy_error",
+   "severity": "low",
+   "description": "No trades in the untouched test window",
+   "root_cause": "no_trades",
+   "evidence": "test trades 0; skipped {'warmup': 167}",
+   "corrective_action": "Check whether thresholds are unreachable after costs (that may be the honest answer)",
+   "rule_ids": [
+    "PLAT-F-007"
+   ],
+   "fingerprint": "strategy_error:no_trades",
+   "recurrence_of": "FAIL-0014",
+   "occurrences": 4,
+   "history": [
+    {
+     "date": "2026-12-18T19:07:11Z",
+     "validation_status": "unresolved",
+     "tested_by": "EXP-0018"
+    }
+   ],
+   "tested_by": "EXP-0018"
+  },
+  {
+   "id": "FAIL-0053",
+   "date": "2026-12-18T19:07:11Z",
+   "validation_status": "open",
+   "strategy": "xstat",
+   "strategy_version": "xstat@v3",
+   "experiment_id": "EXP-0018",
+   "category": "strategy_error",
+   "severity": "low",
+   "description": "No trades in the untouched test window",
+   "root_cause": "no_trades",
+   "evidence": "test trades 0; skipped {'warmup': 167}",
+   "corrective_action": "Check whether thresholds are unreachable after costs (that may be the honest answer)",
+   "rule_ids": [
+    "PLAT-F-007"
+   ],
+   "fingerprint": "strategy_error:no_trades",
+   "recurrence_of": "FAIL-0014",
+   "occurrences": 5
   }
  ]
 }
