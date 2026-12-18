@@ -48,7 +48,12 @@ What the suite covers:
 | 4. Backtest × 6 | 50292699023, 50292707771, 50292716411, 50292724969, 50292733874, 50292742421 | all success. See section 5. |
 | 4. Backtest (latency, after the fixes) | 50293558064, 50294076719 | success |
 | 11. Scanner - start (20 min) | 50292422128 | success. See section 6. |
-| 10. Research cycle | 50294477795 | success. See section 7. |
+| 10. Research cycle | 50294477795, 50357519972 | success. See section 7. |
+| 5. Paper trading (xarb, 20 min) | 50353568411 | success. See section 8. |
+| 9. Paper trading - stop (emergency_stop) | 50365161619 | success. Set `results/paper/EMERGENCY_STOP` to `active: true`. |
+| 5. Paper trading, while the stop was active | 50365350520 | **failed, as intended**: "emergency stop active (results/paper/EMERGENCY_STOP); clear it explicitly to resume", exit code 1, no slot started |
+| 5. Paper trading (clear_emergency_stop, 1 min) | 50365566324 | success. Flag set to `active: false`, with the previous state kept. The xarb account resumed from its saved state (119 equity points). |
+| 6. Reports and dashboard | 50364929239 | success. `dashboard-site` artifact (383 kB); MD and CSV exports in `results/reports/`. |
 
 ## 4. Data actually collected (run 50291567786)
 
@@ -98,8 +103,53 @@ Provenance on every result is `historical_exchange` or `historical_vendor`, with
 - **Baselines.** Evaluated on the same windows: perp_basis, perp_cross and xstat. All were not promotable (3/8, 3/8 and 2/8 gates).
 - **Experiments.** EXP-0002 (perp_basis, entry_edge 10 → 7.5), EXP-0004 (perp_cross, same change) and EXP-0006 (xstat, notional_frac 0.2 → 0.1). All three were **inconclusive** (0 test trades) and were kept as experimental. Lessons LES-0001 to LES-0003 say "not evidence either way". No version was promoted.
 
-## 8. Not verified
+### Second cycle (run 50357519972)
+
+**Ingested.** The completed paper session `paper:xarb:2026-12-18T18:10:19Z`. It had 0 trades, and the xarb backtests had 0 completed trades, so there was nothing to compare. No discrepancy was recorded.
+
+**Lessons read.** perp_basis, perp_cross and xstat each read their lessons.
+- perp_basis and perp_cross produced no new experiment. Their open failures belong to the inconclusive v1 versions, while the active version is still the baseline.
+- xstat ran EXP-0007 (entry_z 2.5 → 1.875): inconclusive, 0 trades.
+
+**xarb_prefunded.**
+- Baseline EXP-0008 on the Tardis books:
+  - 1 test trade
+  - net −0.0067 on 100 capital (fees 0.0069, slippage 0.0118)
+  - 4/8 gates
+  - not promotable
+- EXP-0009, EXP-0010 and EXP-0011 changed persist_n 1 → 2, max_notional 50 → 25 and min_net_edge 5 → 7.5. All gave the identical result and were inconclusive.
+- I checked whether the parameters were being ignored. They are not. The single trade was about 3.5 USDT, capped by the pre-funded inventory on each exchange (100 capital), so max_notional never binds. The opportunity also persisted and cleared every threshold tried.
+
+**latency_persistence baseline (EXP-0012).** Same single trade. Its latency×2 stress result differs (−0.00725), which confirms that its own parameters were applied.
+
+**Totals after two cycles:**
+- 12 experiments (5 baseline evaluations, 7 parameter changes; all 7 parameter changes inconclusive)
+- 43 failure records: fee_calculation_error 11, risk_management_failure 8, strategy_error 8, liquidity_error 6, data_error 5, inventory_issue 5
+- 7 lessons
+- 0 versions promoted
+- The xarb_transfer baseline was not reached. The experiment cap ran out before it.
+
+**Data limit seen here.** The three Tardis days split chronologically leave the validation window with no data. So "improved" (which needs better validation PnL) cannot be reached on book data until more days are recorded.
+
+## 8. Paper trading (run 50353568411)
+
+- **Setup.** xarb, live public books, 20 minutes, 944 events processed, stop reason "runtime reached".
+- **Activity.** 0 trades, 0 rejections.
+- **Equity.** 100.01, from inventory mark-to-market only.
+- **Example opportunity.** BTC/USD kraken → coinbase: gross +0.42 bps, net −151 bps after fees.
+
+Paper is consistent with the scanner (0 valid in 20 minutes) and with the xarb backtest (0 completed trades).
+
+## 9. Main findings
+
+1. On this data, no strategy produced positive net profit after costs. Costs (taker fees of 10–120 bps per leg) exceed the observed spreads, funding carry and statistical reversion.
+2. Spot opportunities that clear all costs exist, but they are rare (3 in 3 days of top-5 books) and short-lived (median 81 ms). None survive a 250 ms delay.
+3. The daily-loss and drawdown halts are triggered by the price moves of pre-funded inventory, not by arbitrage. They blocked xarb trades and dominate the xstat drawdown. The cycle's catalogue answer ("smaller positions") does not address this, so this is an **open problem for the owner**: should risk limits apply to arbitrage PnL separately from inventory exposure, or should inventory be hedged?
+4. Real runs exposed three bugs (section 2). All are fixed with tests.
+
+## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
 - **Bybit and binance live data.** They are geo-blocked from the runners.
-- **A real Pages deployment** of the dashboard. The site is built as an artifact.
+- **A real Pages deployment** of the dashboard. The site is built as an artifact (run 50364929239).
+- **Cancellation by "12. Scanner - stop" and "9. Paper trading - stop"** of a run that is in progress. Both workflows only call the GitHub cancel API, and no run was cancelled during these tests. The emergency flag itself was verified (runs 50365161619, 50365350520 and 50365566324).

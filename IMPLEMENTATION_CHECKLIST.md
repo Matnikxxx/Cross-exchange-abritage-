@@ -26,11 +26,11 @@ A file existing is never counted as done.
 | Item | Status | Where |
 |---|---|---|
 | A spot-to-spot with transfers | partial: evaluated and classified, never executed, because transfer status is unverifiable | `xarb/`, baseline `xarb_transfer` |
-| B pre-funded | done | `xarb/`, baseline `xarb_prefunded` |
-| C cross-exchange perpetuals | done | `perp/cross.py` |
-| D spot-to-perp basis | done | `perp/basis.py` |
-| E statistical cross-exchange | done | `xstat/strategy.py` |
-| F latency-sensitive | done | `latency/analysis.py`, `persist_n` / `max_age_ms` in `xarb/` |
+| B pre-funded | verified (backtest run 50292707771, paper run 50353568411) | `xarb/`, baseline `xarb_prefunded` |
+| C cross-exchange perpetuals | verified (run 50292724969) | `perp/cross.py` |
+| D spot-to-perp basis | verified (run 50292716411) | `perp/basis.py` |
+| E statistical cross-exchange | verified (run 50292733874) | `xstat/strategy.py` |
+| F latency-sensitive | verified (run 50294076719, after two fixes found by real runs) | `latency/analysis.py`, `persist_n` / `max_age_ms` in `xarb/` |
 | Research write-up per strategy | done | `docs/STRATEGY_RESEARCH.md` |
 
 ## 3. Exchanges
@@ -47,7 +47,7 @@ A file existing is never counted as done.
 |---|---|---|
 | Executable book prices with full costs | done | `xarb/opportunity.py` |
 | Status classes (valid, rejected, potentially_valid, unprofitable, stale, insufficiently_liquid, execution_risk_constrained) | done | `xarb.opportunity.status_of`; scanner tests |
-| Live scanner with episodes and perp snapshot | done | `scanner/live.py` |
+| Live scanner with episodes and perp snapshot | verified (run 50292422128) | `scanner/live.py` |
 
 ## 5. Backtesting and validation
 
@@ -65,19 +65,19 @@ A file existing is never counted as done.
 |---|---|---|
 | 13-category failure taxonomy and records | done | `learning/records.py` |
 | Deterministic failure analysis | done | `learning/analyze.py`, `learning/conformance.py` |
-| 10-step cycle; lessons constrain later cycles | done | `learning/cycle.py`; tests `test_cycle_records_everything_and_lessons_constrain_later_cycles`, `test_lesson_blocks_repeat_and_is_lifted_by_new_data` |
+| 10-step cycle; lessons constrain later cycles | verified as runs (run 50294477795); lesson influence only tested offline so far, since all real experiments were inconclusive | `learning/cycle.py`; tests `test_cycle_records_everything_and_lessons_constrain_later_cycles`, `test_lesson_blocks_repeat_and_is_lifted_by_new_data` |
 | Permanent append-only files in `research/` | done | seeded empty, written by the research cycle |
 | Immutable baseline plus experimental/candidate/validated/retired versions | done | `learning/versions.py` |
 | Ingest of saved backtests and paper sessions | done | `learning/ingest.py` |
-| Research agent (Claude), labelled statements, validated by code | partial: runs only when the owner adds `ANTHROPIC_API_KEY` | `agent/research_agent.py` |
+| Research agent (Claude), labelled statements, validated by code | partial: runs only when the owner adds `ANTHROPIC_API_KEY`; not run for real (no key) | `agent/research_agent.py` |
 
 ## 7. Paper trading
 
 | Item | Status | Where |
 |---|---|---|
 | Paper only; no order path exists | done | test `test_no_live_trading_code_paths` |
-| Risk controls and emergency stop | done | `risk/`, `paper.engine --emergency-stop` |
-| Paper vs backtest comparison | done | `learning.analyze.paper` via ingest |
+| Risk controls and emergency stop | verified (emergency stop: runs 50365161619, 50365350520 and 50365566324) | `risk/`, `paper.engine --emergency-stop` |
+| Paper vs backtest comparison | done (ingest of the real paper session: see `docs/TEST_REPORT.md`) | `learning.analyze.paper` via ingest |
 
 ## 8. Dashboard and reports
 
