@@ -19,6 +19,11 @@
    "state": "completed",
    "updated": "2026-12-18T12:24:58Z",
    "run_id": "50294477795"
+  },
+  "scan": {
+   "state": "completed",
+   "updated": "2026-12-18T12:32:31Z",
+   "run_id": "50292422128"
   }
  }
 }

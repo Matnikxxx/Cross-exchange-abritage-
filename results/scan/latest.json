@@ -1,0 +1,1338 @@
+{
+ "mode": "RESEARCH SCAN on public data; nothing is traded",
+ "started": "2026-12-18T12:12:04Z",
+ "updated": "2026-12-18T12:32:28Z",
+ "final": true,
+ "minutes": 20.0,
+ "every_s": 10.0,
+ "stop_reason": "runtime reached",
+ "instruments": {
+  "BTC/USDT:spot": [
+   "binanceus",
+   "bitget",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "ETH/USDT:spot": [
+   "binanceus",
+   "bitget",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "BTC/USDC:spot": [
+   "binanceus",
+   "bitget",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "ETH/USDC:spot": [
+   "binanceus",
+   "bitget",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "SOL/USDC:spot": [
+   "binanceus",
+   "bitget",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "ETH/BTC:spot": [
+   "binanceus",
+   "bitget",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "SOL/USDT:spot": [
+   "binanceus",
+   "bitget",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "BTC/EUR:spot": [
+   "bitget",
+   "bitstamp",
+   "coinbase",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "ETH/EUR:spot": [
+   "bitget",
+   "bitstamp",
+   "coinbase",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "SOL/EUR:spot": [
+   "bitget",
+   "bitstamp",
+   "coinbase",
+   "kraken",
+   "okx"
+  ],
+  "SOL/BTC:spot": [
+   "binanceus",
+   "bitget",
+   "coinbase",
+   "kraken",
+   "okx"
+  ],
+  "ETH/USD:spot": [
+   "binanceus",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken"
+  ]
+ },
+ "fees": {
+  "BTC/USDT:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "binanceus": [
+    10.0,
+    "ccxt_market"
+   ],
+   "kucoin": [
+    10.0,
+    "ccxt_market"
+   ],
+   "gate": [
+    20.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    20.0,
+    "ccxt_market"
+   ]
+  },
+  "ETH/USDT:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "binanceus": [
+    10.0,
+    "ccxt_market"
+   ],
+   "kucoin": [
+    10.0,
+    "ccxt_market"
+   ],
+   "gate": [
+    20.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    20.0,
+    "ccxt_market"
+   ]
+  },
+  "BTC/USDC:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "binanceus": [
+    10.0,
+    "ccxt_market"
+   ],
+   "kucoin": [
+    10.0,
+    "ccxt_market"
+   ],
+   "gate": [
+    20.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    10.0,
+    "ccxt_market"
+   ]
+  },
+  "ETH/USDC:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "binanceus": [
+    10.0,
+    "ccxt_market"
+   ],
+   "kucoin": [
+    10.0,
+    "ccxt_market"
+   ],
+   "gate": [
+    20.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    10.0,
+    "ccxt_market"
+   ]
+  },
+  "SOL/USDC:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "binanceus": [
+    10.0,
+    "ccxt_market"
+   ],
+   "kucoin": [
+    10.0,
+    "ccxt_market"
+   ],
+   "gate": [
+    20.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    10.0,
+    "ccxt_market"
+   ]
+  },
+  "ETH/BTC:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "binanceus": [
+    10.0,
+    "ccxt_market"
+   ],
+   "kucoin": [
+    10.0,
+    "ccxt_market"
+   ],
+   "gate": [
+    20.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    20.0,
+    "ccxt_market"
+   ]
+  },
+  "SOL/USDT:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "binanceus": [
+    10.0,
+    "ccxt_market"
+   ],
+   "kucoin": [
+    10.0,
+    "ccxt_market"
+   ],
+   "gate": [
+    20.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    20.0,
+    "ccxt_market"
+   ]
+  },
+  "BTC/EUR:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "kucoin": [
+    10.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    10.0,
+    "ccxt_market"
+   ]
+  },
+  "ETH/EUR:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "kucoin": [
+    10.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    10.0,
+    "ccxt_market"
+   ]
+  },
+  "SOL/EUR:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    10.0,
+    "ccxt_market"
+   ]
+  },
+  "SOL/BTC:spot": {
+   "okx": [
+    15.0,
+    "ccxt_market"
+   ],
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "binanceus": [
+    10.0,
+    "ccxt_market"
+   ],
+   "bitget": [
+    10.0,
+    "ccxt_market"
+   ]
+  },
+  "ETH/USD:spot": {
+   "kraken": [
+    26.0,
+    "ccxt_market"
+   ],
+   "coinbase": [
+    120.0,
+    "ccxt_market"
+   ],
+   "binanceus": [
+    10.0,
+    "ccxt_market"
+   ],
+   "gate": [
+    20.0,
+    "ccxt_market"
+   ],
+   "bitstamp": [
+    40.0,
+    "ccxt_market"
+   ]
+  }
+ },
+ "params": {
+  "max_notional": 50.0,
+  "min_net_edge_bps": 5.0,
+  "slippage_buffer_bps": 2.0,
+  "latency_vol_bps_per_sqrt_s": 2.0,
+  "max_age_ms": 5000,
+  "mode": "prefunded",
+  "transfer_delay_min": 30.0,
+  "transfer_fee_quote": 5.0,
+  "transfer_risk_z": 2.0,
+  "transfer_vol_bps_per_sqrt_min": 15.0,
+  "withdrawals_verified": false,
+  "persist_n": 1
+ },
+ "summary": {
+  "evaluations": 39744,
+  "ticks": 118,
+  "statuses": {
+   "valid": 0,
+   "potentially_valid": 0,
+   "unprofitable": 39417,
+   "stale": 0,
+   "insufficiently_liquid": 327,
+   "execution_risk_constrained": 0,
+   "rejected": 0
+  },
+  "top_reasons": {
+   "no_gross_spread": 34680,
+   "negative_net_after_costs": 4737,
+   "below_min_order_bitstamp": 108,
+   "below_min_order_kraken": 101,
+   "below_min_order_coinbase": 52,
+   "below_min_order_gate": 31,
+   "below_min_order_okx": 23,
+   "below_min_order_kucoin": 8,
+   "below_min_order_binanceus": 3,
+   "below_min_order_bitget": 1
+  },
+  "episodes": 0,
+  "episode_duration_ms_median": null,
+  "episode_duration_ms_max": null,
+  "scan_resolution_ms": 10000
+ },
+ "episodes": [],
+ "opportunities": [],
+ "perp": [
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "okx",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 3.74642652593e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.421843908909429,
+   "carry_bps_over_horizon": 7.867495704453,
+   "round_trip_cost_bps": 40.04490174595441,
+   "net_bps": -32.17740604150141,
+   "horizon_h": 168.0,
+   "ticker_age_ms": 700
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "okx",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": -3.4016147579e-06,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.933142029328597,
+   "carry_bps_over_horizon": -0.714339099159,
+   "round_trip_cost_bps": 40.13899604012383,
+   "net_bps": -40.85333513928283,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -595
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "okx",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 8.02982414613e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.421523448089216,
+   "carry_bps_over_horizon": 16.862630706873,
+   "round_trip_cost_bps": 43.61532926074715,
+   "net_bps": -26.752698553874154,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -803
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "gate",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.66e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -3.8833164420293276,
+   "carry_bps_over_horizon": 11.886,
+   "round_trip_cost_bps": 40.04490255193482,
+   "net_bps": -28.15890255193482,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -1976
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "gate",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": -4.8e-06,
+   "funding_interval_h": 8.0,
+   "basis_bps": -2.9180750431601066,
+   "carry_bps_over_horizon": -1.008,
+   "round_trip_cost_bps": 40.13897623454924,
+   "net_bps": -41.14697623454924,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2392
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "gate",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 8.63e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.4205438612342505,
+   "carry_bps_over_horizon": 18.123,
+   "round_trip_cost_bps": 43.614675848528385,
+   "net_bps": -25.491675848528384,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2912
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "bitget",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 6.4e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.720889075715551,
+   "carry_bps_over_horizon": 13.44,
+   "round_trip_cost_bps": 40.024697921158335,
+   "net_bps": -26.584697921158337,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2462
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "bitget",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.1e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.904110302674681,
+   "carry_bps_over_horizon": 10.71,
+   "round_trip_cost_bps": 40.138961276664496,
+   "net_bps": -29.428961276664495,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -3362
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "bitget",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.2e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -3.704038305176738,
+   "carry_bps_over_horizon": 10.92,
+   "round_trip_cost_bps": 41.98759970025895,
+   "net_bps": -31.067599700258945,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2748
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "okx->bitget",
+   "asset": "BTC",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 2.65357347407e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "gate->bitget",
+   "asset": "ETH",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 5.58e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:12:28Z",
+   "exchange": "bitget->gate",
+   "asset": "SOL",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 3.43e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "okx",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 3.8912912257e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.691310637714441,
+   "carry_bps_over_horizon": 8.17171157397,
+   "round_trip_cost_bps": 40.04490346003737,
+   "net_bps": -31.873191886067367,
+   "horizon_h": 168.0,
+   "ticker_age_ms": 685
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "okx",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": -3.3432178027e-06,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.994017583102028,
+   "carry_bps_over_horizon": -0.702075738567,
+   "round_trip_cost_bps": 40.13875736713196,
+   "net_bps": -40.840833105698955,
+   "horizon_h": 168.0,
+   "ticker_age_ms": 150
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "okx",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 8.07585728293e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.418585749118465,
+   "carry_bps_over_horizon": 16.959300294153,
+   "round_trip_cost_bps": 43.61336973240336,
+   "net_bps": -26.654069438250364,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -821
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "gate",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.47e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.095438460234192,
+   "carry_bps_over_horizon": 11.487,
+   "round_trip_cost_bps": 40.04490517441965,
+   "net_bps": -28.557905174419645,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2155
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "gate",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": -5.1e-06,
+   "funding_interval_h": 8.0,
+   "basis_bps": -2.704905241619482,
+   "carry_bps_over_horizon": -1.0710000000000002,
+   "round_trip_cost_bps": 40.13873185467774,
+   "net_bps": -41.209731854677734,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2573
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "gate",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 8.05e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.417607223476839,
+   "carry_bps_over_horizon": 16.905,
+   "round_trip_cost_bps": 43.612717028237356,
+   "net_bps": -26.707717028237354,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2988
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "bitget",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 6.5e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -3.4759060897049388,
+   "carry_bps_over_horizon": 13.649999999999999,
+   "round_trip_cost_bps": 40.0246994208015,
+   "net_bps": -26.374699420801498,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -1995
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "bitget",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.1e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.922880647879602,
+   "carry_bps_over_horizon": 10.71,
+   "round_trip_cost_bps": 40.13870684457425,
+   "net_bps": -29.42870684457425,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2902
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "bitget",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.1e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -6.048569107159896,
+   "carry_bps_over_horizon": 10.71,
+   "round_trip_cost_bps": 41.986206594381095,
+   "net_bps": -31.276206594381094,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -3525
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "okx->bitget",
+   "asset": "BTC",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 2.6087087742999996e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "gate->bitget",
+   "asset": "ETH",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 5.61e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:17:33Z",
+   "exchange": "bitget->okx",
+   "asset": "SOL",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 2.97585728293e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "okx",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 3.99693526926e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.019658149406746,
+   "carry_bps_over_horizon": 8.393564065446,
+   "round_trip_cost_bps": 40.04492141180948,
+   "net_bps": -31.651357346363483,
+   "horizon_h": 168.0,
+   "ticker_age_ms": 575
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "okx",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": -2.0718108795e-06,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.513403071197963,
+   "carry_bps_over_horizon": -0.43508028469500004,
+   "round_trip_cost_bps": 40.13890529450686,
+   "net_bps": -40.57398557920186,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -523
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "okx",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 8.27047537592e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.418585749118465,
+   "carry_bps_over_horizon": 17.367998289432,
+   "round_trip_cost_bps": 43.61336973240336,
+   "net_bps": -26.245371442971365,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -834
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "gate",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.37e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.086797286995125,
+   "carry_bps_over_horizon": 11.276999999999997,
+   "round_trip_cost_bps": 40.0449190409227,
+   "net_bps": -28.767919040922703,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2103
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "gate",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": -4.1e-06,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.304942699129288,
+   "carry_bps_over_horizon": -0.8609999999999999,
+   "round_trip_cost_bps": 40.13889902338023,
+   "net_bps": -40.99989902338023,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2517
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "gate",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 7.92e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.418585749118465,
+   "carry_bps_over_horizon": 16.632,
+   "round_trip_cost_bps": 43.61336973240336,
+   "net_bps": -26.981369732403362,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2931
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "bitget",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 6.5e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.352821255779737,
+   "carry_bps_over_horizon": 13.649999999999999,
+   "round_trip_cost_bps": 40.02470982157052,
+   "net_bps": -26.37470982157052,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2153
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "bitget",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.2e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.554263417886229,
+   "carry_bps_over_horizon": 10.92,
+   "round_trip_cost_bps": 40.13889516918008,
+   "net_bps": -29.21889516918008,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2758
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "bitget",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.1e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -6.591422121896562,
+   "carry_bps_over_horizon": 10.71,
+   "round_trip_cost_bps": 41.98657509290655,
+   "net_bps": -31.276575092906548,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2759
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "okx->bitget",
+   "asset": "BTC",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 2.5030647307399992e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "gate->bitget",
+   "asset": "ETH",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 5.6099999999999995e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:22:38Z",
+   "exchange": "bitget->okx",
+   "asset": "SOL",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 3.1704753759199994e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "okx",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 4.09369383442e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -3.927637212005619,
+   "carry_bps_over_horizon": 8.596757052282,
+   "round_trip_cost_bps": 40.0448961009339,
+   "net_bps": -31.448139048651896,
+   "horizon_h": 168.0,
+   "ticker_age_ms": 640
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "okx",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": -1.7280719198e-06,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.209147262592584,
+   "carry_bps_over_horizon": -0.36289510315800005,
+   "round_trip_cost_bps": 40.138946792812625,
+   "net_bps": -40.50184189597063,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -760
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "okx",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 8.38787449504e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.423483684353636,
+   "carry_bps_over_horizon": 17.614536439584,
+   "round_trip_cost_bps": 43.61663679412348,
+   "net_bps": -26.00210035453948,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -1364
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "gate",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.46e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.084907724851705,
+   "carry_bps_over_horizon": 11.466000000000001,
+   "round_trip_cost_bps": 40.044898268015935,
+   "net_bps": -28.578898268015934,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2540
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "gate",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": -3.4e-06,
+   "funding_interval_h": 8.0,
+   "basis_bps": -1.8058502602835702,
+   "carry_bps_over_horizon": -0.7140000000000001,
+   "round_trip_cost_bps": 40.138924103422504,
+   "net_bps": -40.8529241034225,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2960
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "gate",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 7.98e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -5.423483684353636,
+   "carry_bps_over_horizon": 16.758000000000003,
+   "round_trip_cost_bps": 43.61663679412348,
+   "net_bps": -26.858636794123477,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -3411
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "bitget",
+   "asset": "BTC",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 6.6e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -3.9056929429703846,
+   "carry_bps_over_horizon": 13.860000000000001,
+   "round_trip_cost_bps": 40.02469283698555,
+   "net_bps": -26.16469283698555,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -3193
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "bitget",
+   "asset": "ETH",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5.3e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -4.929614136189864,
+   "carry_bps_over_horizon": 11.13,
+   "round_trip_cost_bps": 40.13889661380935,
+   "net_bps": -29.00889661380935,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -2881
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "bitget",
+   "asset": "SOL",
+   "label": "INDICATIVE (current predicted funding, not realised)",
+   "status": "unprofitable",
+   "reason": "carry below costs + entry edge",
+   "funding_rate": 5e-05,
+   "funding_interval_h": 8.0,
+   "basis_bps": -6.41662901039286,
+   "carry_bps_over_horizon": 10.5,
+   "round_trip_cost_bps": 41.98836729776636,
+   "net_bps": -31.48836729776636,
+   "horizon_h": 168.0,
+   "ticker_age_ms": -3808
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "okx->bitget",
+   "asset": "BTC",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 2.5063061655800007e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "gate->bitget",
+   "asset": "ETH",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 5.64e-05,
+   "label": "INDICATIVE"
+  },
+  {
+   "ts": "2026-12-18T12:27:44Z",
+   "exchange": "bitget->okx",
+   "asset": "SOL",
+   "status": "info",
+   "reason": "cross-exchange funding differential (strategy C input)",
+   "funding_rate": 3.38787449504e-05,
+   "label": "INDICATIVE"
+  }
+ ],
+ "health": {
+  "okx": {
+   "source": "ws",
+   "rest_ok": 15,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797596758717,
+   "latency_ms": 238,
+   "rejected": {
+    "stale": 77
+   },
+   "ws": {
+    "status": "connected",
+    "messages": 69991,
+    "book_updates": 69920,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 104.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "kraken": {
+   "source": "ws",
+   "rest_ok": 12,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797595951765,
+   "latency_ms": 1199,
+   "rejected": {
+    "stale": 17
+   },
+   "ws": {
+    "status": "connected",
+    "messages": 822362,
+    "book_updates": 821112,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 61.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "coinbase": {
+   "source": "ws",
+   "rest_ok": 369,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797597129270,
+   "latency_ms": 50,
+   "rejected": {
+    "stale": 185
+   },
+   "ws": {
+    "status": "connected",
+    "messages": 146154,
+    "book_updates": 103516,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 39.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "binanceus": {
+   "source": "ws",
+   "rest_ok": 13,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797596569026,
+   "latency_ms": 561,
+   "rejected": {
+    "stale": 150
+   },
+   "ws": {
+    "status": "connected",
+    "messages": 56844,
+    "book_updates": 27584,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 68.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "kucoin": {
+   "source": "rest",
+   "rest_ok": 1080,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797597130001,
+   "latency_ms": 161,
+   "rejected": {
+    "stale": 692
+   },
+   "valid_books": 0
+  },
+  "gate": {
+   "source": "rest",
+   "rest_ok": 960,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797597129731,
+   "latency_ms": 139,
+   "rejected": {
+    "stale": 567
+   },
+   "valid_books": 0
+  },
+  "bitstamp": {
+   "source": "rest",
+   "rest_ok": 1200,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797597130161,
+   "latency_ms": 118,
+   "rejected": {
+    "stale": 742
+   },
+   "valid_books": 0
+  },
+  "bitget": {
+   "source": "rest",
+   "rest_ok": 1320,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797597130524,
+   "latency_ms": 165,
+   "rejected": {
+    "stale": 962
+   },
+   "valid_books": 0
+  }
+ },
+ "notes": [],
+ "books_recorded": true
+}
