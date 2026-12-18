@@ -4,8 +4,8 @@
   "rules": 824,
   "with_implementation_reference": 253,
   "assigned_to_a_strategy": 210,
-  "with_experiments": 100,
-  "with_lessons": 102
+  "with_experiments": 186,
+  "with_lessons": 154
  },
  "rules": [
   {
@@ -267,8 +267,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -282,8 +284,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -297,8 +301,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -312,8 +318,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -327,8 +335,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -342,8 +352,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -357,8 +369,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -858,10 +872,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-002",
@@ -875,10 +898,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-003",
@@ -890,10 +922,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-004",
@@ -905,10 +946,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-005",
@@ -920,10 +970,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-006",
@@ -935,10 +994,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-007",
@@ -950,10 +1018,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-008",
@@ -965,10 +1042,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-009",
@@ -980,10 +1066,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-010",
@@ -995,10 +1090,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-011",
@@ -1010,10 +1114,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-012",
@@ -1028,10 +1141,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.3-013",
@@ -1046,12 +1168,26 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
-   "failures": [
-    "FAIL-0005"
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
    ],
-   "lessons": []
+   "backtests": 72,
+   "failures": [
+    "FAIL-0005",
+    "FAIL-0019",
+    "FAIL-0024",
+    "FAIL-0029",
+    "FAIL-0034",
+    "FAIL-0039"
+   ],
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.4-001",
@@ -1065,10 +1201,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.4-002",
@@ -1080,10 +1225,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.4-003",
@@ -1095,10 +1249,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.4-004",
@@ -1110,10 +1273,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.4-005",
@@ -1125,10 +1297,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.4-006",
@@ -1142,12 +1323,26 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
-   "failures": [
-    "FAIL-0006"
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
    ],
-   "lessons": []
+   "backtests": 72,
+   "failures": [
+    "FAIL-0006",
+    "FAIL-0021",
+    "FAIL-0026",
+    "FAIL-0031",
+    "FAIL-0036",
+    "FAIL-0041"
+   ],
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.4-007",
@@ -1162,10 +1357,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-3.4-008",
@@ -1177,10 +1381,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4-001",
@@ -1206,10 +1419,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-002",
@@ -1222,10 +1445,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-003",
@@ -1238,10 +1471,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-004",
@@ -1254,10 +1497,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-005",
@@ -1270,10 +1523,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-006",
@@ -1286,10 +1549,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-007",
@@ -1302,10 +1575,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-008",
@@ -1318,10 +1601,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-009",
@@ -1339,10 +1632,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-010",
@@ -1355,10 +1658,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.1-011",
@@ -1371,10 +1684,20 @@
     "latency_persistence",
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011",
+    "EXP-0012"
+   ],
+   "backtests": 90,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-4.2-001",
@@ -1393,12 +1716,27 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007",
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
    ],
-   "backtests": 36,
-   "failures": [],
+   "backtests": 126,
+   "failures": [
+    "FAIL-0022",
+    "FAIL-0027",
+    "FAIL-0032",
+    "FAIL-0037",
+    "FAIL-0042"
+   ],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004",
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
    ]
   },
   {
@@ -1419,12 +1757,21 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007",
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
    ],
-   "backtests": 36,
+   "backtests": 126,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004",
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
    ]
   },
   {
@@ -1441,12 +1788,21 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007",
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
    ],
-   "backtests": 36,
+   "backtests": 126,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004",
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
    ]
   },
   {
@@ -1463,12 +1819,21 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007",
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
    ],
-   "backtests": 36,
+   "backtests": 126,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004",
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
    ]
   },
   {
@@ -1485,12 +1850,21 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007",
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
    ],
-   "backtests": 36,
+   "backtests": 126,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004",
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
    ]
   },
   {
@@ -1507,12 +1881,21 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007",
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
    ],
-   "backtests": 36,
+   "backtests": 126,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004",
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
    ]
   },
   {
@@ -3190,8 +3573,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3205,8 +3590,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3220,8 +3607,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3235,8 +3624,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3250,8 +3641,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3265,8 +3658,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3282,8 +3677,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3299,8 +3696,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3314,8 +3713,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3329,8 +3730,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3344,8 +3747,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3359,8 +3764,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3376,8 +3783,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3393,8 +3802,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3408,8 +3819,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3423,8 +3836,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3438,8 +3853,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3453,8 +3870,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3468,8 +3887,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3483,8 +3904,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -3501,10 +3924,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-ClassA-001",
@@ -3516,10 +3948,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-ClassA-002",
@@ -3531,10 +3972,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-ClassA-003",
@@ -3546,10 +3996,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-ClassA-004",
@@ -3561,10 +4020,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-ClassA-005",
@@ -3576,10 +4044,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "XARB-ClassB-001",
@@ -4087,7 +4564,12 @@
    "experiments": [],
    "backtests": 0,
    "failures": [
-    "FAIL-0006"
+    "FAIL-0006",
+    "FAIL-0021",
+    "FAIL-0026",
+    "FAIL-0031",
+    "FAIL-0036",
+    "FAIL-0041"
    ],
    "lessons": []
   },
@@ -4234,7 +4716,13 @@
    "strategies": [],
    "experiments": [],
    "backtests": 0,
-   "failures": [],
+   "failures": [
+    "FAIL-0020",
+    "FAIL-0025",
+    "FAIL-0030",
+    "FAIL-0035",
+    "FAIL-0040"
+   ],
    "lessons": []
   },
   {
@@ -5072,12 +5560,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5093,12 +5583,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5114,12 +5606,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5135,12 +5629,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5156,12 +5652,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5177,12 +5675,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5198,12 +5698,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5219,12 +5721,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5240,12 +5744,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5263,12 +5769,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5284,12 +5792,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5305,12 +5815,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5326,12 +5838,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5347,12 +5861,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5368,12 +5884,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5389,12 +5907,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5410,12 +5930,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5431,12 +5953,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5452,12 +5976,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5473,12 +5999,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5494,12 +6022,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5515,12 +6045,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5536,12 +6068,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5557,12 +6091,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5578,12 +6114,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -5599,12 +6137,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -8158,10 +8698,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "PLAT-B-002",
@@ -8173,10 +8722,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "PLAT-B-003",
@@ -8190,10 +8748,25 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
-   "failures": [],
-   "lessons": []
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
+   "failures": [
+    "FAIL-0022",
+    "FAIL-0027",
+    "FAIL-0032",
+    "FAIL-0037",
+    "FAIL-0042"
+   ],
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "PLAT-B-004",
@@ -8205,10 +8778,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "PLAT-B-005",
@@ -8222,10 +8804,19 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "PLAT-B-006",
@@ -8239,10 +8830,25 @@
    "strategies": [
     "xarb_prefunded"
    ],
-   "experiments": [],
-   "backtests": 0,
-   "failures": [],
-   "lessons": []
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
+   "failures": [
+    "FAIL-0022",
+    "FAIL-0027",
+    "FAIL-0032",
+    "FAIL-0037",
+    "FAIL-0042"
+   ],
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "PLAT-C-001",
@@ -8558,12 +9164,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -8580,12 +9188,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -8602,12 +9212,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -8624,12 +9236,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -8647,12 +9261,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -8669,12 +9285,14 @@
    ],
    "experiments": [
     "EXP-0005",
-    "EXP-0006"
+    "EXP-0006",
+    "EXP-0007"
    ],
-   "backtests": 36,
+   "backtests": 54,
    "failures": [],
    "lessons": [
-    "LES-0003"
+    "LES-0003",
+    "LES-0004"
    ]
   },
   {
@@ -8690,8 +9308,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -8708,8 +9328,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -8726,8 +9348,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -8745,9 +9369,17 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
-   "failures": [],
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
+   "failures": [
+    "FAIL-0020",
+    "FAIL-0025",
+    "FAIL-0030",
+    "FAIL-0035",
+    "FAIL-0040"
+   ],
    "lessons": []
   },
   {
@@ -8764,8 +9396,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -8782,8 +9416,10 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [],
    "lessons": []
   },
@@ -8799,15 +9435,18 @@
    "strategies": [
     "latency_persistence"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0012"
+   ],
+   "backtests": 18,
    "failures": [
     "FAIL-0009",
     "FAIL-0010",
     "FAIL-0011",
     "FAIL-0012",
     "FAIL-0014",
-    "FAIL-0016"
+    "FAIL-0016",
+    "FAIL-0018"
    ],
    "lessons": []
   },
@@ -10382,7 +11021,11 @@
    "lessons": [
     "LES-0001",
     "LES-0002",
-    "LES-0003"
+    "LES-0003",
+    "LES-0004",
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
    ]
   },
   {
@@ -10526,7 +11169,11 @@
    "lessons": [
     "LES-0001",
     "LES-0002",
-    "LES-0003"
+    "LES-0003",
+    "LES-0004",
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
    ]
   },
   {
@@ -11431,7 +12078,8 @@
     "FAIL-0004",
     "FAIL-0007",
     "FAIL-0013",
-    "FAIL-0015"
+    "FAIL-0015",
+    "FAIL-0017"
    ],
    "lessons": []
   },
@@ -11625,10 +12273,19 @@
     "xarb_prefunded",
     "xarb_transfer"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "ADAPT-CrossExchangeArb-002",
@@ -11641,10 +12298,19 @@
     "xarb_prefunded",
     "xarb_transfer"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "ADAPT-CrossExchangeArb-003",
@@ -11657,10 +12323,19 @@
     "xarb_prefunded",
     "xarb_transfer"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "ADAPT-CrossExchangeArb-004",
@@ -11673,10 +12348,19 @@
     "xarb_prefunded",
     "xarb_transfer"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "ADAPT-CrossExchangeArb-005",
@@ -11689,10 +12373,19 @@
     "xarb_prefunded",
     "xarb_transfer"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "ADAPT-CrossExchangeArb-006",
@@ -11705,10 +12398,19 @@
     "xarb_prefunded",
     "xarb_transfer"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "ADAPT-CrossExchangeArb-007",
@@ -11723,10 +12425,19 @@
     "xarb_prefunded",
     "xarb_transfer"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "ADAPT-CrossExchangeArb-008",
@@ -11739,10 +12450,19 @@
     "xarb_prefunded",
     "xarb_transfer"
    ],
-   "experiments": [],
-   "backtests": 0,
+   "experiments": [
+    "EXP-0008",
+    "EXP-0009",
+    "EXP-0010",
+    "EXP-0011"
+   ],
+   "backtests": 72,
    "failures": [],
-   "lessons": []
+   "lessons": [
+    "LES-0005",
+    "LES-0006",
+    "LES-0007"
+   ]
   },
   {
    "id": "ADAPT-StatisticalArbit-001",

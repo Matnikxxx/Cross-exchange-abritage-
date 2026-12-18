@@ -45,6 +45,66 @@
     "PLAT-8-050",
     "PLAT-8-059"
    ]
+  },
+  {
+   "id": "LES-0004",
+   "date": "2026-12-18T18:12:08Z",
+   "status": "active",
+   "strategy": "xstat",
+   "kind": "inconclusive",
+   "statement": "Decrease entry_z (2.5 -> 1.875) from xstat@baseline is inconclusive (too few trades or no data); not evidence either way",
+   "experiment_id": "EXP-0007",
+   "evidence": "test pnl 0, trades 0, maxDD -0.24933669791480373; validation pnl 0; gates passed 2/8 -> not_promotable vs baseline EXP-0005: test pnl 0, trades 0, maxDD -0.24933669791480373; validation pnl 0; gates passed 2/8 -> not_promotable",
+   "constraint": null,
+   "rule_ids": [
+    "PLAT-8-050",
+    "PLAT-8-059"
+   ]
+  },
+  {
+   "id": "LES-0005",
+   "date": "2026-12-18T18:27:37Z",
+   "status": "active",
+   "strategy": "xarb_prefunded",
+   "kind": "inconclusive",
+   "statement": "Increase persist_n (1 -> 2) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way",
+   "experiment_id": "EXP-0009",
+   "evidence": "test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0008: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable",
+   "constraint": null,
+   "rule_ids": [
+    "PLAT-8-050",
+    "PLAT-8-059"
+   ]
+  },
+  {
+   "id": "LES-0006",
+   "date": "2026-12-18T18:35:19Z",
+   "status": "active",
+   "strategy": "xarb_prefunded",
+   "kind": "inconclusive",
+   "statement": "Decrease max_notional_quote (50.0 -> 25.0) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way",
+   "experiment_id": "EXP-0010",
+   "evidence": "test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0008: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable",
+   "constraint": null,
+   "rule_ids": [
+    "PLAT-8-050",
+    "PLAT-8-059"
+   ]
+  },
+  {
+   "id": "LES-0007",
+   "date": "2026-12-18T18:43:03Z",
+   "status": "active",
+   "strategy": "xarb_prefunded",
+   "kind": "inconclusive",
+   "statement": "Increase min_net_edge_bps (5.0 -> 7.5) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way",
+   "experiment_id": "EXP-0011",
+   "evidence": "test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0008: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable",
+   "constraint": null,
+   "rule_ids": [
+    "PLAT-8-050",
+    "PLAT-8-059"
+   ]
   }
  ]
 }

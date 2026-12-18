@@ -20,3 +20,27 @@ Generated from `research/lessons.json` (the machine-readable copy the research c
 - Evidence: experiment EXP-0006; test pnl 0, trades 0, maxDD -0.24933669791480373; validation pnl 0; gates passed 2/8 -> not_promotable vs baseline EXP-0005: test pnl 0, trades 0, maxDD -0.24933669791480373; validation pnl 0; gates passed 2/8 -> not_promotable
 - Rules: PLAT-8-050, PLAT-8-059
 
+## LES-0004: Decrease entry_z (2.5 -> 1.875) from xstat@baseline is inconclusive (too few trades or no data); not evidence either way
+
+- Date: 2026-12-18T18:12:08Z  |  Strategy: `xstat`  |  Status: active  |  Kind: inconclusive
+- Evidence: experiment EXP-0007; test pnl 0, trades 0, maxDD -0.24933669791480373; validation pnl 0; gates passed 2/8 -> not_promotable vs baseline EXP-0005: test pnl 0, trades 0, maxDD -0.24933669791480373; validation pnl 0; gates passed 2/8 -> not_promotable
+- Rules: PLAT-8-050, PLAT-8-059
+
+## LES-0005: Increase persist_n (1 -> 2) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way
+
+- Date: 2026-12-18T18:27:37Z  |  Strategy: `xarb_prefunded`  |  Status: active  |  Kind: inconclusive
+- Evidence: experiment EXP-0009; test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0008: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable
+- Rules: PLAT-8-050, PLAT-8-059
+
+## LES-0006: Decrease max_notional_quote (50.0 -> 25.0) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way
+
+- Date: 2026-12-18T18:35:19Z  |  Strategy: `xarb_prefunded`  |  Status: active  |  Kind: inconclusive
+- Evidence: experiment EXP-0010; test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0008: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable
+- Rules: PLAT-8-050, PLAT-8-059
+
+## LES-0007: Increase min_net_edge_bps (5.0 -> 7.5) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way
+
+- Date: 2026-12-18T18:43:03Z  |  Strategy: `xarb_prefunded`  |  Status: active  |  Kind: inconclusive
+- Evidence: experiment EXP-0011; test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable vs baseline EXP-0008: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable
+- Rules: PLAT-8-050, PLAT-8-059
+

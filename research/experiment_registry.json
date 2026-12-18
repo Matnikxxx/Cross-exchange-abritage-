@@ -609,6 +609,900 @@
    "lesson_ids": [
     "LES-0003"
    ]
+  },
+  {
+   "id": "EXP-0007",
+   "created": "2026-12-18T18:12:06Z",
+   "status": "completed",
+   "type": "parameter_change",
+   "strategy": "xstat",
+   "parent_version": "xstat@baseline",
+   "hypothesis": "the entry threshold may be unreachable; a lower one tests whether any edge exists after costs",
+   "problem": "FAIL-0014",
+   "root_cause": "no_trades",
+   "param_changes": [
+    {
+     "param": "entry_z",
+     "old": 2.5,
+     "new": 1.875
+    }
+   ],
+   "signature": "8f8ddba66dbbd615",
+   "data_window": [
+    1782043200000,
+    1797591600000
+   ],
+   "source": "catalog",
+   "justification": null,
+   "preferred_by_lesson": false,
+   "baseline_experiment": "EXP-0005",
+   "version_created": "xstat@v2",
+   "outcome": "inconclusive",
+   "decision": "kept experimental (inconclusive)",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.056045455508172415,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": 0.13322188288365755,
+     "sharpe": 2.618291523071011,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 89.958
+    },
+    "validation": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.04372662901526314,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": -0.004633973574294625,
+     "sharpe": -0.19069857417532374,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": {},
+     "days": 35.958
+    },
+    "test": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.24933669791480373,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": 0.0,
+     "roi": -0.22324898698689977,
+     "sharpe": -5.786167073018771,
+     "profit_factor": null,
+     "liquidations": 0,
+     "rejected_orders": 0,
+     "halted": "max_daily_loss -5.39%",
+     "exit_reasons": {},
+     "days": 53.958
+    },
+    "walk_forward": [
+     0,
+     0,
+     0
+    ],
+    "stress": {
+     "fee_x1.5": 0,
+     "fee_x2": 0,
+     "slippage_x2": 0,
+     "latency_x2": 0
+    },
+    "narrow_conditions": [],
+    "regimes": {}
+   },
+   "failure_ids": [
+    "FAIL-0017",
+    "FAIL-0018"
+   ],
+   "lesson_ids": [
+    "LES-0004"
+   ]
+  },
+  {
+   "id": "EXP-0008",
+   "created": "2026-12-18T18:12:08Z",
+   "status": "completed",
+   "type": "baseline_evaluation",
+   "strategy": "xarb_prefunded",
+   "version": "xarb_prefunded@baseline",
+   "parent_version": null,
+   "hypothesis": "Measure the immutable baseline on the current data window",
+   "param_changes": [],
+   "signature": "a319279c56354597",
+   "data_window": [
+    1790812801814,
+    1797597133114
+   ],
+   "source": "cycle",
+   "outcome": "measured",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "data_quality",
+     "risk",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.021956439681226625,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": null,
+     "roi": -0.017985350399603695,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 32.0
+    },
+    "validation": {
+     "pnl": 0,
+     "trades": null,
+     "win_rate": null,
+     "max_drawdown": null,
+     "fees": null,
+     "slippage": null,
+     "funding_pnl": null,
+     "roi": null,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": null,
+     "halted": null,
+     "exit_reasons": null,
+     "days": null
+    },
+    "test": {
+     "pnl": -0.006687337199999997,
+     "trades": 1,
+     "win_rate": 0.0,
+     "max_drawdown": -0.03165321031887747,
+     "fees": 0.006937387199999999,
+     "slippage": 0.011752350000000078,
+     "funding_pnl": null,
+     "roi": -0.026206805682577716,
+     "sharpe": null,
+     "profit_factor": 0.0,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 17.522
+    },
+    "walk_forward": [
+     0,
+     -0.006687337199999997,
+     0
+    ],
+    "stress": {
+     "fee_x1.5": -0.010156030799999998,
+     "fee_x2": -0.013624724399999996,
+     "slippage_x2": -0.006687337199999997,
+     "latency_x2": -0.006687337199999997
+    },
+    "narrow_conditions": [],
+    "regimes": {
+     "volatility": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "trend": {
+      "sideways": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "liquidity": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "shock": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "session": {
+      "us": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "disruption": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     }
+    }
+   },
+   "failure_ids": [
+    "FAIL-0019",
+    "FAIL-0020",
+    "FAIL-0021",
+    "FAIL-0022",
+    "FAIL-0023"
+   ]
+  },
+  {
+   "id": "EXP-0009",
+   "created": "2026-12-18T18:19:53Z",
+   "status": "completed",
+   "type": "parameter_change",
+   "strategy": "xarb_prefunded",
+   "parent_version": "xarb_prefunded@baseline",
+   "hypothesis": "persistence across snapshots discounts stale single quotes",
+   "problem": "FAIL-0020",
+   "root_cause": "stale_books",
+   "param_changes": [
+    {
+     "param": "persist_n",
+     "old": 1,
+     "new": 2
+    }
+   ],
+   "signature": "5b527fd7803a60c8",
+   "data_window": [
+    1790812801814,
+    1797597133114
+   ],
+   "source": "catalog",
+   "justification": null,
+   "preferred_by_lesson": false,
+   "baseline_experiment": "EXP-0008",
+   "version_created": "xarb_prefunded@v1",
+   "outcome": "inconclusive",
+   "decision": "kept experimental (inconclusive)",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "data_quality",
+     "risk",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.021956439681226625,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": null,
+     "roi": -0.017985350399603695,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 32.0
+    },
+    "validation": {
+     "pnl": 0,
+     "trades": null,
+     "win_rate": null,
+     "max_drawdown": null,
+     "fees": null,
+     "slippage": null,
+     "funding_pnl": null,
+     "roi": null,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": null,
+     "halted": null,
+     "exit_reasons": null,
+     "days": null
+    },
+    "test": {
+     "pnl": -0.006687337199999997,
+     "trades": 1,
+     "win_rate": 0.0,
+     "max_drawdown": -0.03165321031887747,
+     "fees": 0.006937387199999999,
+     "slippage": 0.011752350000000078,
+     "funding_pnl": null,
+     "roi": -0.026206805682577716,
+     "sharpe": null,
+     "profit_factor": 0.0,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 17.522
+    },
+    "walk_forward": [
+     0,
+     -0.006687337199999997,
+     0
+    ],
+    "stress": {
+     "fee_x1.5": -0.010156030799999998,
+     "fee_x2": -0.013624724399999996,
+     "slippage_x2": -0.006687337199999997,
+     "latency_x2": -0.006687337199999997
+    },
+    "narrow_conditions": [],
+    "regimes": {
+     "volatility": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "trend": {
+      "sideways": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "liquidity": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "shock": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "session": {
+      "us": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "disruption": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     }
+    }
+   },
+   "failure_ids": [
+    "FAIL-0024",
+    "FAIL-0025",
+    "FAIL-0026",
+    "FAIL-0027",
+    "FAIL-0028"
+   ],
+   "lesson_ids": [
+    "LES-0005"
+   ]
+  },
+  {
+   "id": "EXP-0010",
+   "created": "2026-12-18T18:27:37Z",
+   "status": "completed",
+   "type": "parameter_change",
+   "strategy": "xarb_prefunded",
+   "parent_version": "xarb_prefunded@baseline",
+   "hypothesis": "smaller orders fit displayed depth and minimums",
+   "problem": "FAIL-0021",
+   "root_cause": "insufficient_liquidity",
+   "param_changes": [
+    {
+     "param": "max_notional_quote",
+     "old": 50.0,
+     "new": 25.0
+    }
+   ],
+   "signature": "16cc460e7e35cf93",
+   "data_window": [
+    1790812801814,
+    1797597133114
+   ],
+   "source": "catalog",
+   "justification": null,
+   "preferred_by_lesson": false,
+   "baseline_experiment": "EXP-0008",
+   "version_created": "xarb_prefunded@v2",
+   "outcome": "inconclusive",
+   "decision": "kept experimental (inconclusive)",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "data_quality",
+     "risk",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.021956439681226625,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": null,
+     "roi": -0.017985350399603695,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 32.0
+    },
+    "validation": {
+     "pnl": 0,
+     "trades": null,
+     "win_rate": null,
+     "max_drawdown": null,
+     "fees": null,
+     "slippage": null,
+     "funding_pnl": null,
+     "roi": null,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": null,
+     "halted": null,
+     "exit_reasons": null,
+     "days": null
+    },
+    "test": {
+     "pnl": -0.006687337199999997,
+     "trades": 1,
+     "win_rate": 0.0,
+     "max_drawdown": -0.03165321031887747,
+     "fees": 0.006937387199999999,
+     "slippage": 0.011752350000000078,
+     "funding_pnl": null,
+     "roi": -0.026206805682577716,
+     "sharpe": null,
+     "profit_factor": 0.0,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 17.522
+    },
+    "walk_forward": [
+     0,
+     -0.006687337199999997,
+     0
+    ],
+    "stress": {
+     "fee_x1.5": -0.010156030799999998,
+     "fee_x2": -0.013624724399999996,
+     "slippage_x2": -0.006687337199999997,
+     "latency_x2": -0.006687337199999997
+    },
+    "narrow_conditions": [],
+    "regimes": {
+     "volatility": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "trend": {
+      "sideways": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "liquidity": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "shock": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "session": {
+      "us": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "disruption": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     }
+    }
+   },
+   "failure_ids": [
+    "FAIL-0029",
+    "FAIL-0030",
+    "FAIL-0031",
+    "FAIL-0032",
+    "FAIL-0033"
+   ],
+   "lesson_ids": [
+    "LES-0006"
+   ]
+  },
+  {
+   "id": "EXP-0011",
+   "created": "2026-12-18T18:35:19Z",
+   "status": "completed",
+   "type": "parameter_change",
+   "strategy": "xarb_prefunded",
+   "parent_version": "xarb_prefunded@baseline",
+   "hypothesis": "losing trades had positive gross; a higher threshold filters them",
+   "problem": "FAIL-0023",
+   "root_cause": "losing_trades_costs_exceeded_positive_gross",
+   "param_changes": [
+    {
+     "param": "min_net_edge_bps",
+     "old": 5.0,
+     "new": 7.5
+    }
+   ],
+   "signature": "eb53d5c3897f16a4",
+   "data_window": [
+    1790812801814,
+    1797597133114
+   ],
+   "source": "catalog",
+   "justification": null,
+   "preferred_by_lesson": false,
+   "baseline_experiment": "EXP-0008",
+   "version_created": "xarb_prefunded@v3",
+   "outcome": "inconclusive",
+   "decision": "kept experimental (inconclusive)",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "data_quality",
+     "risk",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.021956439681226625,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": null,
+     "roi": -0.017985350399603695,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 32.0
+    },
+    "validation": {
+     "pnl": 0,
+     "trades": null,
+     "win_rate": null,
+     "max_drawdown": null,
+     "fees": null,
+     "slippage": null,
+     "funding_pnl": null,
+     "roi": null,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": null,
+     "halted": null,
+     "exit_reasons": null,
+     "days": null
+    },
+    "test": {
+     "pnl": -0.006687337199999997,
+     "trades": 1,
+     "win_rate": 0.0,
+     "max_drawdown": -0.03165321031887747,
+     "fees": 0.006937387199999999,
+     "slippage": 0.011752350000000078,
+     "funding_pnl": null,
+     "roi": -0.026206805682577716,
+     "sharpe": null,
+     "profit_factor": 0.0,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 17.522
+    },
+    "walk_forward": [
+     0,
+     -0.006687337199999997,
+     0
+    ],
+    "stress": {
+     "fee_x1.5": -0.010156030799999998,
+     "fee_x2": -0.013624724399999996,
+     "slippage_x2": -0.006687337199999997,
+     "latency_x2": -0.006687337199999997
+    },
+    "narrow_conditions": [],
+    "regimes": {
+     "volatility": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "trend": {
+      "sideways": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "liquidity": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "shock": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "session": {
+      "us": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "disruption": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     }
+    }
+   },
+   "failure_ids": [
+    "FAIL-0034",
+    "FAIL-0035",
+    "FAIL-0036",
+    "FAIL-0037",
+    "FAIL-0038"
+   ],
+   "lesson_ids": [
+    "LES-0007"
+   ]
+  },
+  {
+   "id": "EXP-0012",
+   "created": "2026-12-18T18:43:03Z",
+   "status": "completed",
+   "type": "baseline_evaluation",
+   "strategy": "latency_persistence",
+   "version": "latency_persistence@baseline",
+   "parent_version": null,
+   "hypothesis": "Measure the immutable baseline on the current data window",
+   "param_changes": [],
+   "signature": "fa6a1928c937c7a8",
+   "data_window": [
+    1790812801814,
+    1797597133114
+   ],
+   "source": "cycle",
+   "outcome": "measured",
+   "results": {
+    "status": "ok",
+    "promotion": "not_promotable",
+    "gates_passed": [
+     "correctness",
+     "data_quality",
+     "risk",
+     "sensitivity"
+    ],
+    "train": {
+     "pnl": 0,
+     "trades": 0,
+     "win_rate": null,
+     "max_drawdown": -0.021956439681226625,
+     "fees": 0.0,
+     "slippage": 0.0,
+     "funding_pnl": null,
+     "roi": -0.017985350399603695,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 32.0
+    },
+    "validation": {
+     "pnl": 0,
+     "trades": null,
+     "win_rate": null,
+     "max_drawdown": null,
+     "fees": null,
+     "slippage": null,
+     "funding_pnl": null,
+     "roi": null,
+     "sharpe": null,
+     "profit_factor": null,
+     "liquidations": null,
+     "rejected_orders": null,
+     "halted": null,
+     "exit_reasons": null,
+     "days": null
+    },
+    "test": {
+     "pnl": -0.006687337199999997,
+     "trades": 1,
+     "win_rate": 0.0,
+     "max_drawdown": -0.03165321031887747,
+     "fees": 0.006937387199999999,
+     "slippage": 0.011752350000000078,
+     "funding_pnl": null,
+     "roi": -0.026206805682577716,
+     "sharpe": null,
+     "profit_factor": 0.0,
+     "liquidations": null,
+     "rejected_orders": 0,
+     "halted": null,
+     "exit_reasons": null,
+     "days": 17.522
+    },
+    "walk_forward": [
+     0,
+     -0.006687337199999997,
+     0
+    ],
+    "stress": {
+     "fee_x1.5": -0.010156030799999998,
+     "fee_x2": -0.013624724399999996,
+     "slippage_x2": -0.006687337199999997,
+     "latency_x2": -0.007254967370000209
+    },
+    "narrow_conditions": [],
+    "regimes": {
+     "volatility": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "trend": {
+      "sideways": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "liquidity": {
+      "high": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "shock": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "session": {
+      "us": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     },
+     "disruption": {
+      "normal": {
+       "trades": 1,
+       "net_pnl": -0.006687337199999997,
+       "wins": 0,
+       "win_rate": 0.0
+      }
+     }
+    }
+   },
+   "failure_ids": [
+    "FAIL-0039",
+    "FAIL-0040",
+    "FAIL-0041",
+    "FAIL-0042",
+    "FAIL-0043"
+   ]
   }
  ]
 }
