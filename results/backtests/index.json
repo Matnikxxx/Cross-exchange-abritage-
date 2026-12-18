@@ -1,0 +1,18 @@
+{
+ "items": [
+  {
+   "id": "backtests-20261218T121255Z",
+   "generated": "2026-12-18T12:12:55Z",
+   "family": "perp_cross",
+   "strategy": "perp_cross",
+   "label": "run 50292724969",
+   "data_mode": "historical_candles",
+   "trades": 0,
+   "roi": 0.0,
+   "max_drawdown": 0.0,
+   "sharpe": null,
+   "days": 179.958,
+   "status": null
+  }
+ ]
+}
