@@ -197,6 +197,20 @@ def test_latency_analysis_measures_decay(store, cfg):
     assert cut["truncated"] is True and "TRUNCATED" in cut["verdict"]
 
 
+
+def test_latency_decay_uses_book_prevailing_at_delay(store, cfg):
+    """Regression (first real run): decay must use the book prevailing at t0 + d, not the next one received after it."""
+    from latency.analysis import analyze as lat
+    store.upsert_markets([market("kraken", "BTC/USD"), market("coinbase", "BTC/USD")])
+    for i in range(100):
+        t = T0 + i * 2000
+        up = 1.004 if i == 50 else 1.0                       # kraken jumps for one snapshot; coinbase catches up 300 ms later
+        store.insert_snapshot(book("kraken", "BTC/USD", 50000.0 * up, ts=t))
+        store.insert_snapshot(book("coinbase", "BTC/USD", 50000.0 * (1.004 if i == 50 else 1.0), ts=t + 300))
+    store.commit()
+    dec = {x["delay_ms"]: x["still_valid_share"] for x in lat(store, cfg)["decay"]}
+    assert dec[0] == 1.0 and dec[500] == 0.0
+
 # ---------------------------------------------------------------- regimes
 def test_regime_labels_are_causal():
     n = 500

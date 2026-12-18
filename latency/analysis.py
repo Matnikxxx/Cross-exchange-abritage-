@@ -113,8 +113,8 @@ def analyze(store: Store, cfg: dict, start=None, end=None, assets=None, delays=D
         rows = series.get((ex, sym))
         if not rows:
             return None
-        j = bisect.bisect_left(loc_idx[(ex, sym)], t)
-        if j >= len(rows):
+        j = bisect.bisect_right(loc_idx[(ex, sym)], t) - 1   # the book prevailing at t (last one received at or before t)
+        if j < 0:
             return None
         r = rows[j]
         return OrderBook(ex, sym, r[2], r[3], r[1], r[0])
