@@ -1,12 +1,98 @@
 {
- "updated": "2026-12-18T18:54:19Z",
- "started": "2026-12-18T18:54:19Z",
+ "updated": "2026-12-18T18:56:38Z",
+ "started": "2026-12-18T18:55:18Z",
  "minutes": 1.0,
  "notes": [
-  "emergency stop active (results/paper/EMERGENCY_STOP); clear it explicitly to resume"
+  "xarb: resumed saved paper account (equity history 119 points)"
  ],
- "stop_reason": "emergency stop active (results/paper/EMERGENCY_STOP); clear it explicitly to resume",
- "slots": {},
- "health": null,
+ "stop_reason": "runtime reached",
+ "slots": {
+  "xarb": {
+   "equity": 100.03624910138504,
+   "realized_pnl": 0,
+   "running": false,
+   "updated": "2026-12-18T18:56:38Z"
+  }
+ },
+ "health": {
+  "kraken": {
+   "source": "ws",
+   "rest_ok": 2,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797620129713,
+   "latency_ms": 1187,
+   "ws": {
+    "status": "connected",
+    "messages": 17599,
+    "book_updates": 17536,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 77.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "coinbase": {
+   "source": "ws",
+   "rest_ok": 2,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797620128650,
+   "latency_ms": 141,
+   "ws": {
+    "status": "connected",
+    "messages": 2278,
+    "book_updates": 2217,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 70.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "binanceus": {
+   "source": "ws",
+   "rest_ok": 2,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797620128751,
+   "latency_ms": 106,
+   "ws": {
+    "status": "connected",
+    "messages": 1294,
+    "book_updates": 631,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 50.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "gate": {
+   "source": "rest",
+   "rest_ok": 12,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797620178738,
+   "latency_ms": 215,
+   "rejected": {
+    "stale": 28
+   },
+   "valid_books": 0
+  },
+  "bitstamp": {
+   "source": "rest",
+   "rest_ok": 12,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797620178783,
+   "latency_ms": 161,
+   "rejected": {
+    "stale": 28
+   },
+   "valid_books": 0
+  }
+ },
  "final": true
 }

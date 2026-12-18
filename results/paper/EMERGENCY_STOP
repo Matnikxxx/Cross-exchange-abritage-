@@ -1,5 +1,9 @@
 {
- "active": true,
- "set": "2026-12-18T18:53:19Z",
- "reason": "manual emergency stop"
+ "active": false,
+ "cleared": "2026-12-18T18:55:18Z",
+ "previous": {
+  "active": true,
+  "set": "2026-12-18T18:53:19Z",
+  "reason": "manual emergency stop"
+ }
 }
