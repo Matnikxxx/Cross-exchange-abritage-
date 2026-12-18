@@ -1,0 +1,11 @@
+{
+ "items": [
+  {
+   "id": "research-latency-20261218T121334Z",
+   "generated": "2026-12-18T12:13:34Z",
+   "family": "latency",
+   "status": "ok",
+   "verdict": "NO_OPPORTUNITIES: no class-A opportunity was detected in the recorded books"
+  }
+ ]
+}

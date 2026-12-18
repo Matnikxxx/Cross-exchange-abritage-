@@ -1,0 +1,174 @@
+{
+ "id": "research-latency-20261218T121334Z",
+ "kind": "research",
+ "generated": "2026-12-18T12:13:34Z",
+ "status": "ok",
+ "quote": "USDT",
+ "instruments": {
+  "BTC/USDT:spot": [
+   "binance",
+   "kucoin",
+   "okx"
+  ],
+  "ETH/USDT:spot": [
+   "binance",
+   "kucoin",
+   "okx"
+  ]
+ },
+ "feeds": [
+  {
+   "exchange": "binance",
+   "symbol": "BTC/USDT",
+   "snapshots": 33579,
+   "interval_ms_median": 2000.0,
+   "interval_ms_p95": 2200.0,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 2.0,
+   "feed_lag_ms_p95": 3.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.0,
+   "outages": 0,
+   "longest_outage_s": 0.0
+  },
+  {
+   "exchange": "binance",
+   "symbol": "ETH/USDT",
+   "snapshots": 33551,
+   "interval_ms_median": 2000.0,
+   "interval_ms_p95": 2400.0,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 2.0,
+   "feed_lag_ms_p95": 2.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.0,
+   "outages": 0,
+   "longest_outage_s": 0.0
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "snapshots": 32759,
+   "interval_ms_median": 2001.0,
+   "interval_ms_p95": 3003.2999999999956,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 3.0,
+   "feed_lag_ms_p95": 6.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.002780823365831292,
+   "outages": 0,
+   "longest_outage_s": 0.0
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "snapshots": 33126,
+   "interval_ms_median": 2000.0,
+   "interval_ms_p95": 2869.7999999999993,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 3.0,
+   "feed_lag_ms_p95": 6.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 0.0011580032431952885,
+   "outages": 0,
+   "longest_outage_s": 0.0
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "snapshots": 33462,
+   "interval_ms_median": 2000.0,
+   "interval_ms_p95": 2500.0,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 4.0,
+   "feed_lag_ms_p95": 6.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 9.558085868151901e-05,
+   "outages": 0,
+   "longest_outage_s": 0.0
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "snapshots": 33523,
+   "interval_ms_median": 2000.0,
+   "interval_ms_p95": 2401.0,
+   "exchange_ts_share": 1.0,
+   "feed_lag_ms_median": 4.0,
+   "feed_lag_ms_p95": 6.0,
+   "negative_lag_share": 0.0,
+   "stale_time_share": 3.572077716201418e-05,
+   "outages": 0,
+   "longest_outage_s": 0.0
+  }
+ ],
+ "summary": {
+  "episodes": 0,
+  "duration_ms_median": null,
+  "duration_ms_p90": null,
+  "single_evaluation_share": null,
+  "snapshot_resolution_ms": 2000.0
+ },
+ "episodes": [],
+ "decay": [
+  {
+   "delay_ms": 0,
+   "evaluated": 0,
+   "still_valid_share": null,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 250,
+   "evaluated": 0,
+   "still_valid_share": null,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 500,
+   "evaluated": 0,
+   "still_valid_share": null,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 1000,
+   "evaluated": 0,
+   "still_valid_share": null,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 2000,
+   "evaluated": 0,
+   "still_valid_share": null,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 5000,
+   "evaluated": 0,
+   "still_valid_share": null,
+   "mean_net_bps_if_valid": null
+  },
+  {
+   "delay_ms": 10000,
+   "evaluated": 0,
+   "still_valid_share": null,
+   "mean_net_bps_if_valid": null
+  }
+ ],
+ "verdict": "NO_OPPORTUNITIES: no class-A opportunity was detected in the recorded books",
+ "data_provenance": {
+  "sources": {
+   "tardis_historical": 762292
+  },
+  "kinds": {
+   "historical_vendor": 762292
+  },
+  "synthetic": false
+ },
+ "events_analysed": 200000,
+ "params": {
+  "min_net_edge_bps": 5.0,
+  "max_notional": 50.0,
+  "max_age_ms": 5000
+ },
+ "family": "latency"
+}
