@@ -1,15 +1,15 @@
 # Platform report
 
-Generated 2026-12-18T12:24:56Z. Research and paper trading only; no real orders exist in this system.
+Generated 2026-12-18T18:50:21Z. Research and paper trading only; no real orders exist in this system.
 Every figure below is copied from a saved record (research/ memory or results/). Synthetic test data never appears here; each backtest row carries its data provenance.
 
 ## Research memory
 
-- Experiments: 6 (completed 6)
-- Outcomes: measured 3, inconclusive 3
-- Failures: 16; by category: risk_management_failure 7, strategy_error 7, fee_calculation_error 1, liquidity_error 1
-- Lessons: 3
-- Backtests recorded: 113
+- Experiments: 12 (completed 12)
+- Outcomes: measured 5, inconclusive 7
+- Failures: 43; by category: fee_calculation_error 11, risk_management_failure 8, strategy_error 8, liquidity_error 6, data_error 5, inventory_issue 5
+- Lessons: 7
+- Backtests recorded: 222
 
 ## Strategy versions
 
@@ -22,15 +22,29 @@ Every figure below is copied from a saved record (research/ memory or results/).
 | perp_cross | perp_cross@v1 | experimental | entry_edge_bps 10.0→7.5 | 3/8 | pending_validation |
 | statarb_pairs | statarb_pairs@baseline | baseline | baseline | 0/8 | owner_specified |
 | xarb_prefunded | xarb_prefunded@baseline | baseline | baseline | 0/8 | owner_specified |
+| xarb_prefunded | xarb_prefunded@v1 | experimental | persist_n 1→2 | 4/8 | pending_validation |
+| xarb_prefunded | xarb_prefunded@v2 | experimental | max_notional_quote 50.0→25.0 | 4/8 | pending_validation |
+| xarb_prefunded | xarb_prefunded@v3 | experimental | min_net_edge_bps 5.0→7.5 | 4/8 | pending_validation |
 | xarb_transfer | xarb_transfer@baseline | baseline | baseline | 0/8 | owner_specified |
 | xstat | xstat@baseline | baseline | baseline | 0/8 | owner_specified |
 | xstat | xstat@v1 | experimental | notional_frac 0.2→0.1 | 2/8 | pending_validation |
+| xstat | xstat@v2 | experimental | entry_z 2.5→1.875 | 2/8 | pending_validation |
 
 ## Latest lessons
 
 - LES-0001 (perp_basis, inconclusive): Decrease entry_edge_bps (10.0 -> 7.5) from perp_basis@baseline is inconclusive (too few trades or no data); not evidence either way
 - LES-0002 (perp_cross, inconclusive): Decrease entry_edge_bps (10.0 -> 7.5) from perp_cross@baseline is inconclusive (too few trades or no data); not evidence either way
 - LES-0003 (xstat, inconclusive): Decrease notional_frac (0.2 -> 0.1) from xstat@baseline is inconclusive (too few trades or no data); not evidence either way
+- LES-0004 (xstat, inconclusive): Decrease entry_z (2.5 -> 1.875) from xstat@baseline is inconclusive (too few trades or no data); not evidence either way
+- LES-0005 (xarb_prefunded, inconclusive): Increase persist_n (1 -> 2) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way
+- LES-0006 (xarb_prefunded, inconclusive): Decrease max_notional_quote (50.0 -> 25.0) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way
+- LES-0007 (xarb_prefunded, inconclusive): Increase min_net_edge_bps (5.0 -> 7.5) from xarb_prefunded@baseline is inconclusive (too few trades or no data); not evidence either way
+
+## Latest live scan
+
+Started 2026-12-18T12:12:04Z, stop: runtime reached; 39744 evaluations.
+Statuses: valid 0, potentially_valid 0, unprofitable 39417, stale 0, insufficiently_liquid 327, execution_risk_constrained 0, rejected 0
+Valid episodes: 0, median duration None ms (resolution 10000 ms).
 
 ## Saved backtests
 

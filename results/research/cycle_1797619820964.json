@@ -1,0 +1,112 @@
+{
+ "experiments": [
+  "EXP-0007",
+  "EXP-0009",
+  "EXP-0010",
+  "EXP-0011"
+ ],
+ "skipped": [],
+ "outcomes": {
+  "EXP-0007": "inconclusive",
+  "EXP-0009": "inconclusive",
+  "EXP-0010": "inconclusive",
+  "EXP-0011": "inconclusive"
+ },
+ "journal": [
+  [
+   "ASSUMPTION",
+   "Backtests use the stored data and the cost/latency model documented in docs/BACKTESTING_GUIDE.md"
+  ],
+  [
+   "FACT",
+   "perp_basis: read 1 active lessons, 2 earlier experiments"
+  ],
+  [
+   "FACT",
+   "perp_cross: read 1 active lessons, 2 earlier experiments"
+  ],
+  [
+   "FACT",
+   "xstat: read 1 active lessons, 2 earlier experiments"
+  ],
+  [
+   "HYPOTHESIS",
+   "EXP-0007 (catalog): the entry threshold may be unreachable; a lower one tests whether any edge exists after costs [problem FAIL-0014]"
+  ],
+  [
+   "FACT",
+   "EXP-0007 xstat@v2: test pnl 0, trades 0, maxDD -0.24933669791480373; validation pnl 0; gates passed 2/8 -> not_promotable"
+  ],
+  [
+   "FACT",
+   "EXP-0007 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0004"
+  ],
+  [
+   "FACT",
+   "xarb_prefunded: read 0 active lessons, 0 earlier experiments"
+  ],
+  [
+   "FACT",
+   "EXP-0008 baseline xarb_prefunded@baseline: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable; 5 findings recorded (FAIL-0019, FAIL-0020, FAIL-0021, FAIL-0022, FAIL-0023)"
+  ],
+  [
+   "HYPOTHESIS",
+   "EXP-0009 (catalog): persistence across snapshots discounts stale single quotes [problem FAIL-0020]"
+  ],
+  [
+   "FACT",
+   "EXP-0009 xarb_prefunded@v1: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable"
+  ],
+  [
+   "FACT",
+   "EXP-0009 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0005"
+  ],
+  [
+   "HYPOTHESIS",
+   "EXP-0010 (catalog): smaller orders fit displayed depth and minimums [problem FAIL-0021]"
+  ],
+  [
+   "FACT",
+   "EXP-0010 xarb_prefunded@v2: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable"
+  ],
+  [
+   "FACT",
+   "EXP-0010 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0006"
+  ],
+  [
+   "HYPOTHESIS",
+   "EXP-0011 (catalog): losing trades had positive gross; a higher threshold filters them [problem FAIL-0023]"
+  ],
+  [
+   "FACT",
+   "EXP-0011 xarb_prefunded@v3: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable"
+  ],
+  [
+   "FACT",
+   "EXP-0011 outcome inconclusive; decision kept experimental (inconclusive); lesson LES-0007"
+  ],
+  [
+   "FACT",
+   "latency_persistence: read 0 active lessons, 0 earlier experiments"
+  ],
+  [
+   "FACT",
+   "EXP-0012 baseline latency_persistence@baseline: test pnl -0.006687337199999997, trades 1, maxDD -0.03165321031887747; validation pnl 0; gates passed 4/8 -> not_promotable; 5 findings recorded (FAIL-0039, FAIL-0040, FAIL-0041, FAIL-0042, FAIL-0043)"
+  ],
+  [
+   "FACT",
+   "xarb_transfer: read 0 active lessons, 0 earlier experiments"
+  ]
+ ],
+ "agent": {
+  "used": false,
+  "reason": "ANTHROPIC_API_KEY not set; deterministic hypothesis catalog only"
+ },
+ "ingested": {
+  "backtests": [],
+  "paper_sessions": [
+   "paper:xarb:2026-12-18T18:10:19Z"
+  ]
+ },
+ "tests_passed": true
+}
