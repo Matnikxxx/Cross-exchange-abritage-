@@ -144,7 +144,10 @@ Paper is consistent with the scanner (0 valid in 20 minutes) and with the xarb b
 
 1. On this data, no strategy produced positive net profit after costs. Costs (taker fees of 10–120 bps per leg) exceed the observed spreads, funding carry and statistical reversion.
 2. Spot opportunities that clear all costs exist, but they are rare (3 in 3 days of top-5 books) and short-lived (median 81 ms). None survive a 250 ms delay.
-3. The daily-loss and drawdown halts are triggered by the price moves of pre-funded inventory, not by arbitrage. They blocked xarb trades and dominate the xstat drawdown. The cycle's catalogue answer ("smaller positions") does not address this, so this is an **open problem for the owner**: should risk limits apply to arbitrage PnL separately from inventory exposure, or should inventory be hedged?
+3. The daily-loss and drawdown halts were triggered by the price moves of pre-funded inventory, not by arbitrage. They blocked xarb trades and dominated the xstat drawdown. **Owner decision: track arbitrage PnL separately from inventory exposure.**
+   - Implemented after these runs: halts and the risk gate now use strategy equity, and inventory loss is a separate warning limit. See `docs/RISK_MANAGEMENT.md`.
+   - Tests: `test_risk_limits_use_strategy_pnl_and_track_inventory_separately` and the evaluation-model checks.
+   - The runs listed above were made **before** this change.
 4. Real runs exposed three bugs (section 2). All are fixed with tests.
 
 ## 10. Not verified

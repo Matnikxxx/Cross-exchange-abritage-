@@ -476,6 +476,30 @@ def test_risk_halts_on_drawdown_and_daily_loss():
     assert rm2.halted.startswith("max_daily_loss")
 
 
+
+def test_risk_limits_use_strategy_pnl_and_track_inventory_separately():
+    """Pre-funded inventory falling 20 % must not halt arbitrage (it is inventory exposure, tracked and warned about);
+    a strategy loss still halts; the baseline survives dump/load so a resumed paper account keeps the split."""
+    pf = prefunded_portfolio(100.0, "USDT", ["a", "b"], {("a", "BTC"): 100.0, ("b", "BTC"): 100.0}, inventory_split=0.5)
+    rm = RiskManager(Limits(max_drawdown_pct=0.1, max_daily_loss_pct=0.05, max_inventory_loss_pct=0.05))
+    rm.update(pf, 0)
+    pf.marks[("a", "BTC")] = pf.marks[("b", "BTC")] = 80.0          # inventory 50 quote of BTC loses 20 % = -10 capital
+    rm.update(pf, 1000)
+    assert pf.equity() == pytest.approx(90.0) and pf.inventory_pnl() == pytest.approx(-10.0)
+    assert pf.strategy_equity() == pytest.approx(100.0) and rm.halted is None
+    assert rm.summary()["inventory_warnings"] == 1 and rm.summary()["inventory_pnl_min"] == pytest.approx(-10.0)
+    pf.bal[("a", "BTC")] += 0.1                                       # a trade left an unhedged leg: that IS strategy pnl
+    pf.bal[("a", "USDT")] -= 10.0                                     # bought 0.1 BTC at 100, now marked at 80: -2
+    rm.update(pf, 2000)
+    assert pf.strategy_equity() == pytest.approx(98.0) and rm.halted is None
+    pf.bal[("a", "USDT")] -= 5.0                                      # further strategy loss: -7 % on the day
+    rm.update(pf, 3000)
+    assert rm.halted.startswith("max_daily_loss") and "strategy pnl" in rm.halted
+    back = load(json.loads(json.dumps(dump(pf))))
+    assert back.inv0 == pf.inv0 and back.strategy_equity() == pytest.approx(pf.strategy_equity())
+    plain = Portfolio("USDT", {"x": 100})                             # no pre-funded inventory: identical to equity
+    assert plain.inventory_pnl() == 0 and plain.strategy_equity() == plain.equity()
+
 def test_engine_allows_exits_while_halted():
     class S:
         name = "s"

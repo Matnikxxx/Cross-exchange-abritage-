@@ -29,7 +29,8 @@ def _summ(r: dict) -> dict:
     if r.get("status") == "no_data":
         return {"status": "no_data", "detail": r.get("detail")}
     m = r.get("metrics", {})
-    return {"pnl": catalog.pnl(r), "trades": m.get("trades"), "win_rate": m.get("win_rate"), "max_drawdown": m.get("max_drawdown"),
+    return {"pnl": catalog.pnl(r), "trades": m.get("trades"), "win_rate": m.get("win_rate"), "max_drawdown": m.get("strategy_max_drawdown", m.get("max_drawdown")),
+            "equity_max_drawdown": m.get("max_drawdown"),
             "fees": m.get("fees"), "slippage": m.get("slippage"), "funding_pnl": m.get("funding_pnl"), "roi": m.get("roi"),
             "sharpe": m.get("sharpe"), "profit_factor": m.get("profit_factor"), "liquidations": m.get("liquidations"),
             "rejected_orders": m.get("rejected_orders"), "halted": (r.get("risk") or {}).get("halted"),

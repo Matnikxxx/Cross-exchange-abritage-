@@ -68,6 +68,11 @@ HYPOTHESES = {
                                        ("hold", "x", 0.5, "a shorter holding period limits exposure to breakdowns")],
     "no_trades": [("entry", "x", 0.75, "the entry threshold may be unreachable; a lower one tests whether any edge exists after costs")],
 }
+# Version of the evaluation model (risk basis, metrics). Results from another model are not comparable: baselines are
+# re-measured, repeats re-run and lesson blocks lifted (with a recorded justification). History is never rewritten.
+#   1  risk halts and the risk gate on total equity (pre-funded inventory included)
+#   2  risk halts and the risk gate on strategy equity; inventory exposure tracked separately (risk/manager.py)
+EVAL_MODEL = 2
 SEV = {"critical": 0, "high": 1, "medium": 2, "low": 3, "info": 4}
 
 
@@ -96,6 +101,9 @@ def blocked_by(prop: dict, lessons: list[dict], data_end: int, span_len: int) ->
         c = l.get("constraint") or {}
         if (c.get("param") == prop["param"] and c.get("direction") == prop["direction"] and c.get("from_version") == prop["parent"]
                 and c.get("outcome") in ("worse", "no_improvement")):
+            if c.get("eval_model", 1) != EVAL_MODEL:
+                prop["justification"] = f"evaluation model changed since {l['id']} ({c.get('eval_model', 1)} -> {EVAL_MODEL})"
+                continue
             if data_end > (c.get("data_end") or 0) + 0.1 * span_len:
                 prop["justification"] = f"data window grew since {l['id']} (end {iso(c.get('data_end') or 0)} -> {iso(data_end)})"
                 continue
@@ -105,7 +113,8 @@ def blocked_by(prop: dict, lessons: list[dict], data_end: int, span_len: int) ->
 
 def repeated(sig: str, window: list, exps: list[dict]) -> dict | None:
     for e in exps:
-        if e.get("signature") == sig and e.get("data_window") == window and e.get("status") in ("completed", "running"):
+        if e.get("signature") == sig and e.get("data_window") == window and e.get("eval_model", 1) == EVAL_MODEL \
+                and e.get("status") in ("completed", "running"):
             return e
     return None
 
@@ -184,7 +193,7 @@ def _record_findings(rep: dict, sid: str, eid: str, version: str) -> list[dict]:
 def last_eval(sid: str, version: str, window) -> dict | None:
     for e in reversed(records.experiments(sid)):
         if e.get("version") == version and e.get("type") in ("baseline_evaluation", "parameter_change") and e.get("data_window") == window \
-                and e.get("status") == "completed":
+                and e.get("eval_model", 1) == EVAL_MODEL and e.get("status") == "completed":
             return e
     return None
 
@@ -196,7 +205,7 @@ def baseline_eval(sid, cfg, store, tests_passed, window, journal):
         return prev, False
     exp = records.add_experiment({"type": "baseline_evaluation", "strategy": sid, "version": bver["version"], "parent_version": None,
                                   "hypothesis": "Measure the immutable baseline on the current data window", "param_changes": [],
-                                  "signature": records.signature(sid, bver["params"]), "data_window": window, "source": "cycle"})
+                                  "signature": records.signature(sid, bver["params"]), "data_window": window, "eval_model": EVAL_MODEL, "source": "cycle"})
     records.update_experiment(exp["id"], status="running")
     rep = _evaluate(sid, bver["params"], cfg, store, None, tests_passed, exp["id"], bver["version"])
     fails = _record_findings(rep, sid, exp["id"], bver["version"])
@@ -234,7 +243,7 @@ def run_experiment(sid, prop, cfg, store, tests_passed, window, base_exp, journa
     exp = records.add_experiment({"type": "parameter_change", "strategy": sid, "parent_version": prop["parent"],
                                   "hypothesis": prop["hypothesis"], "problem": prop.get("problem"), "root_cause": prop.get("root_cause"),
                                   "param_changes": [{"param": prop["param"], "old": prop["old"], "new": prop["new"]}],
-                                  "signature": records.signature(sid, params), "data_window": window, "source": prop["source"],
+                                  "signature": records.signature(sid, params), "data_window": window, "eval_model": EVAL_MODEL, "source": prop["source"],
                                   "justification": prop.get("justification"), "preferred_by_lesson": prop.get("preferred_by_lesson"),
                                   "baseline_experiment": base_exp["id"]})
     ver = versions.create(sid, prop["parent"], params, prop["hypothesis"], exp["id"])
@@ -259,7 +268,7 @@ def run_experiment(sid, prop, cfg, store, tests_passed, window, base_exp, journa
         versions.set_status(sid, ver["version"], "retired", f"{exp['id']}: outcome {outcome}, promotion {promo}")
         decision = "retired"
     c = {"param": prop["param"], "direction": prop["direction"], "from_version": prop["parent"], "outcome": outcome,
-         "data_end": window[1]}
+         "data_end": window[1], "eval_model": EVAL_MODEL}
     st = {"improved": f"{prop['direction'].capitalize()} {prop['param']} ({prop['old']} -> {prop['new']}) from {prop['parent']} improved "
                       f"test and validation PnL vs the baseline",
           "worse": f"{prop['direction'].capitalize()} {prop['param']} ({prop['old']} -> {prop['new']}) from {prop['parent']} made test PnL worse",
@@ -320,7 +329,7 @@ def cycle(cfg, store, strategies=None, max_experiments=None, tests_passed=None, 
                 skipped.append(records.add_experiment({"type": "parameter_change", "strategy": sid, "parent_version": p["parent"],
                                                        "hypothesis": p["hypothesis"], "problem": p.get("problem"), "source": p["source"],
                                                        "param_changes": [{"param": p["param"], "old": p["old"], "new": p["new"]}],
-                                                       "signature": records.signature(sid, params), "data_window": window,
+                                                       "signature": records.signature(sid, params), "data_window": window, "eval_model": EVAL_MODEL,
                                                        "status": "skipped", "skip_reason": why}))
                 journal.append(("FACT", f"{skipped[-1]['id']} skipped: {p['param']} {p['old']} -> {p['new']} ({why})"))
                 continue

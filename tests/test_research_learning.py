@@ -244,16 +244,25 @@ def test_cycle_records_everything_and_lessons_constrain_later_cycles(store, cfg,
     cycle.cycle(cfg, store, ["perp_basis"], 3, tests_passed=True)
     sigs = [(e["signature"], tuple(e["data_window"])) for e in records.experiments("perp_basis") if e["status"] == "completed"]
     assert len(sigs) == len(set(sigs))
+    # a baseline measured under another evaluation model is not reused: it is measured again, the old record is kept
+    b = next(e for e in records.experiments("perp_basis") if e["type"] == "baseline_evaluation")
+    assert cycle.last_eval("perp_basis", b["version"], b["data_window"])["id"] == b["id"] and b["eval_model"] == cycle.EVAL_MODEL
+    ex_all = records.experiments("perp_basis")
+    assert cycle.repeated(b["signature"], b["data_window"], [{**b, "eval_model": 1}]) is None
+    assert cycle.repeated(b["signature"], b["data_window"], ex_all) is not None
 
 
 def test_lesson_blocks_repeat_and_is_lifted_by_new_data():
     les = [{"id": "LES-0001", "constraint": {"param": "leverage", "direction": "increase", "from_version": "s@baseline",
-                                             "outcome": "worse", "data_end": 1000}}]
+                                             "outcome": "worse", "data_end": 1000, "eval_model": cycle.EVAL_MODEL}}]
     p = {"param": "leverage", "direction": "increase", "parent": "s@baseline"}
     assert cycle.blocked_by(dict(p), les, 1050, 1000)["id"] == "LES-0001"
     q = dict(p)
     assert cycle.blocked_by(q, les, 1200, 1000) is None and "LES-0001" in q["justification"]
     assert cycle.blocked_by({**p, "direction": "decrease"}, les, 1050, 1000) is None
+    old = [{**les[0], "constraint": {**les[0]["constraint"], "eval_model": 1}}]     # lesson measured under the old risk basis
+    o = dict(p)
+    assert cycle.blocked_by(o, old, 1050, 1000) is None and "evaluation model changed" in o["justification"]
     good = [{"id": "LES-0002", "constraint": {"param": "x", "direction": "decrease", "outcome": "improved"}}]
     r = cycle.rank([{"param": "y", "direction": "increase", "severity": "high", "source": "catalog"},
                     {"param": "x", "direction": "decrease", "severity": "low", "source": "catalog"}], good)
@@ -266,10 +275,10 @@ def test_blocked_proposal_is_recorded_as_skipped(store, cfg, research_dir):
     versions.sync_baselines()
     records.add_lesson({"strategy": "perp_basis", "kind": "worse", "statement": "x", "experiment_id": "EXP-9999",
                         "constraint": {"param": "entry_edge_bps", "direction": "increase", "from_version": "perp_basis@baseline",
-                                       "outcome": "worse", "data_end": span[1]}})
+                                       "outcome": "worse", "data_end": span[1], "eval_model": cycle.EVAL_MODEL}})
     records.add_lesson({"strategy": "perp_basis", "kind": "worse", "statement": "y", "experiment_id": "EXP-9999",
                         "constraint": {"param": "notional_frac", "direction": "decrease", "from_version": "perp_basis@baseline",
-                                       "outcome": "worse", "data_end": span[1]}})
+                                       "outcome": "worse", "data_end": span[1], "eval_model": cycle.EVAL_MODEL}})
     r = cycle.cycle(cfg, store, ["perp_basis"], 3, tests_passed=True)
     sk = [e for e in records.experiments("perp_basis") if e["status"] == "skipped"]
     assert sk and all("blocked by lesson" in e["skip_reason"] for e in sk) and r["skipped"]

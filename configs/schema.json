@@ -400,6 +400,11 @@
    "min": 0,
    "max": 1
   },
+  "risk.max_inventory_loss_pct": {
+   "type": "number",
+   "min": 0,
+   "max": 1
+  },
   "research_universe.assets": {
    "type": "list[str]",
    "min_items": 1

@@ -72,6 +72,7 @@ class Portfolio:
         self.closed: list[dict] = []
         self.peak = self.initial
         self.day_start_equity, self.day = self.initial, None
+        self.inv0: dict[tuple, tuple] | None = None   # pre-funded inventory baseline: (exchange, asset) -> (qty, start price)
 
     # ---- valuation ------------------------------------------------------------------------
     def mark(self, exchange, symbol, price):
@@ -96,6 +97,20 @@ class Portfolio:
                 p = self.price(ex, a)
                 tot += v * (p if p is not None else 0.0)
         return tot
+
+    def set_inventory_baseline(self):
+        """Freeze the current non-quote holdings and their marks as the pre-funded inventory baseline. From now on the
+        price change of THAT inventory is inventory exposure, kept apart from strategy (arbitrage) PnL."""
+        self.inv0 = {k: (v, self.price(*k)) for k, v in self.bal.items() if k[1] != self.quote and v and self.price(*k)}
+
+    def inventory_pnl(self) -> float:
+        """Mark-to-market change of the baseline inventory (0 without a baseline)."""
+        return sum(q * ((self.price(*k) or p0) - p0) for k, (q, p0) in (self.inv0 or {}).items())
+
+    def strategy_equity(self) -> float:
+        """Equity with the baseline inventory held at its start prices: initial capital + strategy PnL. Position changes
+        caused by trades (including residuals of unhedged legs) stay marked to market."""
+        return self.equity() - self.inventory_pnl()
 
     def exposure(self) -> dict:
         """Gross/net non-quote exposure in quote, per asset and per exchange."""
@@ -215,6 +230,7 @@ def dump(pf: Portfolio) -> dict:
     return {"quote": pf.quote, "initial": pf.initial, "allow_short": pf.allow_short, "short_bps_day": pf.short_bps_day,
             "leg_mode": pf.leg_mode, "funding": pf.funding,
             "bal": [[ex, a, v] for (ex, a), v in pf.bal.items() if v], "marks": [[ex, a, v] for (ex, a), v in pf.marks.items()],
+            "inv0": [[ex, a, q, p0] for (ex, a), (q, p0) in pf.inv0.items()] if pf.inv0 is not None else None,
             "fees": pf.fees, "slippage": pf.slippage, "financing": pf.financing, "closed": pf.closed[-1000:],
             "trades": {k: {**t, "legs": dict(t["legs"])} for k, t in pf.trades.items()}}
 
@@ -228,6 +244,8 @@ def load(d: dict) -> Portfolio:
     for ex, a, v in d.get("marks", []):
         pf.marks[(ex, a)] = v
     pf.fees, pf.slippage, pf.financing = d.get("fees", 0.0), d.get("slippage", 0.0), d.get("financing", 0.0)
+    if d.get("inv0") is not None:
+        pf.inv0 = {(ex, a): (q, p0) for ex, a, q, p0 in d["inv0"]}
     pf.closed = d.get("closed", [])
     for k, t in d.get("trades", {}).items():
         t["legs"] = defaultdict(float, t["legs"])

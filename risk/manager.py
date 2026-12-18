@@ -1,7 +1,14 @@
 """Shared risk engine for backtests and paper trading. It can veto any OPENING order even when the strategy signal is
 valid; every rejection is recorded with its reason. Orders that reduce/close risk are never blocked (blocking an exit
 would increase risk). Breaching max drawdown or max daily loss halts new risk until reset (emergency stop);
-`halt()` is the manual emergency stop."""
+`halt()` is the manual emergency stop.
+rules: PLAT-13-001..013, PLAT-B-001, PLAT-B-003
+
+Drawdown and daily loss are measured on STRATEGY equity (`Portfolio.strategy_equity`): pre-funded inventory is held at
+its start prices, so a market move of inventory the strategy was required to hold cannot halt arbitrage. That inventory
+exposure is tracked separately (`inventory_pnl`) against `max_inventory_loss_pct` of initial capital; a breach is
+recorded as a risk event (warning) and reported, it does not halt trading: hedging or reducing inventory is an owner
+decision. Portfolios without pre-funded inventory have inventory_pnl 0, so behaviour there is unchanged."""
 from __future__ import annotations
 
 import dataclasses as dc
@@ -26,6 +33,7 @@ class Limits:
     max_data_age_ms: int = 5000
     max_execution_latency_ms: int = 5000        # expected per-leg latency above this -> reject (PLAT-13-010)
     min_exchange_health: float = 0.0            # 0..1 share of recent successful data updates per exchange (PLAT-13-011)
+    max_inventory_loss_pct: float = 0.1         # inventory MTM loss vs initial capital that raises a warning event (no halt)
 
     @classmethod
     def from_cfg(cls, d: dict):
@@ -40,6 +48,7 @@ class RiskManager:
         self.day, self.day_start = None, None
         self.rejections: dict[str, int] = {}
         self.events: list[dict] = []
+        self.inventory_pnl, self.inventory_pnl_min, self.inventory_breach = 0.0, 0.0, False
 
     def halt(self, reason="manual_emergency_stop", ts=None):
         if not self.halted:
@@ -51,15 +60,21 @@ class RiskManager:
         self.events.append({"ts": ts, "event": "reset"})
 
     def update(self, pf, now):
-        eq = pf.equity()
+        eq = pf.strategy_equity()
         self.peak = eq if self.peak is None else max(self.peak, eq)
         day = now // 86_400_000
         if day != self.day:
             self.day, self.day_start = day, eq
         if self.peak > 0 and eq / self.peak - 1 <= -self.lim.max_drawdown_pct:
-            self.halt(f"max_drawdown {eq / self.peak - 1:.2%}", now)
+            self.halt(f"max_drawdown {eq / self.peak - 1:.2%} (strategy pnl)", now)
         if self.day_start and eq / self.day_start - 1 <= -self.lim.max_daily_loss_pct:
-            self.halt(f"max_daily_loss {eq / self.day_start - 1:.2%}", now)
+            self.halt(f"max_daily_loss {eq / self.day_start - 1:.2%} (strategy pnl)", now)
+        inv = pf.inventory_pnl()
+        self.inventory_pnl, self.inventory_pnl_min = inv, min(self.inventory_pnl_min, inv)
+        breach = pf.initial > 0 and inv / pf.initial <= -self.lim.max_inventory_loss_pct
+        if breach and not self.inventory_breach:
+            self.events.append({"ts": now, "event": "inventory_loss_warning", "reason": f"inventory pnl {inv / pf.initial:.2%} of capital"})
+        self.inventory_breach = breach
 
     def _no(self, reason):
         key = reason.split(" ")[0]
@@ -130,4 +145,7 @@ class RiskManager:
         return True, ""
 
     def summary(self):
-        return {"halted": self.halted, "rejections": dict(self.rejections), "events": self.events[-50:], "limits": dc.asdict(self.lim)}
+        return {"halted": self.halted, "rejections": dict(self.rejections), "events": self.events[-50:], "limits": dc.asdict(self.lim),
+                "basis": "strategy_equity (pre-funded inventory held at start prices)",
+                "inventory_pnl": self.inventory_pnl, "inventory_pnl_min": self.inventory_pnl_min,
+                "inventory_warnings": sum(e["event"] == "inventory_loss_warning" for e in self.events)}

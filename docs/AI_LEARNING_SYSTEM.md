@@ -84,6 +84,17 @@ Each failure record holds:
     - The version becomes `candidate` or `validated` by the gates, or `retired`.
     - An inconclusive version stays experimental and is labelled inconclusive.
 
+**Evaluation model.** `EVAL_MODEL` in `learning/cycle.py` versions how results are measured.
+- Model 1: risk on total equity.
+- Model 2: risk on strategy equity, with inventory tracked separately.
+
+Every experiment and lesson constraint records its model. Results from another model are not treated as comparable:
+- baselines are measured again;
+- an identical experiment is run again;
+- a lesson from the old model no longer blocks a proposal, and the reason is recorded.
+
+Earlier records are kept unchanged.
+
 **How a lesson influences later cycles.**
 - A direction that made a parameter worse, or did not help, from a given version is not proposed again from that version. The exception is when the data window has grown by more than 10 %; the justification is then recorded.
 - A direction that helped is tried first.

@@ -28,6 +28,7 @@ def prefunded_portfolio(capital, quote, exchanges, start_prices: dict, inventory
             pf.bal[(ex, a)] += alloc / px
             pf.bal[(ex, quote)] -= alloc
             pf.marks[(ex, a)] = px
+    pf.set_inventory_baseline()
     return pf
 
 

@@ -30,15 +30,35 @@ Orders with `opening=False` bypass the entry checks. This covers exits, residual
 
 ## Halts
 
-- **Automatic** halts:
-  - Drawdown from peak equity ≥ `max_drawdown_pct`.
-  - Loss since the start of the UTC day ≥ `max_daily_loss_pct`.
+- **Automatic** halts, both measured on **strategy equity** (see below):
+  - Drawdown from peak strategy equity ≥ `max_drawdown_pct`.
+  - Strategy loss since the start of the UTC day ≥ `max_daily_loss_pct`.
+
+  The halt reason says `(strategy pnl)`.
 - **Manual** halts:
   - `RiskManager.halt()`.
   - `paper.halt=true` in config.
   - The STOP file. See `docs/PAPER_TRADING_GUIDE.md`.
 - `reset()` clears a halt. It is never called automatically.
 - Every halt is logged with its timestamp in `events`.
+
+## Strategy PnL versus inventory exposure
+
+Pre-funded strategies (xarb, xstat) must hold base assets on every exchange before they can trade. A market move of that inventory is not arbitrage profit or loss. The first real runs showed it tripping the daily-loss halt and blocking every xarb trade. The two are therefore tracked separately.
+
+- **Baseline.** `prefunded_portfolio` freezes the starting holdings and their prices (`Portfolio.inv0`). The baseline is saved with the portfolio, so paper accounts keep it across runs. A paper account saved before this change gets its baseline at the next resume, and the run notes say so.
+- **Inventory PnL.** `Portfolio.inventory_pnl()` is the price change of that baseline inventory.
+- **Strategy equity.** `Portfolio.strategy_equity()` is equity minus inventory PnL. It equals initial capital plus strategy PnL.
+  - Quantities that trades add or remove, including the residual of an unhedged leg, stay marked to market.
+  - So a failed hedge still counts against the strategy.
+- **Halts** (drawdown and daily loss) use strategy equity.
+- **Inventory limit.** `max_inventory_loss_pct` (default 0.1) is a separate limit on inventory PnL, as a share of initial capital.
+  - A breach records an `inventory_loss_warning` event and does **not** halt trading.
+  - Hedging or reducing inventory is an owner decision.
+  - `summary()` reports `inventory_pnl`, `inventory_pnl_min` and `inventory_warnings`.
+- **Sizing.** Position-size and exposure checks still use total equity, which is the capital actually held.
+- **Other portfolios.** Portfolios without pre-funded inventory (statarb, perp) have inventory PnL 0. They behave exactly as before.
+- **Metrics.** Backtest metrics report `max_drawdown` on total equity and `strategy_max_drawdown` on strategy equity. The validation `risk` gate and `baseline_comparison` gate use `strategy_max_drawdown`. The report keeps both (`equity_max_drawdown`).
 
 ## Strategy-level risk (not in the risk manager)
 

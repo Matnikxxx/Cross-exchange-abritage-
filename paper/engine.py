@@ -166,6 +166,9 @@ class PaperRunner:
                 s.pos, s.trade_id, s.target, s.bars_held, s.n = ss["pos"], ss["trade_id"], ss.get("target", {}), ss.get("bars_held", 0), ss.get("n", 0)
             if isinstance(slot.strategy, XArbStrategy):
                 slot.strategy.n = ss.get("n", 0)
+                if pf.inv0 is None:              # account saved before inventory tracking existed: baseline from now on
+                    pf.set_inventory_baseline()
+                    self.notes.append(f"{slot.name}: inventory baseline set at resume (saved account had none)")
             self.notes.append(f"{slot.name}: resumed saved paper account (equity history {len(slot.history)} points)")
             return pf
         if isinstance(slot.strategy, XArbStrategy):

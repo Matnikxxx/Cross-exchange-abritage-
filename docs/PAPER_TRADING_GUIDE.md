@@ -47,7 +47,7 @@ python -m paper.engine --strategies xarb[,statarb] --minutes 30 --capital 100 \
 2. **Cancel the workflow run.** The runner sends SIGINT, then SIGTERM. The engine catches them, stops the feed and saves state. The final step (`if: always()`) records status and pushes results. GitHub force-kills processes that ignore the signals after a short grace period. The last periodic save (at most 1 minute old) is the fallback, and it is only kept if the final step manages to push.
 3. **Commit `results/paper/STOP`** to the `platform-results` branch. The next run stops at its first tick. A running job does not see the file, because it pulled results only at start.
 4. **Set `paper.halt=true`** with `--set paper.halt=true` or the workflow `set` input. The risk manager starts halted: no new positions are opened, and exits are still allowed.
-5. **Risk halt.** Max drawdown or daily loss. Exits stay allowed.
+5. **Risk halt.** Max drawdown or daily loss of strategy PnL. Price moves of the pre-funded inventory only raise `inventory_loss_warning` events (see `docs/RISK_MANAGEMENT.md`). Exits stay allowed.
 
 ## Results
 

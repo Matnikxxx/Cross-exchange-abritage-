@@ -9,7 +9,9 @@ MIN_DAYS_FOR_ANNUAL = 30
 
 
 def equity_frame(curve) -> pd.DataFrame:
-    df = pd.DataFrame(curve, columns=["ts", "equity", "gross", "net"])
+    """Curve rows are (ts, equity, gross, net[, strategy_equity]); rows without the 5th field (older saved paper
+    histories) use equity as strategy equity."""
+    df = pd.DataFrame([(*c[:4], c[4] if len(c) > 4 else c[1]) for c in curve], columns=["ts", "equity", "gross", "net", "strategy_equity"])
     df.index = pd.to_datetime(df.pop("ts"), unit="ms", utc=True)
     return df[~df.index.duplicated(keep="last")]
 
@@ -26,6 +28,8 @@ def summarize(curve, closed: list[dict], capital: float, *, fees=0.0, slippage=0
     m.update(start=str(eq.index[0]), end=str(eq.index[-1]), days=round(span_days, 3), final_equity=final,
              net_pnl=final - capital, roi=final / capital - 1, max_drawdown=float(dd.min()), current_drawdown=float(dd.iloc[-1]),
              fees=fees, slippage=slippage, financing=financing)
+    sdd = eq["strategy_equity"] / eq["strategy_equity"].cummax() - 1      # drawdown with pre-funded inventory at start prices
+    m["strategy_max_drawdown"] = float(sdd.min())
     daily = eq["equity"].resample("1D").last().dropna()
     r = daily.pct_change().dropna()
     if span_days >= 2 and len(r) >= 2 and r.std() > 0:

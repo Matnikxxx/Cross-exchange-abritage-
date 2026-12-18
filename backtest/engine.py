@@ -52,7 +52,7 @@ class Engine:
         self.pending: list[Order] = []
         self.rejected: list[dict] = []
         self.partials: list[dict] = []
-        self.curve: list[tuple] = []              # (ts, equity, gross_exposure, net_exposure)
+        self.curve: list[tuple] = []              # (ts, equity, gross_exposure, net_exposure, strategy_equity)
         self.now = None
         self._ids = itertools.count(1)
         self._last_ts = None
@@ -130,7 +130,7 @@ class Engine:
         if self._last_rec is not None and self.now - self._last_rec < self.record_every_ms:
             return
         e = self.portfolio.exposure()
-        self.curve.append((self.now, self.portfolio.equity(), e["gross"], e["net"]))
+        self.curve.append((self.now, self.portfolio.equity(), e["gross"], e["net"], self.portfolio.strategy_equity()))
         self._last_rec = self.now
 
     # ---- drive from a chronological iterator -------------------------------------------------
