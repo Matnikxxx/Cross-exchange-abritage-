@@ -287,3 +287,109 @@ def test_agent_proposals_are_validated(research_dir, monkeypatch):
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     props, meta = RA.propose(PC.load(), ["perp_basis"])
     assert props == [] and not meta["used"]
+
+
+# ---------------------------------------------------------------- traceability & search
+def test_traceability_links_code_strategies_and_research(research_dir):
+    from knowledge import trace
+    versions.sync_baselines()
+    e = records.add_experiment({"strategy": "perp_basis", "hypothesis": "h", "signature": "s"})
+    records.add_lesson({"strategy": "perp_basis", "statement": "s", "experiment_id": e["id"], "rule_ids": ["PLAT-8-049"]})
+    t = trace.build()
+    row = {r["id"]: r for r in t["rules"]}
+    assert any(p.startswith("learning/cycle.py") for p in row["PLAT-8-043"]["implementation"])     # range PLAT-8-038..047
+    assert "LES-0001" in row["PLAT-8-049"]["lessons"]
+    pb = next(r for r in t["rules"] if "perp_basis" in r["strategies"])
+    assert e["id"] in pb["experiments"]
+    assert t["coverage"]["with_implementation_reference"] > 100
+
+
+def test_knowledge_search():
+    from knowledge import search
+    items = [{"kind": "rule", "id": "A", "text": "Never use stale order book data", "where": "x"},
+             {"kind": "rule", "id": "B", "text": "Funding rates", "where": "x"}]
+    h = search.search("stale order book", items=items)
+    assert [x["id"] for x in h] == ["A"] and h[0]["score"] == 6
+    real = search.search("gross price difference guaranteed profit", kind="rule", limit=1)
+    assert real[0]["id"] == "PLAT-6-017"
+
+
+# ---------------------------------------------------------------- live scanner (mocked data)
+class _PerpClient:
+    def __init__(self, ex, rate):
+        self.id, self.rate = ex, rate
+
+    def funding_rate(self, sym):
+        return {"rate": self.rate, "interval": "8h"}
+
+    def ticker(self, sym):
+        import time
+        from cryptoconn.models import Ticker
+        px = 30015.0 if ":" in sym else 30000.0
+        return Ticker(self.id, sym, px - 0.5, px + 0.5, 1, 1, px, 1, 1, int(time.time() * 1000), int(time.time() * 1000))
+
+
+def test_scanner_statuses_episodes_and_perp_snapshot(tmp_path, monkeypatch):
+    from scanner import live as SL
+    from xarb.strategy import venue_meta
+    monkeypatch.setattr(SL, "OUT", str(tmp_path / "scan"))
+    c = PC.load()
+    c["xarb"]["min_net_edge_bps"] = 5.0
+    sc = SL.Scanner(c, perp_exchanges=["okx", "gate"], assets=["BTC"],
+                    client_factory=lambda ex: _PerpClient(ex, 0.0005 if ex == "okx" else 0.00001))
+    sc.setup = lambda: {}
+    lat = 0
+    sc.meta = {"BTC/USD": {ex: venue_meta(ex, "BTC/USD", {"amount_precision": 1e-6, "precision_mode": 4, "min_amount": None,
+                                                          "min_cost": None}, 10.0, "test", lat) for ex in ("kraken", "coinbase")}}
+    sc.groups = {"BTC/USD": ["coinbase", "kraken"]}
+    from xarb.opportunity import Params
+    sc.p = Params(max_notional=50, min_net_edge_bps=5, slippage_buffer_bps=2, latency_vol_bps_per_sqrt_s=0, max_age_ms=5000)
+    t = T0
+    for i, dev in enumerate([0.0, 0.006, 0.006, 0.006, 0.0, 0.0]):
+        now = t + i * 10_000
+        books = {("kraken", "BTC/USD"): book("kraken", "BTC/USD", 50000.0, ts=now),
+                 ("coinbase", "BTC/USD"): book("coinbase", "BTC/USD", 50000.0 * (1 + dev), ts=now)}
+        sc.evaluate_books(books, now)
+    stale = {("kraken", "BTC/USD"): book("kraken", "BTC/USD", 50000.0, ts=t), ("coinbase", "BTC/USD"): book("coinbase", "BTC/USD", 50000.0, ts=t)}
+    sc.evaluate_books(stale, t + 600_000)
+    s = sc.summary()
+    assert s["statuses"]["valid"] == 3 and s["statuses"]["stale"] == 2 and s["statuses"]["unprofitable"] >= 6
+    assert s["episodes"] == 1 and sc.episodes[0]["duration_ms"] == 20_000 and sc.episodes[0]["buy"] == "kraken"
+    assert all(r["net_profit"] > 0 and r["fees"] > 0 for r in sc.rows if r["status"] == "valid")
+    import time
+    sc.perp_snapshot(int(time.time() * 1000))
+    rows = {r["exchange"]: r for r in sc.perp_rows}
+    assert rows["okx"]["status"] == "valid" and rows["gate"]["status"] == "unprofitable"
+    assert rows["okx"]["basis_bps"] == pytest.approx(5.0, abs=0.01) and rows["okx"]["label"].startswith("INDICATIVE")
+    assert rows["gate->okx"]["funding_rate"] == pytest.approx(0.00049)
+    rep = sc.save(final=True)
+    assert (tmp_path / "scan" / "episodes.csv").read_text().count("\n") == 2 and rep["mode"].startswith("RESEARCH")
+
+
+# ---------------------------------------------------------------- ingest, paper hooks
+def test_ingest_backtests_and_paper_sessions_once(tmp_path, research_dir):
+    from core.util import write_json
+    from learning import ingest
+    res = tmp_path / "results"
+    write_json(str(res / "backtests" / "index.json"), {"items": [{"id": "bt1"}]})
+    write_json(str(res / "backtests" / "bt1.json"), {"family": "perp_basis", "strategy_id": "perp_basis", "metrics": {
+        "net_pnl": -1.0, "gross_pnl": 2.0, "fees": 3.0, "trades": 4, "liquidations": 1}, "trades": [], "risk": {}})
+    write_json(str(res / "paper" / "xarb" / "state.json"), {"name": "xarb", "running": False, "updated": "t1",
+                                                             "metrics": {"trades": 3, "trade_net_pnl": -0.3}})
+    write_json(str(res / "paper" / "index.json"), {"health": {"kraken": {"source": "failed", "rest_ok": 0, "rest_errors": 5}}})
+    records.add_backtest({"family": "xarb", "pnl": 3.0, "trades": 3})
+    assert ingest.backtests(str(res)) == ["results/backtests/bt1"] and ingest.paper(str(res))
+    causes = {f["root_cause"] for f in records.failures()}
+    assert {"edge_below_costs", "liquidation", "api_failed", "paper_vs_backtest_gap"} <= causes
+    n = len(records.failures())
+    assert ingest.backtests(str(res)) == [] and ingest.paper(str(res)) == [] and len(records.failures()) == n
+
+
+def test_paper_emergency_stop_blocks_start_and_health_scores(tmp_path, monkeypatch):
+    import paper.engine as PE
+    monkeypatch.setattr(PE, "STATE_DIR", str(tmp_path / "paper"))
+    assert PE.main(["--emergency-stop"]) == 0
+    r = PE.PaperRunner(PC.load(), ["xarb"], minutes=1).run()
+    assert "emergency stop" in r["stop_reason"] and not r["slots"]
+    s = PE.health_scores({"a": {"source": "failed"}, "b": {"rest_ok": 3, "rest_errors": 1}, "c": {"ws": {"status": "connected"}}})
+    assert s == {"a": 0.0, "b": 0.75, "c": 1.0}

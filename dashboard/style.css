@@ -69,3 +69,4 @@ textarea { width: 100%; min-height: 380px; font-family: ui-monospace, monospace;
 details { margin: 8px 0; } summary { cursor: pointer; color: var(--text-secondary); }
 footer { color: var(--text-secondary); font-size: 12px; padding: 16px; text-align: center; }
 @media (max-width: 640px) { .tile .value { font-size: 18px; } main { padding: 8px; } th, td { padding: 5px 6px; } }
+.journal { white-space: pre-wrap; max-height: 480px; overflow: auto; font-size: 12px; }

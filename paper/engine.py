@@ -44,6 +44,23 @@ class Slot:
         self.engine = Engine(self.strategy, self.broker, pf, self.risk, bar_ms=self.bar_ms, record_every_ms=10_000)
 
 
+def health_scores(health: dict) -> dict:
+    """0..1 per exchange: share of successful REST updates; 1.0 while a native WebSocket feed is live; 0 if failed."""
+    out = {}
+    for ex, h in (health or {}).items():
+        if h.get("source") in ("failed", "restricted"):
+            out[ex] = 0.0
+        elif (h.get("ws") or {}).get("status") == "connected":
+            out[ex] = 1.0
+        else:
+            ok, err = h.get("rest_ok", 0), h.get("rest_errors", 0)
+            out[ex] = ok / (ok + err) if ok + err else 1.0
+    return out
+
+
+EMERGENCY = "EMERGENCY_STOP"
+
+
 def _state_path(name):
     return os.path.join(STATE_DIR, name.replace(":", "_").replace("/", "-"), "state.json")
 
@@ -192,7 +209,10 @@ class PaperRunner:
         if os.path.exists(os.path.join(STATE_DIR, "STOP")):
             self.stop_reason = "STOP file present"
             live.stop()
+        scores = health_scores(live.health())
         for slot in self.slots:
+            if isinstance(slot.strategy, XArbStrategy):
+                slot.strategy.health = scores
             mine = [ob for (ex, s), ob in books.items() if s in slot.symbols.get(ex, ())]
             if slot.engine is None:
                 if isinstance(slot.strategy, XArbStrategy) and len({ob.exchange for ob in mine}) < 2:
@@ -244,6 +264,10 @@ class PaperRunner:
         return idx
 
     def run(self) -> dict:
+        if os.path.exists(os.path.join(STATE_DIR, EMERGENCY)):
+            self.stop_reason = "emergency stop active (results/paper/EMERGENCY_STOP); clear it explicitly to resume"
+            self.notes.append(self.stop_reason)
+            return self.save(final=True)
         if "xarb" in self.strats:
             self.setup_xarb()
         if "statarb" in self.strats:
@@ -278,7 +302,16 @@ def main(argv=None):
     ap.add_argument("--exchanges"); ap.add_argument("--assets"); ap.add_argument("--allow-unvalidated", action="store_true")
     ap.add_argument("--reset", action="store_true", help="discard saved paper accounts before starting")
     ap.add_argument("--set", action="append", default=[])
+    ap.add_argument("--emergency-stop", action="store_true", help="set the persistent emergency stop and exit")
+    ap.add_argument("--clear-emergency-stop", action="store_true", help="remove the emergency stop before starting")
     a = ap.parse_args(argv)
+    flag = os.path.join(STATE_DIR, EMERGENCY)
+    if a.emergency_stop:
+        write_json(flag, {"active": True, "set": iso(now_ms()), "reason": "manual emergency stop"})
+        print("emergency stop set: paper sessions will not start until it is cleared")
+        return 0
+    if a.clear_emergency_stop and os.path.exists(flag):
+        os.remove(flag)
     if a.minutes is not None and not 0 < a.minutes <= 340:
         ap.error("--minutes must be in (0, 340]: runs are bounded (GitHub Actions job limit)")
     cfg = PC.load(overrides=a.set)

@@ -41,6 +41,7 @@ class XArbStrategy:
         self.keep = keep_opps
         self.class_counts, self.reason_counts = Counter(), Counter()
         self.leg_mismatches = 0
+        self.health: dict[str, float] = {}             # exchange -> 0..1 data health (set by the paper runner)
         self.evaluations = 0
         self.streak: dict[tuple, int] = {}         # consecutive class-A evaluations per (group, buy, sell)
         self.status_counts = Counter()
@@ -109,7 +110,8 @@ class XArbStrategy:
         sym_s = self.groups[g][r["sell_exchange"]]["symbol"]
         slip_bps = r["slippage_cost"] / max(r["buy_notional"], 1e-12) * 1e4
         meta = {"net_bps": r["net_bps"], "slippage_bps": slip_bps, "liquidity_quote": r["liquidity_quote"], "data_age_ms": r["book_age_ms"],
-                "latency_ms": r["expected_latency_ms"]}
+                "latency_ms": r["expected_latency_ms"], "exchange_health": {ex: self.health[ex] for ex in (r["buy_exchange"], r["sell_exchange"])
+                                                                            if ex in self.health}}
         return [ctx.order(exchange=r["buy_exchange"], symbol=sym_b, side="buy", qty=r["qty"], trade_id=tid, ref_price=r["buy_price"], meta=meta),
                 ctx.order(exchange=r["sell_exchange"], symbol=sym_s, side="sell", qty=r["qty"], trade_id=tid, ref_price=r["sell_price"], meta=meta)]
 

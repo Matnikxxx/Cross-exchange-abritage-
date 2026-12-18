@@ -19,7 +19,7 @@ def manifest(results_dir: str) -> dict:
     paper = read_json(os.path.join(results_dir, "paper", "index.json"))
     return {"built": iso(now_ms()), "repository": os.environ.get("GITHUB_REPOSITORY", ""), "ref": os.environ.get("GITHUB_REF_NAME", ""),
             "files": files, "has": {k: any(f.startswith(k + "/") or f == k + ".json" for f in files)
-                                    for k in ("connectivity", "history", "capture", "research", "backtests", "paper", "status")},
+                                    for k in ("connectivity", "history", "capture", "research", "backtests", "paper", "status", "scan")},
             "paper_slots": sorted(f for f in files if f.startswith("paper/") and f.endswith("state.json")),
             "paper_running": bool(paper and not paper.get("final")),
             "notice": "Static snapshot of saved results. Nothing on this page is streamed live from exchanges."}
@@ -62,7 +62,25 @@ def build(results_dir="results", out="site", dashboard_dir="dashboard", config_d
     os.makedirs(os.path.join(data, "config"), exist_ok=True)
     for f in ("platform.json", "schema.json", "crypto_exchanges.json"):
         shutil.copy(os.path.join(config_dir, f), os.path.join(data, "config", f))
+    if os.path.isdir(results_dir):
+        from reporting.export import export
+        export(results_dir)                                          # results/reports/*.md|csv (downloadable)
+        rep = os.path.join(results_dir, "reports")
+        shutil.copytree(rep, os.path.join(data, "reports"), dirs_exist_ok=True)
+    mem = os.environ.get("RESEARCH_DIR", "research")
+    os.makedirs(os.path.join(data, "memory"), exist_ok=True)
+    for p in glob.glob(os.path.join(mem, "*.json")) + glob.glob(os.path.join(mem, "*.md")):
+        shutil.copy(p, os.path.join(data, "memory", os.path.basename(p)))
+    os.makedirs(os.path.join(data, "knowledge", "baselines"), exist_ok=True)
+    for p in ("knowledge/rules.json", "knowledge/traceability.json"):
+        if os.path.exists(p):
+            shutil.copy(p, os.path.join(data, "knowledge", os.path.basename(p)))
+    for p in glob.glob("knowledge/baselines/*.json"):
+        shutil.copy(p, os.path.join(data, "knowledge", "baselines", os.path.basename(p)))
     m = manifest(results_dir if os.path.isdir(results_dir) else data)
+    m["memory"] = sorted(os.listdir(os.path.join(data, "memory")))
+    m["baselines"] = sorted(os.path.basename(p)[:-5] for p in glob.glob("knowledge/baselines/*.json") if not p.endswith("LOCK.json"))
+    m["reports"] = sorted(os.listdir(os.path.join(data, "reports"))) if os.path.isdir(os.path.join(data, "reports")) else []
     write_json(os.path.join(data, "manifest.json"), m)
     if os.path.isdir(results_dir):
         open(os.path.join(results_dir, "REPORT.md"), "w").write(report_md(results_dir))

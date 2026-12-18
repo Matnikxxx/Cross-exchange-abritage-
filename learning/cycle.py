@@ -339,22 +339,28 @@ def main(argv=None):
     ap.add_argument("--max-experiments", type=int, default=None)
     ap.add_argument("--agent", choices=["auto", "off"], default="auto", help="ask the research agent for extra hypotheses")
     ap.add_argument("--out", default="results/research")
+    ap.add_argument("--results", default="results", help="results dir holding backtests/ and paper/ to ingest")
     a = ap.parse_args(argv)
     cfg = load_config(a.config)
     store = Store(a.db or cfg["storage"]["db_path"])
     tp = {"1": True, "true": True, "0": False, "false": False}.get(os.environ.get("TESTS_PASSED", "").lower())
     sids = a.strategies.split(",") if a.strategies else None
+    from . import ingest
+    got = {"backtests": ingest.backtests(a.results), "paper_sessions": ingest.paper(a.results)}
+    if any(got.values()):
+        records.journal("Ingested completed backtests / paper sessions", [("FACT", f"{k}: {', '.join(v)}") for k, v in got.items() if v])
     agent_props, agent_meta = [], {"used": False}
     if a.agent == "auto":
         from agent import research_agent
         agent_props, agent_meta = research_agent.propose(cfg, sids or cfg["learning"]["strategies"])
     res = cycle(cfg, store, sids, a.max_experiments, tp, agent_props)
     res["agent"] = agent_meta
+    res["ingested"] = got
     res["tests_passed"] = tp
     os.makedirs(a.out, exist_ok=True)
     p = os.path.join(a.out, f"cycle_{now_ms()}.json")
     write_json(p, res)
-    print(json.dumps({k: res[k] for k in ("experiments", "skipped", "outcomes", "agent", "tests_passed")}, indent=1, default=str))
+    print(json.dumps({k: res[k] for k in ("experiments", "skipped", "outcomes", "agent", "tests_passed", "ingested")}, indent=1, default=str))
     print("saved", p)
 
 
