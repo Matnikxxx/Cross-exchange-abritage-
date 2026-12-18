@@ -19,7 +19,7 @@ on:
       agent:
         description: "Ask the research agent for extra hypotheses (needs the ANTHROPIC_API_KEY secret)"
         type: choice
-        options: [auto, off]
+        options: ["auto", "off"]
         default: auto
 
 permissions:

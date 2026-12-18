@@ -73,6 +73,19 @@ def test_dashboard_validator_matches_python():
     assert json.loads(out) == [bool(PC.validate(c)) for c in cases] == [False, True, True, True]
 
 
+
+def test_workflow_choice_options_are_strings():
+    """Unquoted YAML 1.1 words (off, on, yes, no) load as booleans: a choice input could then never be selected."""
+    import glob
+
+    import yaml
+    for f in glob.glob(".github/workflows/*.yml"):
+        d = yaml.safe_load(open(f))
+        on = d.get(True) or d.get("on") or {}
+        for name, spec in ((on.get("workflow_dispatch") or {}).get("inputs") or {}).items():
+            for opt in spec.get("options", []):
+                assert isinstance(opt, str), f"{f}: input {name} option {opt!r} is not a string (quote it)"
+
 def test_workflows_manual_only_and_no_secrets():
     """Every workflow except the mocked test suite is manual-only; no schedules; the only secret is the optional
     ANTHROPIC_API_KEY of the research cycle; user inputs never reach a shell line directly (env only)."""
