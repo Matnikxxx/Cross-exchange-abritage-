@@ -1,0 +1,94 @@
+name: 7. Strategy forward tests (CM6, S76, S77)
+
+# Manual only. Paper forward tests of strategies/CONSENSUS_MOMENTUM_V6_STRATEGY.md, S76_KELTNER_VOLUME_REGIME_STRATEGY.md
+# and S77_DONCHIAN_VR_REGIME_STRATEGY.md (separate ledgers, 1000 each) on OKX USDT perpetuals (public
+# 4h candles + funding, no keys, no orders). "forward" replays every completed candle not yet processed up to the
+# end of `through` (UTC) and updates the paper ledger on the platform-results branch; re-running a date is a no-op.
+# "validate" replays history with the Pine backtest's settings to compare with the spec's results table.
+on:
+  workflow_dispatch:
+    inputs:
+      strategy:
+        description: "cm6, s76, s77 or all"
+        type: choice
+        options: [all, cm6, s76, s77]
+        default: all
+      mode:
+        description: "forward or validate"
+        type: choice
+        options: [forward, validate]
+        default: forward
+      through:
+        description: "forward: last UTC date to process, YYYY-MM-DD (empty = yesterday)"
+        type: string
+        default: ""
+      start:
+        description: "forward: first date on the very first run only (empty = same as through); validate: start date"
+        type: string
+        default: ""
+      end:
+        description: "validate: end date YYYY-MM-DD"
+        type: string
+        default: ""
+      coins:
+        description: "validate: comma list (empty = BTC,ETH,SOL,XRP)"
+        type: string
+        default: ""
+      warmup:
+        description: "validate: 4h bars fetched before start (empty = strategy default; 0 = data starts at start)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forward-test
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: scripts/results_branch.sh pull
+      - run: python -m reporting.results forward running run_id=${{ github.run_id }}
+      - name: Run
+        env:
+          MODE: ${{ inputs.mode }}
+          THROUGH: ${{ inputs.through }}
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+          COINS: ${{ inputs.coins }}
+          STRATEGY: ${{ inputs.strategy }}
+          WARMUP: ${{ inputs.warmup }}
+        shell: bash
+        run: |
+          if [ "$MODE" = forward ]; then
+            set -- forward
+            [ -n "$THROUGH" ] && set -- "$@" --through "$THROUGH"
+            [ -n "$START" ] && set -- "$@" --start "$START"
+          else
+            set -- validate --start "$START" --end "$END"
+            [ -n "$COINS" ] && set -- "$@" --coins "$COINS"
+            [ -n "$WARMUP" ] && set -- "$@" --warmup "$WARMUP"
+          fi
+          set -- "$@" --strategy "$STRATEGY"
+          python -m momentum.run "$@" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Record status and persist results
+        if: always()
+        run: |
+          python -m reporting.results forward ${{ job.status == 'success' && 'completed' || 'failed' }} run_id=${{ github.run_id }}
+          scripts/results_branch.sh push "forward test run ${{ github.run_id }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: forward-test
+          path: results/forward*
+          retention-days: 30
