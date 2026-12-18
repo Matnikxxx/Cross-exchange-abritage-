@@ -171,7 +171,8 @@ def run_xarb(store: Store, cfg: dict, assets=None, start=None, end=None, params:
 def provenance(sources: dict) -> dict:
     """Label stored book sources: live recordings (ws/rest captured by this platform), historical vendor data (Tardis),
     or test fixtures. Synthetic data must never reach a research or backtest report (PLAT-7-019)."""
-    kinds = {"ws": "live_recorded", "rest": "live_recorded", "tardis_historical": "historical_vendor", "test": "synthetic_test_fixture"}
+    kinds = {"ws": "live_recorded", "rest": "live_recorded", "tardis_historical": "historical_vendor", "test": "synthetic_test_fixture",
+             "exchange_ohlcv": "historical_exchange", "exchange_history": "historical_exchange"}
     out = {"sources": sources, "kinds": {}}
     for s, n in sources.items():
         k = kinds.get(s, "unknown")

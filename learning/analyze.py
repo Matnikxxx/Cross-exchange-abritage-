@@ -1,7 +1,7 @@
 """Post-experiment mistake analysis. Deterministic diagnostics over a backtest result, a validation report or a
 paper-trading session; every finding carries category, root cause, evidence (numbers from the result), severity,
 corrective action and the rules involved. The language model never computes any of these numbers.
-rules: XARB-9-013, XARB-9-015, STAT-8-019, PLAT-12-*, XARB-12-008, XARB-12-010
+rules: PLAT-8-002..027, XARB-9-013, PLAT-12-004, PLAT-12-005, XARB-12-008, XARB-12-010
 
 Questions answered (owner's list): what worked / failed; why individual trades lost; fees underestimated; slippage
 mis-modelled; stale data; insufficient liquidity; unrealistic execution; regime failure; rule violation by the

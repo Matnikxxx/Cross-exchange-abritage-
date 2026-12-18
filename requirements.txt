@@ -8,3 +8,4 @@ websockets
 pyarrow
 pyyaml
 pytest
+anthropic

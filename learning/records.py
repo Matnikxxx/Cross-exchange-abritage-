@@ -6,7 +6,7 @@
   research/strategy_versions.json     baseline / experimental / candidate / validated / retired versions
   research/backtest_history.json      one summary row per backtest run used for research
   research/research_journal.md        dated narrative; every statement labelled FACT / HYPOTHESIS / ASSUMPTION / UNVERIFIED
-rules: PLAT-9-002, XARB-9-015, STAT-8-019, XARB-11-018
+rules: PLAT-8-028..037, PLAT-8-049, PLAT-8-052..057, PLAT-9-002, STAT-12-005, XARB-11-018
 
 Nothing here deletes or rewrites history: updates only add fields/status transitions to an existing record, and
 `update_*` refuses to touch identity fields. RESEARCH_DIR can be pointed elsewhere (tests)."""

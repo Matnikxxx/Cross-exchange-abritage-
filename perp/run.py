@@ -23,6 +23,7 @@ from marketdata.store import Store
 from marketdata.universe import taker_fee_bps
 from risk.manager import Limits, RiskManager
 from xarb.strategy import prefunded_portfolio
+from backtest.run import provenance
 from xstat.strategy import XStat
 
 from .basis import BasisCarry
@@ -57,6 +58,18 @@ def _engine(cfg, strategy, pf, fees_by_ex, slippage_bps, latency_ms, timeframe, 
     return Engine(strategy, br, pf, risk), risk
 
 
+def data_provenance(store, series) -> dict:
+    """Candles are exchange OHLCV (public REST history); funding rows carry their stored source (test rows are synthetic)."""
+    src = {}
+    for ex, sym, tf in series:
+        if tf == "funding":
+            for s, n in store.db.execute("SELECT source, COUNT(*) FROM funding WHERE exchange=? AND symbol=? GROUP BY source", (ex, sym)):
+                src[s] = src.get(s, 0) + n
+        else:
+            src["exchange_ohlcv"] = src.get("exchange_ohlcv", 0) + 1
+    return provenance(src)
+
+
 def _finish(family, st, eng, risk, pf, cfg, light, extra, capital, closed=None):
     closed = closed if closed is not None else [{**t, "exit_reason": st.exit_reason.get(t["trade_id"]), **st.entry_info.get(t["trade_id"], {})}
                                                for t in pf.closed]
@@ -70,6 +83,8 @@ def _finish(family, st, eng, risk, pf, cfg, light, extra, capital, closed=None):
     out = {"family": family, "strategy": st.name, "params": dict(st.p), "metrics": m, "data_mode": "historical_candles",
            "execution_model": "candle (next-bar open +/- slippage bps, volume participation cap): APPROXIMATE, no intrabar liquidity",
            "skipped_signals": getattr(st, "skipped", {}), "risk": risk.summary(), **extra}
+    if "store_obj" in out:
+        out["data_provenance"] = data_provenance(out.pop("store_obj"), out["data_sources"]["series"])
     if not light:
         out.update(equity_curve=M.downsample(eng.curve), trades=closed[-500:], rejected=eng.rejected[-200:], partials=eng.partials[-200:],
                    signals=M.downsample(st.signals, 1500), events=getattr(st, "events", [])[-200:],
@@ -110,7 +125,7 @@ def run_basis(store, cfg, exchanges, assets, start=None, end=None, params=None, 
     eng, risk = _engine(cfg, st, pf, {ex: fees[(ex, "perp")] for ex in exs}, slip, latency_ms or cfg["execution"]["latency_ms"], timeframe, fsym)
     eng.run(merged(streams))
     return _finish("perp_basis", st, eng, risk, pf, cfg, light, {"venues": {f"{k[0]}:{k[1]}": v for k, v in venues.items()},
-                   "fees": fee_src, "data_sources": {"store": store.path, "series": series}, "assumptions": ASSUMPTIONS["perp_basis"]}, capital)
+                   "fees": fee_src, "store_obj": store, "data_sources": {"store": store.path, "series": series}, "assumptions": ASSUMPTIONS["perp_basis"]}, capital)
 
 
 def run_cross(store, cfg, exchanges, assets, start=None, end=None, params=None, capital=None, timeframe="1h", fee_mult=1.0,
@@ -142,7 +157,7 @@ def run_cross(store, cfg, exchanges, assets, start=None, end=None, params=None, 
     eng, risk = _engine(cfg, st, pf, {ex: fees[(ex, "perp")] for ex in exs}, slip, latency_ms or cfg["execution"]["latency_ms"], timeframe)
     eng.run(merged(streams))
     return _finish("perp_cross", st, eng, risk, pf, cfg, light, {"venues": venues, "fees": fee_src,
-                   "data_sources": {"store": store.path, "series": series}, "assumptions": ASSUMPTIONS["perp_cross"]}, capital)
+                   "store_obj": store, "data_sources": {"store": store.path, "series": series}, "assumptions": ASSUMPTIONS["perp_cross"]}, capital)
 
 
 def run_xstat(store, cfg, exchanges, assets, start=None, end=None, params=None, capital=None, timeframe="1h", fee_mult=1.0,
@@ -173,7 +188,7 @@ def run_xstat(store, cfg, exchanges, assets, start=None, end=None, params=None, 
     eng, risk = _engine(cfg, st, pf, {ea: fa, eb: fb}, slip, latency_ms or cfg["execution"]["latency_ms"], timeframe)
     eng.run(merged([candle_events(store, ea, sym, timeframe, sym, s0, e0), candle_events(store, eb, sym, timeframe, sym, s0, e0)]))
     out = _finish("xstat", st, eng, risk, pf, cfg, light, {"pair": [ea, eb], "symbol": sym, "fees": {ea: sa, eb: sb_},
-                  "data_sources": {"store": store.path, "series": [[ea, sym, timeframe], [eb, sym, timeframe]]},
+                  "store_obj": store, "data_sources": {"store": store.path, "series": [[ea, sym, timeframe], [eb, sym, timeframe]]},
                   "assumptions": ASSUMPTIONS["xstat"]}, eq0)
     m = out["metrics"]
     m["arb_net_pnl"] = sum(t["net_pnl"] for t in pf.closed)

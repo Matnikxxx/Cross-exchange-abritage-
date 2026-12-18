@@ -1,6 +1,6 @@
 PLATFORM REQUIREMENTS SPECIFICATION — CROSS-EXCHANGE ARBITRAGE STRATEGIES, DETECTION, VALIDATION AND RISK
 
-Status: Authoritative owner specification. Copied verbatim from the owner's master prompt (2026-12-18), sections 4, 6, 7, 9, 10, 12 and 13. Do not edit; changes require a documented research revision.
+Status: Authoritative owner specification. Copied verbatim from the owner's master prompt (2026-12-18), sections 4, 6, 7, 8, 9, 10, 11, 12 and 13. Do not edit; changes require a documented research revision.
 
 ---
 
@@ -130,6 +130,136 @@ Prevent look-ahead bias, survivorship bias, data leakage and unrealistic executi
 
 ---
 
+8. AI self-learning and mistake analysis
+
+This is a mandatory core component.
+
+Build a persistent learning engine that analyses every completed backtest and paper-trading session.
+
+After every experiment, investigate:
+
+- What worked?
+
+- What failed?
+
+- Why did individual trades lose money?
+
+- Were fees underestimated?
+
+- Was slippage incorrectly modelled?
+
+- Was data stale?
+
+- Was liquidity insufficient?
+
+- Were execution assumptions unrealistic?
+
+- Did the strategy fail in certain market conditions?
+
+- Did the implementation violate a strategy rule?
+
+- Was the backtest itself incorrect?
+
+Classify failures into:
+
+- Strategy errors.
+
+- Data errors.
+
+- Execution errors.
+
+- Fee calculation errors.
+
+- Slippage errors.
+
+- Liquidity errors.
+
+- API failures.
+
+- Latency issues.
+
+- Inventory issues.
+
+- Risk management failures.
+
+- Backtesting bugs.
+
+- Overfitting.
+
+- Market regime changes.
+
+For every failure, record:
+
+- Unique ID.
+
+- Date.
+
+- Strategy version.
+
+- Experiment ID.
+
+- Description.
+
+- Root cause.
+
+- Supporting evidence.
+
+- Severity.
+
+- Corrective action.
+
+- Validation status.
+
+Learning cycle
+
+1. Read previous lessons.
+
+2. Identify a problem.
+
+3. Develop a hypothesis.
+
+4. Design a controlled experiment.
+
+5. Run the experiment.
+
+6. Compare results against the baseline.
+
+7. Analyse whether the change helped.
+
+8. Validate using unseen data.
+
+9. Record the outcome.
+
+10. Keep or reject the modification.
+
+Never silently change strategy rules.
+
+Never delete unsuccessful experiments.
+
+Never claim the system has learned something unless a specific lesson has been recorded and can influence future experiments.
+
+Permanent learning files
+
+Maintain:
+
+- research/experiment_registry.json
+
+- research/failure_database.json
+
+- research/lessons_learned.md
+
+- research/strategy_versions.json
+
+- research/backtest_history.json
+
+- research/research_journal.md
+
+Read these records before proposing new experiments.
+
+Avoid repeating previous failed experiments without a documented justification.
+
+---
+
 9. Immutable strategy baseline and experimental versions
 
 Create an immutable baseline from my original strategy documentation.
@@ -188,6 +318,42 @@ Test across:
 Identify overfitting and fragile parameters.
 
 A strategy that only works under narrow historical conditions must be flagged.
+
+---
+
+11. AI research agent
+
+Implement an AI research agent using the available Claude integration or supported AI API.
+
+It must:
+
+- Read strategy documentation.
+
+- Read historical research.
+
+- Read previous mistakes.
+
+- Identify knowledge gaps.
+
+- Propose new experiments.
+
+- Analyse backtests.
+
+- Explain failures.
+
+- Suggest improvements.
+
+- Maintain research notes.
+
+- Compare strategy versions.
+
+- Distinguish facts, hypotheses, assumptions and unverified claims.
+
+Never fabricate research or results.
+
+AI-generated suggestions must be evaluated by deterministic code and validation tests.
+
+Do not rely on the language model alone for financial calculations.
 
 ---
 

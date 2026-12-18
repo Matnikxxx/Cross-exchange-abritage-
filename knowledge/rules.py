@@ -41,7 +41,7 @@ ID_RE = re.compile(r"\b(?:XARB|STAT|PLAT|ADAPT|CM6|S76|S77)-[A-Za-z0-9.]+-\d{3}\
 
 NORMATIVE = re.compile(r"\b(must|never|only|should|required?|requires|cannot|can not|do not|does not|must not|"
                        r"not automatically|forbid\w*|avoid|ensure|always|mandatory|reject)\b", re.I)
-IMPERATIVE = re.compile(r"^(use|compare|investigate|implement|test|calculate|record|build|include|reject|identify|split|start|"
+IMPERATIVE = re.compile(r"^(use|read|compare|investigate|implement|test|calculate|record|build|include|reject|identify|split|start|"
                         r"distinguish|prevent|produce|create|maintain|mark|classify|model|simulate|measure|add|verify|confirm|"
                         r"repeat|evaluate|retain|keep|account|consume|convert|deduct|determine|collect|target|close|exit|enter)\b", re.I)
 CATS = [  # first match wins; order matters
