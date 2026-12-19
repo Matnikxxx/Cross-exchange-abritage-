@@ -602,6 +602,13 @@ def test_paper_runner_xarb_trades_saves_and_resumes(tmp_path, monkeypatch, cfg):
     r2 = PE.PaperRunner(cfg, ["xarb"], minutes=1, live_factory=lambda s: FakeLive(seq()[:1])).run()
     assert any("resumed" in n for n in r2["notes"])
     assert json.load(open(tmp_path / "paper" / "xarb" / "state.json"))["equity"] == pytest.approx(eq1, rel=1e-3)
+    # a different universe must not resume the saved BTC/USD account; a named account gets its own state
+    ms2 = {"htx": market("htx", "BTC/USD"), "okx": market("okx", "BTC/USD")}
+    monkeypatch.setattr(PE, "plan", lambda exs, assets, cf: ({e: ["BTC/USD"] for e in ms2}, {"BTC/USD:spot": ms2}, {}))
+    r3 = PE.PaperRunner(cfg, ["xarb"], minutes=1, live_factory=lambda s: FakeLive(seq()[:1])).run()
+    assert not r3["slots"] and any("not started" in n for n in r3["notes"])
+    r4 = PE.PaperRunner(cfg, ["xarb"], minutes=1, account="alt", live_factory=lambda s: FakeLive([])).run()
+    assert not any("not started" in n for n in r4["notes"])
 
 
 def test_paper_statarb_requires_validated_research(tmp_path, monkeypatch, cfg):

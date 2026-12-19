@@ -67,8 +67,9 @@ def _state_path(name):
 
 class PaperRunner:
     def __init__(self, cfg, strategies=None, minutes=None, capital=None, exchanges=None, assets=None, client_factory=None,
-                 allow_unvalidated=False, live_factory=None):
+                 allow_unvalidated=False, live_factory=None, account=None):
         self.cfg = cfg
+        self.xarb_name = f"xarb:{account}" if account else "xarb"   # separate saved account per named universe
         self.strats = strategies or cfg["paper"]["strategies"]
         self.minutes = minutes or cfg["paper"]["minutes"]
         self.capital = capital or cfg["paper"]["capital"]
@@ -96,7 +97,9 @@ class PaperRunner:
         if not groups:
             self.notes.append("xarb: no instrument listed on >= 2 reachable exchanges with the same base and quote")
             return
-        quote = max({k.split('/')[1].split(':')[0] for k in groups}, key=lambda q: sum(k.split('/')[1].startswith(q) for k in groups))
+        # most-listed quote; ties prefer USDT, then alphabetical (deterministic)
+        quote = max(sorted({k.split('/')[1].split(':')[0] for k in groups}),
+                    key=lambda q: (sum(k.split('/')[1].split(':')[0] == q for k in groups), q == "USDT"))
         groups = {k: v for k, v in groups.items() if k.split("/")[1].split(":")[0] == quote}
         lat = self.cfg["execution"]["latency_ms"]
         gm = {}
@@ -115,7 +118,15 @@ class PaperRunner:
         for g in gm.values():
             for ex, v in g.items():
                 symbols.setdefault(ex, set()).add(v["symbol"])
-        slot = Slot("xarb", XArbStrategy(gm, p), br, self._risk(), symbols)
+        saved = (read_json(_state_path(self.xarb_name)) or {}).get("portfolio")
+        if saved:   # a saved account only fits the venues, assets and quote it was funded with
+            have = ({b[0] for b in saved["bal"]}, {b[1] for b in saved["bal"]} - {saved["quote"]}, saved["quote"])
+            want = ({ex for g in gm.values() for ex in g}, {k.split("/")[0] for k in gm}, quote)
+            if have != want:
+                self.notes.append(f"{self.xarb_name}: saved account holds {sorted(have[1])}/{have[2]} on {sorted(have[0])}, this run needs "
+                                  f"{sorted(want[1])}/{want[2]} on {sorted(want[0])}; not started (use another account name, or reset)")
+                return
+        slot = Slot(self.xarb_name, XArbStrategy(gm, p), br, self._risk(), symbols)
         slot.quote = quote
         self.slots.append(slot)
 
@@ -303,6 +314,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--strategies"); ap.add_argument("--minutes", type=float); ap.add_argument("--capital", type=float)
     ap.add_argument("--exchanges"); ap.add_argument("--assets"); ap.add_argument("--allow-unvalidated", action="store_true")
+    ap.add_argument("--account", help="named xarb paper account (own saved state, e.g. op-htx-okx); default 'xarb'")
     ap.add_argument("--reset", action="store_true", help="discard saved paper accounts before starting")
     ap.add_argument("--set", action="append", default=[])
     ap.add_argument("--emergency-stop", action="store_true", help="set the persistent emergency stop and exit")
@@ -322,7 +334,7 @@ def main(argv=None):
     if a.reset and os.path.isdir(STATE_DIR):
         import shutil
         shutil.rmtree(STATE_DIR)
-    r = PaperRunner(cfg, split(a.strategies), a.minutes, a.capital, split(a.exchanges), split(a.assets), allow_unvalidated=a.allow_unvalidated).run()
+    r = PaperRunner(cfg, split(a.strategies), a.minutes, a.capital, split(a.exchanges), split(a.assets), allow_unvalidated=a.allow_unvalidated, account=a.account).run()
     print({k: v for k, v in r.items() if k != "health"})
     return 0 if r.get("slots") else 1
 

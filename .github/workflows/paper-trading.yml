@@ -26,6 +26,10 @@ on:
         description: "Assets (empty = first 4 of universe.assets)"
         type: string
         default: "BTC,ETH"
+      account:
+        description: "Named xarb account with its own saved state (empty = default 'xarb')"
+        type: string
+        default: ""
       allow_unvalidated:
         description: "Allow statarb candidates that FAILED research (clearly labelled)"
         type: boolean
@@ -74,10 +78,12 @@ jobs:
           RESET: ${{ inputs.reset }}
           SETS: ${{ inputs.set }}
           CLEAR: ${{ inputs.clear_emergency_stop }}
+          ACCOUNT: ${{ inputs.account }}
         run: |
           set -- --strategies "$STRATS" --minutes "$MINUTES" --capital "$CAPITAL"
           [ -n "$EXCHANGES" ] && set -- "$@" --exchanges "$EXCHANGES"
           [ -n "$ASSETS" ] && set -- "$@" --assets "$ASSETS"
+          [ -n "$ACCOUNT" ] && set -- "$@" --account "$ACCOUNT"
           [ "$ALLOW" = "true" ] && set -- "$@" --allow-unvalidated
           [ "$RESET" = "true" ] && set -- "$@" --reset
           [ "$CLEAR" = "true" ] && set -- "$@" --clear-emergency-stop
