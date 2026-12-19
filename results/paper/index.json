@@ -1,44 +1,41 @@
 {
- "updated": "2026-12-19T05:45:40Z",
- "started": "2026-12-19T04:45:36Z",
+ "updated": "2026-12-19T08:28:41Z",
+ "started": "2026-12-19T07:28:37Z",
  "minutes": 60.0,
  "notes": [],
  "stop_reason": "runtime reached",
  "slots": {
-  "xarb:op-htx-okx": {
-   "equity": 99.2601403500871,
-   "realized_pnl": 0.08685475294150688,
+  "xarb:op-htx-okx-2": {
+   "equity": 99.44787311288066,
+   "realized_pnl": 0.14858640714650034,
    "running": false,
-   "updated": "2026-12-19T05:45:40Z"
+   "updated": "2026-12-19T08:28:41Z"
   }
  },
  "health": {
   "htx": {
    "source": "rest",
-   "rest_ok": 360,
+   "rest_ok": 1440,
    "rest_errors": 0,
    "last_error": null,
-   "last_update_ms": 1797659131187,
-   "latency_ms": 95,
-   "rejected": {
-    "stale": 715
-   },
-   "valid_books": 0
+   "last_update_ms": 1797668920784,
+   "latency_ms": 113,
+   "valid_books": 1
   },
   "okx": {
    "source": "ws",
    "rest_ok": 1,
    "rest_errors": 0,
    "last_error": null,
-   "last_update_ms": 1797655540958,
-   "latency_ms": 136,
+   "last_update_ms": 1797665321817,
+   "latency_ms": 177,
    "ws": {
     "status": "connected",
-    "messages": 12029,
-    "book_updates": 11851,
+    "messages": 13360,
+    "book_updates": 13182,
     "reconnects": null,
     "resyncs": null,
-    "latency_median_ms": 50.0,
+    "latency_median_ms": 58.0,
     "errors": []
    },
    "valid_books": 1
