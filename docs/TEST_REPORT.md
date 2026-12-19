@@ -192,6 +192,29 @@ Baselines were measured again under the new risk basis. The old records are kept
 - **Equity.** 100.287 in total, of which the inventory move this session was +0.250. Strategy PnL was 0, and strategy max drawdown 0. The total-equity drawdown was −0.32 %, all of it from inventory.
 - **Risk summary.** The basis is reported as `strategy_equity (pre-funded inventory held at start prices)`.
 
+### Wider scanner, all requested coins (runs 50409030068 and 50413628635)
+
+- **Silent cap found and fixed.** `marketdata.capture.plan` kept only the 12 largest instrument groups by default. Run 50409030068 asked for 20 assets but scanned 12 instruments, and its notes said nothing. The cap is now opt-in (only the capture CLI uses `--max-groups 12`). The scanner notes any requested asset that is not listed on at least 2 reachable exchanges.
+- **Run 50413628635.** 30 minutes, every 10 s, 12 exchanges (okx, kraken, coinbase, binanceus, kucoin, gate, bitstamp, bitget, mexc, htx, cryptocom, bitfinex), 20 assets, record_books false. 138 instruments across every shared quote (USDT, USDC, USD, EUR, GBP, BTC, ETH, BRL, AUD and stablecoins). Stop reason: runtime reached.
+- **Totals.** 211,188 evaluations: 545 valid, 21 execution_risk_constrained, 1,951 insufficiently liquid, 208,671 unprofitable (195,530 with no gross spread). 368 episodes; the median lasted one scan, the longest 263,597 ms.
+- **Valid opportunities by instrument** (net after fees, slippage, buffer and latency risk; max_notional 50 quote units):
+
+| Instrument | Buy on | Sell on | Valid | Net bps (median, range) | Notes |
+|---|---|---|---|---|---|
+| OP/USDT | htx | okx, bitget, mexc, gate, kucoin, cryptocom, binanceus | 227 | 27–83 (10–125) | htx ~116 bps cheaper; size capped at ~25 USDT by htx depth |
+| BTC/BRL, ETH/BRL, SOL/BRL, XRP/BRL | okx, bitget | mexc | 224 | 99–119 (84–137) | every BRL opportunity sells on mexc |
+| LTC/USDT | kucoin | mexc, okx, binanceus, gate, bitget | 58 | 5–13 (5–16) | thin edge |
+| PEPE/USDT | htx (1 gate) | okx, bitget, kucoin, mexc, bitfinex | 26 | 14–17 (7–20) | size 3–5 USDT |
+| DOGE/USDT, DOGE/USD | bitfinex | mexc, binanceus | 8 | 5–8 (5–12) | the gap from the first run, now smaller |
+| LTC/BTC | kucoin | bitfinex | 2 | 8 | |
+
+- **Why these are not evidence of profit.**
+  - They cluster on one venue per instrument: htx for OP and PEPE, mexc for BRL, bitfinex for DOGE. Gaps of 100+ bps that last minutes usually mean that venue's deposits or withdrawals are suspended, its market is thin, or the same ticker is a different token or network there. Public market data cannot show which; `withdrawals_verified` is false.
+  - Pre-funded mode needs inventory on both venues. Repeated buys on the same venue drain its quote balance, and rebalancing costs are not in these numbers.
+  - The rows repeat the same gap every 10 s. Their net profits are not additive.
+  - `book_age_ms` is measured from the exchange timestamp (up to 10.9 s, htx and okx BRL). The staleness gate uses local receipt time and passed. An old exchange timestamp can mean a quiet book or a lagging venue.
+- **Health.** No REST errors. Coinbase WebSocket failed ("too many L2 streams requested in a single session") and fell back to REST. okx, kraken and binanceus ran on WebSocket. Every exchange had stale-book rejections (919 on okx to 8,131 on mexc), because REST polling of 138 instruments is slower.
+
 ## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
