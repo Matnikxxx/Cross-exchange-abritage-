@@ -230,6 +230,17 @@ Baselines were measured again under the new risk basis. The old records are kept
   - the paper tick, also every 10 s, phase-locked onto the stale half until the two timers drifted apart.
   - **Fix:** `LiveMarketData` now waits at most `max_age_ms / 2` between REST rounds, never faster than the exchange's rate limit. A regression test (`test_live_rest_polls_within_staleness_limit`) fails on the old code.
 
+### Paper trading OP/USDT after the polling fix (run 50459872304, account `op-htx-okx-2`)
+
+- **Setup.** Same as run 50444947182, with a fresh account.
+- **Polling fix confirmed.** The engine evaluated 720 times across the full 60 minutes, against 64 in the last ~6 minutes before. htx was refreshed 1,440 times by REST with no stale-book rejections; okx ran on WebSocket.
+- **Trades.** 2 trades in the first 20 seconds, both profitable: +0.300 gross and +0.149 net after 0.087 fees and 0.065 slippage. There were no partial fills.
+- **Inventory.** After that, htx held 0.19 USDT and okx held no OP. Of the 720 evaluations:
+  - 348 were profitable gaps rejected with `inventory_exhausted`, so the htx-to-okx gap persisted for much of the hour;
+  - 370 had no gross spread.
+- **Equity.** It ended at 99.41 (−0.59 %): +0.15 from the trades and +0.20 from OP's price rise, against about −0.94 because OP is now held on htx at htx's lower mark (0.06365, against 0.06602 on okx). No risk halt.
+- **Conclusion.** The gap is real at htx's ask but cannot be harvested repeatedly. Each cycle needs OP moved from htx to okx and USDT moved back, which costs transfers that were not simulated. With pre-funded inventory, the total result is negative because the inventory ends up on the venue with the lower price.
+
 ## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
