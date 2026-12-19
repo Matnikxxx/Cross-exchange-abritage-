@@ -1,98 +1,47 @@
 {
- "updated": "2026-12-18T23:10:02Z",
- "started": "2026-12-18T22:39:47Z",
- "minutes": 30.0,
- "notes": [
-  "xarb: inventory baseline set at resume (saved account had none)",
-  "xarb: resumed saved paper account (equity history 124 points)"
- ],
+ "updated": "2026-12-19T05:45:40Z",
+ "started": "2026-12-19T04:45:36Z",
+ "minutes": 60.0,
+ "notes": [],
  "stop_reason": "runtime reached",
  "slots": {
-  "xarb": {
-   "equity": 100.28667704833681,
-   "realized_pnl": 0,
+  "xarb:op-htx-okx": {
+   "equity": 99.2601403500871,
+   "realized_pnl": 0.08685475294150688,
    "running": false,
-   "updated": "2026-12-18T23:10:02Z"
+   "updated": "2026-12-19T05:45:40Z"
   }
  },
  "health": {
-  "kraken": {
-   "source": "ws",
-   "rest_ok": 2,
-   "rest_errors": 0,
-   "last_error": null,
-   "last_update_ms": 1797633598348,
-   "latency_ms": 1220,
-   "ws": {
-    "status": "connected",
-    "messages": 670269,
-    "book_updates": 668411,
-    "reconnects": null,
-    "resyncs": null,
-    "latency_median_ms": 76.0,
-    "errors": []
-   },
-   "valid_books": 0
-  },
-  "coinbase": {
-   "source": "ws",
-   "rest_ok": 2,
-   "rest_errors": 0,
-   "last_error": null,
-   "last_update_ms": 1797633597176,
-   "latency_ms": 102,
-   "ws": {
-    "status": "connected",
-    "messages": 68697,
-    "book_updates": 66896,
-    "reconnects": null,
-    "resyncs": null,
-    "latency_median_ms": 58.0,
-    "errors": []
-   },
-   "valid_books": 0
-  },
-  "binanceus": {
-   "source": "ws",
-   "rest_ok": 2,
-   "rest_errors": 0,
-   "last_error": null,
-   "last_update_ms": 1797633597663,
-   "latency_ms": 344,
-   "ws": {
-    "status": "connected",
-    "messages": 53700,
-    "book_updates": 21610,
-    "reconnects": null,
-    "resyncs": null,
-    "latency_median_ms": 53.0,
-    "errors": []
-   },
-   "valid_books": 0
-  },
-  "gate": {
+  "htx": {
    "source": "rest",
    "rest_ok": 360,
    "rest_errors": 0,
    "last_error": null,
-   "last_update_ms": 1797635387490,
-   "latency_ms": 128,
+   "last_update_ms": 1797659131187,
+   "latency_ms": 95,
    "rejected": {
-    "stale": 54
+    "stale": 715
    },
    "valid_books": 0
   },
-  "bitstamp": {
-   "source": "rest",
-   "rest_ok": 360,
+  "okx": {
+   "source": "ws",
+   "rest_ok": 1,
    "rest_errors": 0,
    "last_error": null,
-   "last_update_ms": 1797635391534,
-   "latency_ms": 203,
-   "rejected": {
-    "stale": 782
+   "last_update_ms": 1797655540958,
+   "latency_ms": 136,
+   "ws": {
+    "status": "connected",
+    "messages": 12029,
+    "book_updates": 11851,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 50.0,
+    "errors": []
    },
-   "valid_books": 0
+   "valid_books": 1
   }
  },
  "final": true
