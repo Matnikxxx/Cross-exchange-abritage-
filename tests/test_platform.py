@@ -638,6 +638,13 @@ def test_live_rest_fallback_serves_only_fresh_books():
     assert live.book("gate", "BTC/USDT") is None and live.stats["gate"]["rejected"]["stale"] >= 1
 
 
+def test_live_rest_polls_within_staleness_limit():
+    c = FakeClient("gate")      # poll_s 10 s but max_age 0.2 s: books must be refreshed every <= 0.1 s, not every 10 s
+    live = LiveMarketData({"gate": ["BTC/USDT"]}, poll_s=10, max_age_ms=200, use_ws=False, client_factory=lambda ex: c)
+    asyncio.run(live.run(0.5, tick_s=0.05))
+    assert live.health()["gate"]["rest_ok"] >= 3
+
+
 def test_live_stops_polling_restricted_exchange():
     c = FakeClient("bybit", fail_on="restricted")
     live = LiveMarketData({"bybit": ["BTC/USDT"]}, poll_s=0.01, use_ws=False, client_factory=lambda ex: c)

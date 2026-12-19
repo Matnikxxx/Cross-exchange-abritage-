@@ -104,8 +104,11 @@ class LiveMarketData:
                     if getattr(e, "category", None) == "restricted":
                         self.stats[ex]["source"] = "restricted"
                         return                              # geo-blocked: stop hammering
-            # never poll aggressively: at least poll_s between rounds, and at least the exchange's own rate limit per call
-            min_gap = max(self.poll_s, len(self.symbols[ex]) * getattr(getattr(client, "ex", None), "rateLimit", 0) / 1000)
+            # never poll aggressively: at least the exchange's own rate limit per call. Between rounds wait poll_s, but at most
+            # half the staleness limit: a REST book refreshed only every poll_s >= max_age is unusable for half of each cycle,
+            # and a consumer ticking at the same period can phase-lock onto the stale half for most of a run.
+            min_gap = max(min(self.poll_s, self.max_age_ms / 2000),
+                          len(self.symbols[ex]) * getattr(getattr(client, "ex", None), "rateLimit", 0) / 1000)
             await asyncio.sleep(max(0.0, min_gap - (self.clock() - t0)))
 
     async def _ws(self, ex, client):

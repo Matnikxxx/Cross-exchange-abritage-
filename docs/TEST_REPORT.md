@@ -215,6 +215,21 @@ Baselines were measured again under the new risk basis. The old records are kept
   - `book_age_ms` is measured from the exchange timestamp (up to 10.9 s, htx and okx BRL). The staleness gate uses local receipt time and passed. An old exchange timestamp can mean a quiet book or a lagging venue.
 - **Health.** No REST errors. Coinbase WebSocket failed ("too many L2 streams requested in a single session") and fell back to REST. okx, kraken and binanceus ran on WebSocket. Every exchange had stale-book rejections (919 on okx to 8,131 on mexc), because REST polling of 138 instruments is slower.
 
+### Paper trading OP/USDT, htx to okx (run 50444947182, account `op-htx-okx`)
+
+- **Setup.** xarb, exchanges htx and okx, asset OP, 60 minutes, 100 virtual USDT: 50 per exchange, half of it held as OP at the first observed mid.
+- **Trades.** 5 trades in the last ~6 minutes: 3 wins, 2 losses. They made +0.288 gross and +0.087 net after 0.193 fees and 0.008 slippage. 2 trades had partial or failed fills.
+- **Inventory.** After the 5th trade, htx held 0.25 USDT and okx held no OP. The next 26 opportunities were rejected with `inventory_exhausted`.
+- **Equity.** It ended at 99.26 (−0.74 %):
+  - +0.09 from the trades;
+  - +0.18 because OP's price rose;
+  - −1.00 because about 381 OP moved from okx's mark (0.065785) to htx's mark (0.06315).
+- **htx's OP book was very wide.** The first htx ask was 0.0647 with a mid of 0.06295, which implies a bid near 0.0612 (about 5.5 % wide). OP bought there is worth only what htx pays for it, unless it is withdrawn to okx. That transfer was not simulated, and `withdrawals_verified` is false.
+- **Bug found.** For the first ~55 minutes the engine made no evaluation:
+  - htx was polled by REST every `poll_s` (10 s), and the staleness limit is 5 s, so each htx book was usable for only half of every cycle;
+  - the paper tick, also every 10 s, phase-locked onto the stale half until the two timers drifted apart.
+  - **Fix:** `LiveMarketData` now waits at most `max_age_ms / 2` between REST rounds, never faster than the exchange's rate limit. A regression test (`test_live_rest_polls_within_staleness_limit`) fails on the old code.
+
 ## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
