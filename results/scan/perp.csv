@@ -1,481 +1,481 @@
 ts,exchange,asset,label,status,reason,funding_rate,funding_interval_h,basis_bps,carry_bps_over_horizon,round_trip_cost_bps,net_bps,horizon_h,ticker_age_ms
-2026-12-18T23:18:59Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.01324892123e-05,8.0,-5.539092749152763,14.727822734583,40.04379942827436,-25.31597669369136,168.0,525
-2026-12-18T23:18:59Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.32011701265e-05,8.0,-4.0861922948909335,4.872245726565,40.13183959627534,-35.25959386971034,168.0,-74
-2026-12-18T23:18:59Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.5578258185e-05,8.0,-5.202462498915539,17.97143421885,43.46921098941688,-25.49777677056688,168.0,-1067
-2026-12-18T23:18:59Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.191771042896143,21.0,42.59655973364781,-21.59655973364781,168.0,-970
-2026-12-18T23:18:59Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.181913225300704,21.0,44.18278801103796,-23.182788011037957,168.0,-1972
-2026-12-18T23:18:59Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.665772326562736,21.0,55.33742556783584,-34.33742556783584,168.0,-2670
-2026-12-18T23:18:59Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.78512396694375,21.0,44.959634458291305,-23.959634458291305,168.0,-2476
-2026-12-18T23:18:59Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.98104136648e-05,8.0,-8.332265094219693,14.660186869608,43.84672980560815,-29.18654293600015,168.0,-3869
-2026-12-18T23:18:59Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.14638404603e-05,8.0,-6.858122588941917,2.4074064966630004,43.4302379475695,-41.0228314509065,168.0,-4069
-2026-12-18T23:18:59Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.28990999526158,21.0,47.10760227095022,-26.107602270950217,168.0,-4767
-2026-12-18T23:18:59Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.79148172169e-05,8.0,-6.732684377367404,14.262111615549001,43.36672018516616,-29.104608569617156,168.0,-6070
-2026-12-18T23:18:59Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.54229405008e-05,8.0,-7.470783898682054,7.438817505168001,40.7117692014905,-33.272951696322494,168.0,-5769
-2026-12-18T23:18:59Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.196746707979317,21.0,46.19866788196846,-25.19866788196846,168.0,-6669
-2026-12-18T23:18:59Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.71469895642e-05,8.0,-5.13960450743145,20.400867808482,42.05597394856566,-21.655106140083657,168.0,-7074
-2026-12-18T23:18:59Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.105948429919849,21.0,43.40483508753816,-22.40483508753816,168.0,-7872
-2026-12-18T23:18:59Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.92912533534e-05,8.0,-11.106483409689671,4.051163204213999,45.55632898306982,-41.50516577885582,168.0,-8772
-2026-12-18T23:18:59Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.674275478802169,21.0,41.83747537096379,-20.837475370963787,168.0,-8873
-2026-12-18T23:18:59Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.968101579434283,21.0,44.64648079287665,-23.646480792876652,168.0,-9473
-2026-12-18T23:18:59Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.53424365265587,21.0,48.53788842893237,-27.53788842893237,168.0,-9572
-2026-12-18T23:18:59Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-15.739769150051597,21.0,71.4960803591171,-50.4960803591171,168.0,-10470
-2026-12-18T23:18:59Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.64e-05,8.0,-5.516595209977826,20.244,40.043794584848584,-19.799794584848584,168.0,-11977
-2026-12-18T23:18:59Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.44e-05,8.0,-3.3608904382653737,17.724,40.13182178068119,-22.407821780681193,168.0,-12548
-2026-12-18T23:18:59Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.87e-05,8.0,-5.202462498915539,8.127,43.46921098941688,-35.34221098941688,168.0,-12957
-2026-12-18T23:18:59Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.9e-05,8.0,-5.841879787095161,18.689999999999998,43.89534535824154,-25.205345358241544,168.0,-13481
-2026-12-18T23:18:59Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.85e-05,8.0,-6.272869837949946,20.685,44.18322567845198,-23.498225678451984,168.0,-13898
-2026-12-18T23:18:59Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.665772326562736,21.0,49.20480770658444,-28.20480770658444,168.0,-14315
-2026-12-18T23:18:59Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.91e-05,8.0,-4.958267911743253,6.111,43.306331828374525,-37.19533182837453,168.0,-14722
-2026-12-18T23:18:59Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.32e-05,8.0,-8.971483498878552,9.072,45.12771285350623,-36.055712853506236,168.0,-15132
-2026-12-18T23:18:59Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4.2e-05,8.0,-16.282457794155604,-8.82,62.30921075135009,-71.12921075135009,168.0,-15560
-2026-12-18T23:18:59Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.77e-05,8.0,-7.103113531431449,18.417,44.73709202380564,-26.320092023805636,168.0,-15973
-2026-12-18T23:18:59Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-7.05e-05,8.0,-7.013016157989549,-14.805000000000001,45.0505528396292,-59.8555528396292,168.0,-16423
-2026-12-18T23:18:59Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.73e-05,8.0,-6.938267212242,9.933,43.914141365753736,-33.981141365753736,168.0,-16842
-2026-12-18T23:18:59Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-13.940520446098503,21.0,49.298004950862676,-28.298004950862676,168.0,-17323
-2026-12-18T23:18:59Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.13940639855881,21.0,45.14072775256535,-24.140727752565347,168.0,-17732
-2026-12-18T23:18:59Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.31e-05,8.0,1.702852277565281,19.551000000000002,43.405414633910844,-23.854414633910842,168.0,-18140
-2026-12-18T23:18:59Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-7e-05,8.0,-9.714127116292604,-14.7,48.32909341457539,-63.029093414575385,168.0,-18548
-2026-12-18T23:18:59Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.14e-05,8.0,-5.970149253732293,12.894,46.43048885706571,-33.53648885706571,168.0,-18963
-2026-12-18T23:18:59Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.21e-05,8.0,-0.7745333436615098,2.541,47.74557341595312,-45.20457341595312,168.0,-19372
-2026-12-18T23:18:59Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.973970556857333,21.0,45.12105632955118,-24.12105632955118,168.0,-19784
-2026-12-18T23:18:59Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-22.021812080537106,21.0,58.89898323734599,-37.89898323734599,168.0,-20191
-2026-12-18T23:18:59Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.5e-05,8.0,-4.279446428588907,9.450000000000001,40.024094260537304,-30.5740942605373,168.0,-19536
-2026-12-18T23:18:59Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.614020690585363,21.0,40.13185958975143,-19.13185958975143,168.0,-19830
-2026-12-18T23:18:59Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.7e-05,8.0,-7.1979880322603496,14.07,41.90802537807344,-27.83802537807344,168.0,-20736
-2026-12-18T23:18:59Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.894839337876821,21.0,42.597065414723026,-21.597065414723026,168.0,-21339
-2026-12-18T23:18:59Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.363826450600298,21.0,44.18366352904503,-23.183663529045027,168.0,-21339
-2026-12-18T23:18:59Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.6716532412723915,21.0,55.34919642745223,-34.34919642745223,168.0,-21958
-2026-12-18T23:18:59Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.2e-05,8.0,-7.436787307882886,15.12,44.95908813782791,-29.839088137827915,168.0,-21957
-2026-12-18T23:18:59Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-1.2e-05,8.0,-6.414779652317293,-2.52,42.56673537715571,-45.08673537715571,168.0,-22843
-2026-12-18T23:18:59Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.261800219538818,21.0,63.341915453940146,-42.341915453940146,168.0,-23763
-2026-12-18T23:18:59Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.36770451047863,21.0,44.735969756185355,-23.735969756185355,168.0,-24057
-2026-12-18T23:18:59Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.3e-05,8.0,-6.172839506172201,11.13,52.3463722393102,-41.216372239310196,168.0,-24653
-2026-12-18T23:18:59Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.227203985408325,21.0,41.780088046858076,-20.780088046858076,168.0,-24653
-2026-12-18T23:18:59Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-2.3e-05,8.0,-9.29512006196731,-4.83,52.396376070650604,-57.2263760706506,168.0,-25260
-2026-12-18T23:18:59Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.186776434268678,21.0,47.4612730973163,-26.4612730973163,168.0,-27048
-2026-12-18T23:18:59Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.4051247126920536,21.0,43.40570465388678,-22.40570465388678,168.0,-26475
-2026-12-18T23:18:59Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.7e-05,8.0,-8.329862557266976,7.77,51.10879822490742,-43.33879822490742,168.0,-27378
-2026-12-18T23:18:59Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.476839737409872,21.0,50.10172887603294,-29.101728876032936,168.0,-27378
-2026-12-18T23:18:59Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,2.3243201363576382,21.0,66.3386940729602,-45.338694072960195,168.0,-28295
-2026-12-18T23:18:59Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.907190100277292,21.0,44.694043507546155,-23.694043507546155,168.0,-28295
-2026-12-18T23:18:59Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-22.03567681007268,21.0,67.29617062401968,-46.29617062401968,168.0,-28898
-2026-12-18T23:18:59Z,bitget->gate,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.1399999999999996e-05,,,,,,,
-2026-12-18T23:18:59Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.67988298735e-05,,,,,,,
-2026-12-18T23:18:59Z,gate->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.6878258185000005e-05,,,,,,,
-2026-12-18T23:18:59Z,gate->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.100000000000001e-05,,,,,,,
-2026-12-18T23:18:59Z,gate->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.5000000000000094e-06,,,,,,,
-2026-12-18T23:18:59Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:18:59Z,gate->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.09e-05,,,,,,,
-2026-12-18T23:18:59Z,bitget->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.181041366480001e-05,,,,,,,
-2026-12-18T23:18:59Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.000142,,,,,,,
-2026-12-18T23:18:59Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.23e-05,,,,,,,
-2026-12-18T23:18:59Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001384148172169,,,,,,,
-2026-12-18T23:18:59Z,okx->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.45770594992e-05,,,,,,,
-2026-12-18T23:18:59Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.000123,,,,,,,
-2026-12-18T23:18:59Z,okx->gate,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),2.853010435800005e-06,,,,,,,
-2026-12-18T23:18:59Z,gate->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.900000000000005e-06,,,,,,,
-2026-12-18T23:18:59Z,gate->bitget,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.000107,,,,,,,
-2026-12-18T23:18:59Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),3.86e-05,,,,,,,
-2026-12-18T23:18:59Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.790000000000001e-05,,,,,,,
-2026-12-18T23:18:59Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:18:59Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:24:00Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.84915100746e-05,8.0,-4.867913978258143,14.383217115665998,40.04386576022284,-25.660648644556844,168.0,521
-2026-12-18T23:24:00Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.34241426381e-05,8.0,-4.5553424594235725,4.9190699540009994,40.13206899969632,-35.21299904569533,168.0,134
-2026-12-18T23:24:00Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.69425265472e-05,8.0,-5.2042674993502125,18.257930574912002,43.47041494966531,-25.21248437475331,168.0,-838
-2026-12-18T23:24:00Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.197842895198201,21.0,42.59959723813334,-21.59959723813334,168.0,-1733
-2026-12-18T23:24:00Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.094021568422866,21.0,44.18848172131757,-23.188481721317572,168.0,-1734
-2026-12-18T23:24:00Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.677543186181968,21.0,55.36098536827844,-34.36098536827844,168.0,-2566
-2026-12-18T23:24:00Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.619776582541537,21.0,43.31098455302066,-22.31098455302066,168.0,-2768
-2026-12-18T23:24:00Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.87720423696e-05,8.0,-7.050378156645554,14.442128897616001,43.84656522913063,-29.40443633151463,168.0,-3464
-2026-12-18T23:24:00Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.1528614322e-06,8.0,-8.569714628503533,1.502100900762,43.4293559113765,-41.927255010614495,168.0,-3862
-2026-12-18T23:24:00Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.691375623663735,21.0,47.13012659026134,-26.13012659026134,168.0,-4557
-2026-12-18T23:24:00Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.06316174945e-05,8.0,-6.734951592535232,14.832639673845,42.24536211536966,-27.412722441524657,168.0,-5957
-2026-12-18T23:24:00Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.21384825872e-05,8.0,-6.759761629456795,6.7490813433120005,40.711794515133775,-33.962713171821775,168.0,-5761
-2026-12-18T23:24:00Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.652605459056769,21.0,49.30665470568942,-28.306654705689418,168.0,-6661
-2026-12-18T23:24:00Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.18470586732e-05,8.0,-8.104561710446934,19.287882321372,43.344948443035506,-24.057066121663507,168.0,-7464
-2026-12-18T23:24:00Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.1120388514946935,21.0,43.408897444573576,-22.408897444573576,168.0,-7666
-2026-12-18T23:24:00Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.13523461453e-05,8.0,-11.084938340031325,4.483992690513,45.54554447542177,-41.06155178490877,168.0,-8965
-2026-12-18T23:24:00Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.975912475867373,21.0,44.59740548733646,-23.59740548733646,168.0,-8772
-2026-12-18T23:24:00Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.206843044458399,21.0,46.20780676513702,-25.207806765137022,168.0,-9463
-2026-12-18T23:24:00Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.278074866311821,21.0,48.557980708382594,-27.557980708382594,168.0,-9768
-2026-12-18T23:24:00Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-21.019442984760992,21.0,61.041580365471575,-40.041580365471575,168.0,-10961
-2026-12-18T23:24:00Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.32e-05,8.0,-4.648424523949757,19.572000000000003,40.043863258668424,-20.47186325866842,168.0,-12103
-2026-12-18T23:24:00Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.17e-05,8.0,-6.533769357940367,17.157,40.132038490112855,-22.975038490112855,168.0,-12514
-2026-12-18T23:24:00Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.87e-05,8.0,-3.4695116662319947,8.127,43.47011375068753,-35.34311375068753,168.0,-12923
-2026-12-18T23:24:00Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.71e-05,8.0,-6.495615459565229,18.291,42.599090592725155,-24.308090592725154,168.0,-13333
-2026-12-18T23:24:00Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.53e-05,8.0,-6.280749502775018,20.012999999999998,44.18848208871822,-24.17548208871822,168.0,-13761
-2026-12-18T23:24:00Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.8372985418266836,21.0,49.212462602911735,-28.212462602911735,168.0,-14177
-2026-12-18T23:24:00Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.92e-05,8.0,-4.964832436905597,6.132000000000001,43.31071035144793,-37.17871035144793,168.0,-14609
-2026-12-18T23:24:00Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.68e-05,8.0,-5.768491219074745,9.828,43.84640069487002,-34.018400694870024,168.0,-15023
-2026-12-18T23:24:00Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4.54e-05,8.0,-17.13796058269046,-9.534,64.02256620732445,-73.55656620732445,168.0,-15433
-2026-12-18T23:24:00Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.73e-05,8.0,-5.941064638782523,18.333,47.130690255791386,-28.797690255791387,168.0,-15860
-2026-12-18T23:24:00Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-6.88e-05,8.0,-5.893909626718541,-14.448,45.05291564167728,-59.50091564167728,168.0,-16269
-2026-12-18T23:24:00Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.38e-05,8.0,-6.938267212242,9.198,43.914141365753736,-34.716141365753735,168.0,-16718
-2026-12-18T23:24:00Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.84934903905821,21.0,49.302808782598646,-28.302808782598646,168.0,-17162
-2026-12-18T23:24:00Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.7190274025462635,21.0,45.148005915439015,-24.148005915439015,168.0,-17572
-2026-12-18T23:24:00Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.49e-05,8.0,-5.1120388514946935,19.929000000000002,43.408897444573576,-23.479897444573574,168.0,-17982
-2026-12-18T23:24:00Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-6.56e-05,8.0,-11.078797950421215,-13.775999999999998,45.542470872605826,-59.31847087260582,168.0,-18404
-2026-12-18T23:24:00Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.07e-05,8.0,-8.273960009193004,12.747,45.51673461838751,-32.76973461838751,168.0,-18814
-2026-12-18T23:24:00Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.9e-06,8.0,-7.757350089210302,1.659,46.207084535320355,-44.548084535320356,168.0,-19224
-2026-12-18T23:24:00Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.9940119760485384,21.0,49.41000811878898,-28.41000811878898,168.0,-19634
-2026-12-18T23:24:00Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-20.997375328085653,21.0,65.21894126727129,-44.21894126727129,168.0,-20066
-2026-12-18T23:24:00Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.2e-05,8.0,-4.535922101869261,8.82,40.024131364296274,-31.204131364296273,168.0,-19525
-2026-12-18T23:24:00Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.620904310972396,21.0,40.13205635549644,-19.132056355496438,168.0,-20121
-2026-12-18T23:24:00Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.7e-05,8.0,-6.158383207562901,14.07,41.908338315171655,-27.838338315171654,168.0,-20121
-2026-12-18T23:24:00Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.8973692757393597,21.0,42.59875269747509,-21.598752697475092,168.0,-21048
-2026-12-18T23:24:00Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.37433267036447,21.0,44.188921040824674,-23.188921040824674,168.0,-22230
-2026-12-18T23:24:00Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.6716532412723915,21.0,55.34919642745223,-34.34919642745223,168.0,-22847
-2026-12-18T23:24:00Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.5e-05,8.0,-7.44786494538241,15.749999999999998,44.96647689774085,-29.216476897740847,168.0,-22847
-2026-12-18T23:24:00Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-1.1e-05,8.0,-5.7729313662602255,-2.31,43.849361932774215,-46.15936193277422,168.0,-23453
-2026-12-18T23:24:00Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.775841665665697,21.0,64.02762173962799,-43.02762173962799,168.0,-23454
-2026-12-18T23:24:00Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.315514373961053,21.0,47.1295610441708,-26.1295610441708,168.0,-24061
-2026-12-18T23:24:00Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.7e-05,8.0,-7.577883805781616,11.97,46.17499767783365,-34.20499767783365,168.0,-24370
-2026-12-18T23:24:00Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.049283871539801,21.0,42.13611830717391,-21.13611830717391,168.0,-24975
-2026-12-18T23:24:00Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-1.7e-05,8.0,-9.30376802605104,-3.5700000000000003,52.40791205833327,-55.97791205833327,168.0,-25275
-2026-12-18T23:24:00Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-0.7720020586721166,21.0,45.66138816581016,-24.66138816581016,168.0,-26183
-2026-12-18T23:24:00Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.814890535820073,21.0,43.40860712803034,-22.40860712803034,168.0,-26183
-2026-12-18T23:24:00Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.7e-05,8.0,-9.695290858724448,7.77,48.31293758998608,-40.54293758998608,168.0,-26795
-2026-12-18T23:24:00Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.570338710419458,21.0,50.112703988922085,-29.112703988922085,168.0,-27715
-2026-12-18T23:24:00Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-12.416576129133938,21.0,71.06073570142976,-50.06073570142976,168.0,-27711
-2026-12-18T23:24:00Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.2078699743376404,21.0,48.98217317790001,-27.98217317790001,168.0,-28599
-2026-12-18T23:24:00Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-21.533613445376965,21.0,68.37721224602306,-47.37721224602306,168.0,-28908
-2026-12-18T23:24:00Z,bitget->gate,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.1200000000000004e-05,,,,,,,
-2026-12-18T23:24:00Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.657585736190001e-05,,,,,,,
-2026-12-18T23:24:00Z,gate->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.82425265472e-05,,,,,,,
-2026-12-18T23:24:00Z,gate->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.2900000000000002e-05,,,,,,,
-2026-12-18T23:24:00Z,gate->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.700000000000006e-06,,,,,,,
-2026-12-18T23:24:00Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:24:00Z,gate->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.08e-05,,,,,,,
-2026-12-18T23:24:00Z,bitget->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.97720423696e-05,,,,,,,
-2026-12-18T23:24:00Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001454,,,,,,,
-2026-12-18T23:24:00Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.270000000000001e-05,,,,,,,
-2026-12-18T23:24:00Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001394316174945,,,,,,,
-2026-12-18T23:24:00Z,okx->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.78615174128e-05,,,,,,,
-2026-12-18T23:24:00Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.000117,,,,,,,
-2026-12-18T23:24:00Z,okx->gate,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.152941326800009e-06,,,,,,,
-2026-12-18T23:24:00Z,gate->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.100000000000002e-06,,,,,,,
-2026-12-18T23:24:00Z,gate->bitget,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001026,,,,,,,
-2026-12-18T23:24:00Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),3.9300000000000007e-05,,,,,,,
-2026-12-18T23:24:00Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.21e-05,,,,,,,
-2026-12-18T23:24:00Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:24:00Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:29:01Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.66161013487e-05,8.0,-5.468730346750439,13.989381283226999,40.04376181212372,-26.054380528896722,168.0,716
-2026-12-18T23:29:01Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.40240256399e-05,8.0,-5.728112191989432,5.045045384379,40.131718475763705,-35.086673091384704,168.0,10
-2026-12-18T23:29:01Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.82685056198e-05,8.0,-5.188964801522422,18.536386180158,43.46020784549529,-24.92382166533729,168.0,-530
-2026-12-18T23:29:01Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.480461408852056,21.0,42.59302503580688,-21.593025035806882,168.0,-984
-2026-12-18T23:29:01Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.0887728459517696,21.0,44.17798208025765,-23.17798208025765,168.0,-1983
-2026-12-18T23:29:01Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.6599004212940525,21.0,55.32567274785686,-34.32567274785686,168.0,-2585
-2026-12-18T23:29:01Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.43064729194165,21.0,44.954992763020286,-23.954992763020286,168.0,-3285
-2026-12-18T23:29:01Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.88288866378e-05,8.0,-5.757420675537306,14.454066193938,43.83901749454651,-29.38495130060851,168.0,-3981
-2026-12-18T23:29:01Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.59052394895e-05,8.0,-6.841700162489861,3.3401002927950003,46.84287118519608,-43.50277089240108,168.0,-3988
-2026-12-18T23:29:01Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.468576162861009,21.0,44.73653155404174,-23.73653155404174,168.0,-4779
-2026-12-18T23:29:01Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.37445246037e-05,8.0,-6.719865602687891,15.486350166777001,42.24033175888669,-26.75398159210969,168.0,-5381
-2026-12-18T23:29:01Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.400821021e-05,8.0,-6.223992602341077,7.1417241441,41.778505099008356,-34.63678095490835,168.0,-6177
-2026-12-18T23:29:01Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.832559579078138,21.0,49.28840739917579,-28.28840739917579,168.0,-6484
-2026-12-18T23:29:01Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.48073691923e-05,8.0,-3.8369549925176827,19.909547530382998,40.5116921848344,-20.602144654451404,168.0,-7384
-2026-12-18T23:29:01Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.790595025888413,21.0,43.39645110081915,-22.39645110081915,168.0,-7690
-2026-12-18T23:29:01Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.92809820026e-05,8.0,-6.9022639425719845,6.149006220545999,48.2846236972281,-42.1356174766821,168.0,-7986
-2026-12-18T23:29:01Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.585262964830195,21.0,43.668631057489236,-22.668631057489236,168.0,-9283
-2026-12-18T23:29:01Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.424674519527439,21.0,44.65056224718572,-23.650562247185718,168.0,-9181
-2026-12-18T23:29:01Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.523332623054936,21.0,48.52696808162899,-27.526968081628993,168.0,-9982
-2026-12-18T23:29:01Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.487676979550331,21.0,60.986364643591045,-39.986364643591045,168.0,-11184
-2026-12-18T23:29:01Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.3e-05,8.0,-4.043852851844942,19.529999999999998,40.043726171025455,-20.513726171025457,168.0,-11943
-2026-12-18T23:29:01Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.44e-05,8.0,-6.250843041333276,17.724,40.1316378508468,-22.4076378508468,168.0,-12359
-2026-12-18T23:29:01Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.19e-05,8.0,-8.643789437289273,8.799000000000001,43.45901136959231,-34.66001136959231,168.0,-12772
-2026-12-18T23:29:01Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.71e-05,8.0,-6.477942605429554,18.291,42.59201686100893,-24.30101686100893,168.0,-13185
-2026-12-18T23:29:01Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.349859096127288,21.0,44.17667400833803,-23.176674008338033,168.0,-13601
-2026-12-18T23:29:01Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.746025665580579,21.0,49.96418259279588,-28.96418259279588,168.0,-14364
-2026-12-18T23:29:01Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.56e-05,8.0,-8.254230293025522,7.476,43.30305588925316,-35.82705588925316,168.0,-14775
-2026-12-18T23:29:01Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.47e-05,8.0,1.9193857965449368,11.487,43.83852603743289,-32.35152603743289,168.0,-15188
-2026-12-18T23:29:01Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-3.84e-05,8.0,-19.66988796716196,-8.064,58.848385623313085,-66.91238562331309,168.0,-15602
-2026-12-18T23:29:01Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.89e-05,8.0,-2.3679848448987517,18.669,49.4730611156583,-30.804061115658296,168.0,-16017
-2026-12-18T23:29:01Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-6.46e-05,8.0,-7.838526357046849,-13.566,43.360686096485644,-56.926686096485646,168.0,-16506
-2026-12-18T23:29:01Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.5e-05,8.0,-6.224435354793556,9.450000000000001,43.91272375287662,-34.46272375287662,168.0,-16920
-2026-12-18T23:29:01Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.741136398824455,21.0,49.29416140799479,-28.294161407994793,168.0,-17333
-2026-12-18T23:29:01Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.557871850621396,21.0,45.116398139478285,-24.116398139478285,168.0,-17753
-2026-12-18T23:29:01Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-1.6982253545039239,21.0,43.3967391549288,-22.396739154928802,168.0,-18171
-2026-12-18T23:29:01Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-5.02e-05,8.0,-12.420645873585379,-10.542,48.283863122357204,-58.825863122357205,168.0,-18582
-2026-12-18T23:29:01Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.34e-05,8.0,-5.961661927909034,13.314,48.25625017468227,-34.94225017468227,168.0,-19059
-2026-12-18T23:29:01Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.3e-06,8.0,-5.4242541650528775,0.6930000000000001,47.75061672158679,-47.05761672158679,168.0,-19471
-2026-12-18T23:29:01Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-1.0658708164579256,21.0,45.54266458978118,-24.542664589781182,168.0,-20014
-2026-12-18T23:29:01Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-19.907795473597112,21.0,67.26314701022858,-46.26314701022858,168.0,-20442
-2026-12-18T23:29:01Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4e-05,8.0,-4.519674911475091,8.4,40.02406816391217,-31.62406816391217,168.0,-20097
-2026-12-18T23:29:01Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.80577746617028,21.0,40.13169678893821,-19.131696788938207,168.0,-19787
-2026-12-18T23:29:01Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.7e-05,8.0,-4.755317309355078,14.07,43.6314154864205,-29.5614154864205,168.0,-20389
-2026-12-18T23:29:01Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.8877729540587325,21.0,42.59235265794449,-21.592352657944488,168.0,-22227
-2026-12-18T23:29:01Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.309941520469154,21.0,46.26719199852741,-25.26719199852741,168.0,-21908
-2026-12-18T23:29:01Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,0.0,21.0,55.33154465312637,-34.33154465312637,168.0,-22228
-2026-12-18T23:29:01Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.8e-05,8.0,-7.43064729194165,16.38,44.954992763020286,-28.574992763020287,168.0,-22816
-2026-12-18T23:29:01Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-6e-06,8.0,-2.558689950743487,-1.26,42.55901737923807,-43.81901737923807,168.0,-22815
-2026-12-18T23:29:01Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-13.69159678247689,21.0,63.641469054365096,-42.641469054365096,168.0,-23731
-2026-12-18T23:29:01Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.919962112244104,21.0,47.105357203122054,-26.105357203122054,168.0,-24943
-2026-12-18T23:29:01Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.5e-05,8.0,-8.676182479707695,11.55,46.15777686630931,-34.60777686630931,168.0,-24942
-2026-12-18T23:29:01Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.6904063305751595,21.0,42.13491484773674,-21.134914847736738,168.0,-25526
-2026-12-18T23:29:01Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-1.1e-05,8.0,-9.286488159726547,-2.31,52.384861513716366,-54.69486151371637,168.0,-25526
-2026-12-18T23:29:01Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.558199027881125,21.0,47.67525168934039,-26.675251689340392,168.0,-26153
-2026-12-18T23:29:01Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.245202920699631,21.0,45.094964680906365,-24.094964680906365,168.0,-26743
-2026-12-18T23:29:01Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.4e-05,8.0,-9.663169519601444,9.24,48.28538722149041,-39.04538722149041,168.0,-26742
-2026-12-18T23:29:01Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.461580781221281,21.0,48.25339031107937,-27.25339031107937,168.0,-27349
-2026-12-18T23:29:01Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.20251201736477,21.0,64.81967182744597,-43.81967182744597,168.0,-27968
-2026-12-18T23:29:01Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.754475703326767,21.0,48.951652079667866,-27.951652079667866,168.0,-28282
-2026-12-18T23:29:01Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-17.295597484275895,21.0,68.31459946976616,-47.314599469766165,168.0,-29481
-2026-12-18T23:29:01Z,bitget->gate,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.2999999999999994e-05,,,,,,,
-2026-12-18T23:29:01Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.59759743601e-05,,,,,,,
-2026-12-18T23:29:01Z,gate->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.63685056198e-05,,,,,,,
-2026-12-18T23:29:01Z,gate->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.2900000000000002e-05,,,,,,,
-2026-12-18T23:29:01Z,okx->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:29:01Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:29:01Z,gate->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.440000000000001e-05,,,,,,,
-2026-12-18T23:29:01Z,bitget->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.48288866378e-05,,,,,,,
-2026-12-18T23:29:01Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001384,,,,,,,
-2026-12-18T23:29:01Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.1099999999999999e-05,,,,,,,
-2026-12-18T23:29:01Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001383445246037,,,,,,,
-2026-12-18T23:29:01Z,okx->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.599178979e-05,,,,,,,
-2026-12-18T23:29:01Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.000111,,,,,,,
-2026-12-18T23:29:01Z,okx->gate,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.192630807700007e-06,,,,,,,
-2026-12-18T23:29:01Z,okx->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:29:01Z,gate->bitget,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.42e-05,,,,,,,
-2026-12-18T23:29:01Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),3.660000000000001e-05,,,,,,,
-2026-12-18T23:29:01Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.67e-05,,,,,,,
-2026-12-18T23:29:01Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:29:01Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:34:02Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.38884482208e-05,8.0,-6.775963689578113,13.416574126368,40.0437307156792,-26.627156589311205,168.0,659
-2026-12-18T23:34:02Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.37713215299e-05,8.0,-4.5474766447506365,4.991977521279001,40.13184090122763,-35.139863379948636,168.0,-38
-2026-12-18T23:34:02Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.8124811018e-05,8.0,-5.190760446405207,18.506210313780002,43.46140556384606,-24.955195250066055,168.0,-636
-2026-12-18T23:34:02Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.482141699616362,21.0,42.59369758815569,-21.593697588155692,168.0,-938
-2026-12-18T23:34:02Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.0874647740320995,21.0,44.17536538996245,-23.17536538996245,168.0,-1637
-2026-12-18T23:34:02Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-15.30807500956577,21.0,55.31980983134824,-34.31980983134824,168.0,-2342
-2026-12-18T23:34:02Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.080402839690693,21.0,44.954447524467135,-23.954447524467135,168.0,-2848
-2026-12-18T23:34:02Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.63768134425e-05,8.0,-6.386919588682316,13.939130822925001,45.11035204719493,-31.171221224269928,168.0,-4135
-2026-12-18T23:34:02Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.43338969942e-05,8.0,-9.412972787952167,3.010118368782,45.1359612941192,-42.125842925337196,168.0,-3839
-2026-12-18T23:34:02Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.31353919239941,21.0,47.127867091788715,-26.127867091788715,168.0,-4837
-2026-12-18T23:34:02Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.69787961084e-05,8.0,-5.593310400759943,16.165547182763998,43.35629926675426,-27.190752083990265,168.0,-5836
-2026-12-18T23:34:02Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.37987085951e-05,8.0,-6.2246567546409,7.097728804971,41.06730556071115,-33.96957675574015,168.0,-5939
-2026-12-18T23:34:02Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.744733581166452,21.0,49.29608139291139,-28.29608139291139,168.0,-6634
-2026-12-18T23:34:02Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.34570866023e-05,8.0,-3.1860933397909186,19.625988186483,40.764743636959906,-21.138755450476907,168.0,-6844
-2026-12-18T23:34:02Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.791748026147015,21.0,43.397027992859,-22.397027992859,168.0,-7636
-2026-12-18T23:34:02Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.19917850683e-05,8.0,-9.641873278235513,6.718274864343,48.26712153686634,-41.54884667252334,168.0,-8637
-2026-12-18T23:34:02Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.587366392952985,21.0,43.67031418613369,-22.670314186133687,168.0,-8944
-2026-12-18T23:34:02Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.412929167953884,21.0,44.64049116312266,-23.64049116312266,168.0,-9023
-2026-12-18T23:34:02Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.519701810435487,21.0,48.523334171045555,-27.523334171045555,168.0,-10139
-2026-12-18T23:34:02Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.465724751440586,21.0,60.94241411759935,-39.94241411759935,168.0,-10133
-2026-12-18T23:34:02Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9e-05,8.0,-9.633038043945774,18.900000000000002,40.043708309699426,-21.143708309699424,168.0,-11832
-2026-12-18T23:34:02Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.53e-05,8.0,-5.930279678579842,17.913,40.13182309184072,-22.218823091840722,168.0,-12250
-2026-12-18T23:34:02Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.01e-05,8.0,-3.460506964269028,8.421,43.461105926963526,-35.04010592696353,168.0,-12675
-2026-12-18T23:34:02Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.53e-05,8.0,-5.185713359693311,17.913,42.59352931923446,-24.680529319234463,168.0,-13091
-2026-12-18T23:34:02Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.9e-05,8.0,-2.0870291140551167,20.79,44.17449388808791,-23.38449388808791,168.0,-13529
-2026-12-18T23:34:02Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.8891610532750835,21.0,49.1908250997989,-28.1908250997989,168.0,-13945
-2026-12-18T23:34:02Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.51e-05,8.0,-3.302782594336584,7.3709999999999996,43.30332819317954,-35.932328193179536,168.0,-14360
-2026-12-18T23:34:02Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.69e-05,8.0,-5.745658835546452,11.949000000000002,43.83117325868158,-31.88217325868158,168.0,-14777
-2026-12-18T23:34:02Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4.69e-05,8.0,-16.254598340321724,-9.849,62.270991637528,-72.119991637528,168.0,-15343
-2026-12-18T23:34:02Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.92e-05,8.0,-7.125044531528513,18.732,44.75172310290303,-26.01972310290303,168.0,-15758
-2026-12-18T23:34:02Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-6.25e-05,8.0,-6.432306960874046,-13.125,41.67871314115634,-54.80371314115634,168.0,-16175
-2026-12-18T23:34:02Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.16e-05,8.0,-6.580117375066807,8.736,43.91273642006116,-35.17673642006116,168.0,-16592
-2026-12-18T23:34:02Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,3.100294527982328,21.0,46.19962817124732,-25.19962817124732,168.0,-17018
-2026-12-18T23:34:02Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-12.733987011335213,21.0,45.09684202804582,-24.09684202804582,168.0,-17437
-2026-12-18T23:34:02Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.789442417041158,21.0,43.39587440468463,-22.395874404684633,168.0,-17888
-2026-12-18T23:34:02Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4.49e-05,8.0,-12.393280088128789,-9.429,48.265604147202964,-57.694604147202966,168.0,-18341
-2026-12-18T23:34:02Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.69e-05,8.0,-5.963302752293176,11.949000000000002,48.258522989259006,-36.30952298925901,168.0,-18776
-2026-12-18T23:34:02Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.2e-06,8.0,-4.640012373366975,1.5119999999999998,46.18740115479956,-44.67540115479956,168.0,-19221
-2026-12-18T23:34:02Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.732694355697568,21.0,44.6862083206382,-23.6862083206382,168.0,-19665
-2026-12-18T23:34:02Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-12.54967580004207,21.0,71.4004715436649,-50.40047154366491,168.0,-20088
-2026-12-18T23:34:02Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.7e-05,8.0,-4.176684573348188,7.77,40.024044458430694,-32.2540444584307,168.0,-19347
-2026-12-18T23:34:02Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.349788936376386,21.0,40.13184046609839,-19.13184046609839,168.0,-20270
-2026-12-18T23:34:02Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.6e-05,8.0,-6.833318917047748,13.860000000000001,41.903067865955585,-28.043067865955585,168.0,-20268
-2026-12-18T23:34:02Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.891302937932828,21.0,42.59470689639538,-21.59470689639538,168.0,-20890
-2026-12-18T23:34:02Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.435145570280024,21.0,44.17623834836079,-23.17623834836079,168.0,-21768
-2026-12-18T23:34:02Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.654037504782885,21.0,55.31393792607874,-34.31393792607874,168.0,-22690
-2026-12-18T23:34:02Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.8e-05,8.0,-5.779392338176592,16.38,44.95471973817987,-28.57471973817987,168.0,-22690
-2026-12-18T23:34:02Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4e-06,8.0,-5.110841372260033,-0.84,42.55607403753716,-43.39607403753716,168.0,-23579
-2026-12-18T23:34:02Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.080276781051941,21.0,62.10494724890083,-41.10494724890083,168.0,-23579
-2026-12-18T23:34:02Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.9382422802845,21.0,47.12730208328781,-26.12730208328781,168.0,-23579
-2026-12-18T23:34:02Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.4e-05,8.0,-5.594405594406826,11.339999999999998,46.71391301114407,-35.373913011144076,168.0,-24496
-2026-12-18T23:34:02Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.157481015132248,21.0,42.49091966259785,-21.490919662597847,168.0,-24198
-2026-12-18T23:34:02Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1e-06,8.0,-9.292240978783228,0.21,52.39253550676249,-52.18253550676249,168.0,-25099
-2026-12-18T23:34:02Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.48329507778722,21.0,45.35591650863088,-24.355916508630877,168.0,-25418
-2026-12-18T23:34:02Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.942275042444267,21.0,45.094388082886574,-24.094388082886574,168.0,-26614
-2026-12-18T23:34:02Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.3e-05,8.0,-12.396694214875659,9.03,48.26788211600247,-39.23788211600247,168.0,-26317
-2026-12-18T23:34:02Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.091743119265972,21.0,49.176165493161434,-28.176165493161434,168.0,-27827
-2026-12-18T23:34:02Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-15.467904098994678,21.0,67.8661900491414,-46.866190049141395,168.0,-27826
-2026-12-18T23:34:02Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.17941615171369,21.0,44.688096451608644,-23.688096451608644,168.0,-27826
-2026-12-18T23:34:02Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-19.351464435145573,21.0,70.35298126199218,-49.352981261992184,168.0,-29339
-2026-12-18T23:34:02Z,bitget->gate,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.300000000000001e-05,,,,,,,
-2026-12-18T23:34:02Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.62286784701e-05,,,,,,,
-2026-12-18T23:34:02Z,gate->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.8024811018000004e-05,,,,,,,
-2026-12-18T23:34:02Z,gate->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.4700000000000005e-05,,,,,,,
-2026-12-18T23:34:02Z,gate->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.0000000000000108e-06,,,,,,,
-2026-12-18T23:34:02Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:34:02Z,gate->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.49e-05,,,,,,,
-2026-12-18T23:34:02Z,bitget->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.037681344250001e-05,,,,,,,
-2026-12-18T23:34:02Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001469,,,,,,,
-2026-12-18T23:34:02Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.0800000000000005e-05,,,,,,,
-2026-12-18T23:34:02Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001394787961084,,,,,,,
-2026-12-18T23:34:02Z,okx->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.62012914049e-05,,,,,,,
-2026-12-18T23:34:02Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.900000000000001e-05,,,,,,,
-2026-12-18T23:34:02Z,okx->gate,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.542913397700011e-06,,,,,,,
-2026-12-18T23:34:02Z,okx->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:34:02Z,gate->bitget,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.79e-05,,,,,,,
-2026-12-18T23:34:02Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.3100000000000004e-05,,,,,,,
-2026-12-18T23:34:02Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.28e-05,,,,,,,
-2026-12-18T23:34:02Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:34:02Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:39:02Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.32137217851e-05,8.0,-5.361562176138257,13.274881574871,40.043601628167075,-26.768720053296075,168.0,756
-2026-12-18T23:39:02Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.38707170935e-05,8.0,-4.341234160250007,5.012850589635001,40.13158111773355,-35.11873052809855,168.0,-576
-2026-12-18T23:39:02Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.87140826224e-05,8.0,-5.18627366237423,18.629957350704,43.45841282129788,-24.828455470593877,168.0,-471
-2026-12-18T23:39:02Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.2429627707875053,21.0,43.89197613371391,-22.89197613371391,168.0,-1461
-2026-12-18T23:39:02Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.171446449057203,21.0,44.17231686041735,-23.172316860417347,168.0,-1575
-2026-12-18T23:39:02Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.476664116295554,21.0,62.96211924302327,-41.96211924302327,168.0,-2372
-2026-12-18T23:39:02Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.074410163338875,21.0,44.95117681111111,-23.95117681111111,168.0,-2377
-2026-12-18T23:39:02Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.68409630637e-05,8.0,-7.017991578409655,14.036602243377,43.828891529954085,-29.792289286577084,168.0,-3972
-2026-12-18T23:39:02Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.17271610481e-05,8.0,-10.266062109676177,2.462703820101,43.423779042200586,-40.96107522209959,168.0,-4369
-2026-12-18T23:39:02Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.323424494648402,21.0,47.13634491277376,-26.136344912773758,168.0,-5269
-2026-12-18T23:39:02Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.93349800359e-05,8.0,-5.588621566490204,16.660345807539002,43.353485441449926,-26.693139633910924,168.0,-5076
-2026-12-18T23:39:02Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.32217392023e-05,8.0,-6.226428520600402,6.976565232483,41.06760941819171,-34.09104418570871,168.0,-5767
-2026-12-18T23:39:02Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.289363678587348,21.0,46.1957882027965,-25.1957882027965,168.0,-6068
-2026-12-18T23:39:02Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.54459905111e-05,8.0,-5.615754744675572,20.043658007331,44.08432869804339,-24.040670690712393,168.0,-7078
-2026-12-18T23:39:02Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.475294516483434,21.0,43.39155563754031,-22.391555637540307,168.0,-8074
-2026-12-18T23:39:02Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.63444109558e-05,8.0,-6.887052341597588,7.632326300718,48.26636137706782,-40.63403507634982,168.0,-8475
-2026-12-18T23:39:02Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.424081126968906,21.0,45.506945185212324,-24.506945185212324,168.0,-9075
-2026-12-18T23:39:02Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.96378830083777,21.0,44.64360393703454,-23.64360393703454,168.0,-9670
-2026-12-18T23:39:02Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.50882790895624,21.0,48.51245099940101,-27.51245099940101,168.0,-10075
-2026-12-18T23:39:02Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.45478306325065,21.0,60.920507814690495,-39.920507814690495,168.0,-10867
-2026-12-18T23:39:02Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.8e-05,8.0,-6.081511876929735,18.48,40.04360833148172,-21.56360833148172,168.0,-11965
-2026-12-18T23:39:02Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.64e-05,8.0,-3.749518976184918,18.144,40.1315867433165,-21.9875867433165,168.0,-12449
-2026-12-18T23:39:02Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.15e-05,8.0,-5.18627366237423,8.715,43.45841282129788,-34.74341282129788,168.0,-12876
-2026-12-18T23:39:02Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.64e-05,8.0,-5.838090295797738,18.144,43.89281804626535,-25.74881804626535,168.0,-13296
-2026-12-18T23:39:02Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.99e-05,8.0,-6.2532569046380715,20.979,44.17014219274055,-23.19114219274055,168.0,-13710
-2026-12-18T23:39:02Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.972650422675473,21.0,48.41906064673586,-27.419060646735858,168.0,-14128
-2026-12-18T23:39:02Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.75e-05,8.0,-4.950086626515082,7.874999999999999,43.30087493410999,-35.42587493410999,168.0,-14543
-2026-12-18T23:39:02Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.59e-05,8.0,-10.204081632652073,11.738999999999999,45.10464655729447,-33.365646557294475,168.0,-14963
-2026-12-18T23:39:02Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4.61e-05,8.0,-14.546076837513855,-9.681000000000001,58.84926374004482,-68.53026374004482,168.0,-15379
-2026-12-18T23:39:02Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.68e-05,8.0,-5.9453032104617165,18.228,47.13577855885311,-28.90777855885311,168.0,-15795
-2026-12-18T23:39:02Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-5.94e-05,8.0,-7.264599050014198,-12.474,44.4713349964049,-56.945334996404895,168.0,-16210
-2026-12-18T23:39:02Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.06e-05,8.0,-8.714209496711867,8.526,43.91281244210789,-35.386812442107896,168.0,-16626
-2026-12-18T23:39:02Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.83926912356814,21.0,49.29416259859095,-28.29416259859095,168.0,-17041
-2026-12-18T23:39:02Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.933129147526975,21.0,47.659249902082756,-26.659249902082756,168.0,-17455
-2026-12-18T23:39:02Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-1.6950589032971308,21.0,43.39040517777308,-22.390405177773083,168.0,-17919
-2026-12-18T23:39:02Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4.11e-05,8.0,-9.639217846322268,-8.631,48.26484398740444,-56.89584398740444,168.0,-18348
-2026-12-18T23:39:02Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.72e-05,8.0,-10.089429030037955,12.012,45.50425128355511,-33.492251283555106,168.0,-18763
-2026-12-18T23:39:02Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.1e-06,8.0,-4.642884779076928,0.44099999999999995,46.19123191850447,-45.75023191850447,168.0,-19179
-2026-12-18T23:39:02Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.594341629440059,21.0,44.680136085643184,-23.680136085643184,168.0,-19636
-2026-12-18T23:39:02Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.6130128037638034,21.0,51.499988184756425,-30.499988184756425,168.0,-20056
-2026-12-18T23:39:02Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.4e-05,8.0,-5.068091095696836,7.140000000000001,40.02399427860811,-32.88399427860811,168.0,-18958
-2026-12-18T23:39:02Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.211620783031167,21.0,40.13164087638095,-19.13164087638095,168.0,-20172
-2026-12-18T23:39:02Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.5e-05,8.0,-6.82859365545907,13.649999999999999,41.90175180672085,-28.251751806720854,168.0,-20784
-2026-12-18T23:39:02Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.8923126824530474,21.0,42.595380321541356,-21.595380321541356,168.0,-20783
-2026-12-18T23:39:02Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.332465368190434,21.0,44.167969881084964,-23.167969881084964,168.0,-21992
-2026-12-18T23:39:02Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.654037504782885,21.0,55.31393792607874,-34.31393792607874,168.0,-21993
-2026-12-18T23:39:02Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.9e-05,8.0,-7.42451740636918,16.59,44.95090414681702,-28.360904146817017,168.0,-22302
-2026-12-18T23:39:02Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-1e-06,8.0,-4.465994640806548,-0.21,43.82856552124984,-44.03856552124984,168.0,-22896
-2026-12-18T23:39:02Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.64024786880935,21.0,62.27336405422286,-41.27336405422286,168.0,-23502
-2026-12-18T23:39:02Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.941064638782523,21.0,47.130690255791386,-26.130690255791386,168.0,-23501
-2026-12-18T23:39:02Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.6e-05,8.0,-6.426376082705465,11.759999999999998,47.26567709000858,-35.50567709000858,168.0,-24703
-2026-12-18T23:39:02Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.804014020604042,21.0,42.491996439262095,-21.491996439262095,168.0,-25009
-2026-12-18T23:39:02Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6e-06,8.0,-7.739938080495445,1.26,49.29032381838482,-48.03032381838482,168.0,-25920
-2026-12-18T23:39:02Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.4240877774928116,21.0,45.358571693686585,-24.358571693686585,168.0,-25926
-2026-12-18T23:39:02Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.081731176421744,21.0,43.3886820216628,-22.388682021662802,168.0,-26828
-2026-12-18T23:39:02Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.4e-05,8.0,-11.011699931176011,9.24,51.01473471137044,-41.774734711370435,168.0,-27447
-2026-12-18T23:39:02Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.919497547333568,21.0,52.83966452719333,-31.839664527193328,168.0,-26828
-2026-12-18T23:39:02Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.059583687999085,21.0,69.42052110717331,-48.420521107173315,168.0,-28030
-2026-12-18T23:39:02Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.4388947927750415,21.0,44.67619317460924,-23.67619317460924,168.0,-28634
-2026-12-18T23:39:02Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-18.267223382044673,21.0,68.19708816024708,-47.19708816024708,168.0,-29229
-2026-12-18T23:39:02Z,bitget->gate,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.4e-05,,,,,,,
-2026-12-18T23:39:02Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.61292829065e-05,,,,,,,
-2026-12-18T23:39:02Z,gate->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.72140826224e-05,,,,,,,
-2026-12-18T23:39:02Z,gate->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.3600000000000005e-05,,,,,,,
-2026-12-18T23:39:02Z,gate->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.0000000000000243e-07,,,,,,,
-2026-12-18T23:39:02Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:39:02Z,gate->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.25e-05,,,,,,,
-2026-12-18T23:39:02Z,bitget->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.78409630637e-05,,,,,,,
-2026-12-18T23:39:02Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001461,,,,,,,
-2026-12-18T23:39:02Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.3200000000000009e-05,,,,,,,
-2026-12-18T23:39:02Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001387349800359,,,,,,,
-2026-12-18T23:39:02Z,okx->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.677826079770001e-05,,,,,,,
-2026-12-18T23:39:02Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.400000000000001e-05,,,,,,,
-2026-12-18T23:39:02Z,okx->gate,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.554009488900006e-06,,,,,,,
-2026-12-18T23:39:02Z,okx->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:39:02Z,gate->bitget,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.510000000000001e-05,,,,,,,
-2026-12-18T23:39:02Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.2800000000000004e-05,,,,,,,
-2026-12-18T23:39:02Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.790000000000001e-05,,,,,,,
-2026-12-18T23:39:02Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:39:02Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:44:03Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.16699037375e-05,8.0,-4.866355263575262,12.950679784875001,40.04365506646343,-27.09297528158843,168.0,480
-2026-12-18T23:44:03Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.45141338785e-05,8.0,-4.609341818914148,5.147968114485,40.131725846011,-34.983757731526,168.0,81
-2026-12-18T23:44:03Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.07139395921e-05,8.0,-3.45811359903192,19.049927314341,43.458711733357106,-24.408784419016104,168.0,-619
-2026-12-18T23:44:03Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.194467891695975,21.0,42.59790885884717,-21.59790885884717,168.0,-1118
-2026-12-18T23:44:03Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.171446449057203,21.0,44.17231686041735,-23.172316860417347,168.0,-2221
-2026-12-18T23:44:03Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-15.29636711281146,21.0,55.30808397769819,-34.30808397769819,168.0,-2917
-2026-12-18T23:44:03Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.428194123473286,21.0,44.95335650644324,-23.953356506443242,168.0,-2922
-2026-12-18T23:44:03Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.61835937161e-05,8.0,-8.303525804802536,13.898554680381002,43.833458153601164,-29.93490347322016,168.0,-3713
-2026-12-18T23:44:03Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.2668259387e-06,8.0,-8.552125203113992,1.946033447127,43.422314110212405,-41.476280663085404,168.0,-4616
-2026-12-18T23:44:03Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.536297532483085,21.0,44.77042446067787,-23.770424460677873,168.0,-4514
-2026-12-18T23:44:03Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.2232514136e-05,8.0,-5.590808710481676,17.26882796856,42.23663623046396,-24.967808261903958,168.0,-5413
-2026-12-18T23:44:03Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.31387580001e-05,8.0,-5.159407913464253,6.959139180020999,41.06764738369152,-34.108508203670524,168.0,-6219
-2026-12-18T23:44:03Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.190992106485105,21.0,46.192909712837235,-25.192909712837235,168.0,-6516
-2026-12-18T23:44:03Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.93079624129e-05,8.0,-6.1281550423231135,20.854672106709,43.57491368015694,-22.72024157344794,168.0,-6919
-2026-12-18T23:44:03Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.932203389830137,21.0,45.08575181772527,-24.085751817725267,168.0,-7619
-2026-12-18T23:44:03Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.63650134757e-05,8.0,-9.639217846322268,7.636652829897001,48.26484398740444,-40.62819115750744,168.0,-8517
-2026-12-18T23:44:03Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.880733944955031,21.0,44.587787657950756,-23.587787657950756,168.0,-8721
-2026-12-18T23:44:03Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.275720800802079,21.0,46.18524918183303,-25.18524918183303,168.0,-9594
-2026-12-18T23:44:03Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.374840628984302,21.0,52.75239222570409,-31.752392225704092,168.0,-10018
-2026-12-18T23:44:03Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-20.88772845952991,21.0,60.90958898120407,-39.90958898120407,168.0,-10512
-2026-12-18T23:44:03Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.74e-05,8.0,-5.149942990568812,18.354,40.043654828555965,-21.689654828555966,168.0,-11983
-2026-12-18T23:44:03Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.79e-05,8.0,-4.740974862957881,18.459,40.13172497883744,-21.67272497883744,168.0,-12399
-2026-12-18T23:44:03Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.44e-05,8.0,-5.185377236194277,9.324,43.457814893689545,-34.13381489368955,168.0,-12819
-2026-12-18T23:44:03Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.69e-05,8.0,-5.193793416866654,18.249,42.597571446129386,-24.348571446129387,168.0,-13233
-2026-12-18T23:44:03Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.8e-05,8.0,-4.171446449057203,20.58,44.17231686041735,-23.59231686041735,168.0,-13752
-2026-12-18T23:44:03Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.7372346528983265,21.0,48.41900212517212,-27.41900212517212,168.0,-14170
-2026-12-18T23:44:03Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.79e-05,8.0,-6.603384234420417,7.959,43.30278295461524,-35.343782954615236,168.0,-14586
-2026-12-18T23:44:03Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.91e-05,8.0,-8.942258559018201,12.411,45.112148763953144,-32.70114876395314,168.0,-15007
-2026-12-18T23:44:03Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-5.11e-05,8.0,-17.108639863132602,-10.731,63.98141652794228,-74.71241652794228,168.0,-15427
-2026-12-18T23:44:03Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.03e-05,8.0,-4.769285799451906,18.963,44.77042364647589,-25.80742364647589,168.0,-15846
-2026-12-18T23:44:03Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-5.36e-05,8.0,-6.149889581528178,-11.256,42.23666752433484,-53.49266752433484,168.0,-16261
-2026-12-18T23:44:03Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.91e-05,8.0,-9.069891516984008,8.211,43.91282511560651,-35.70182511560651,168.0,-16718
-2026-12-18T23:44:03Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.739938080495445,21.0,49.29032381838482,-28.29032381838482,168.0,-17140
-2026-12-18T23:44:03Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.107904482186676,21.0,45.10920968328294,-24.10920968328294,168.0,-17555
-2026-12-18T23:44:03Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-0.8477449983046448,21.0,45.08661373632897,-24.08661373632897,168.0,-17978
-2026-12-18T23:44:03Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4.35e-05,8.0,-15.143171806165645,-9.135,48.26408759310505,-57.39908759310505,168.0,-18447
-2026-12-18T23:44:03Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.86e-05,8.0,-3.6712404203553817,12.306,45.50719770443821,-33.201197704438215,168.0,-18866
-2026-12-18T23:44:03Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.4e-06,8.0,-4.639294827186724,0.294,46.1864442044584,-45.8924442044584,168.0,-19430
-2026-12-18T23:44:03Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.373486297004405,21.0,45.0993310007235,-24.099331000723502,168.0,-19846
-2026-12-18T23:44:03Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-14.09406483270037,21.0,61.93883588989434,-40.93883588989434,168.0,-20282
-2026-12-18T23:44:03Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.1e-05,8.0,-5.201447239682189,6.51,40.024016357780596,-33.5140163577806,168.0,-20029
-2026-12-18T23:44:03Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.477911712701399,21.0,40.131732786662155,-19.131732786662155,168.0,-19429
-2026-12-18T23:44:03Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.3e-05,8.0,-5.443705175839364,13.23,41.90107053780715,-28.67107053780715,168.0,-21548
-2026-12-18T23:44:03Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.896356906293308,21.0,42.5980775213542,-21.5980775213542,168.0,-21545
-2026-12-18T23:44:03Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.341153164425075,21.0,44.17231740516222,-23.172317405162218,168.0,-22140
-2026-12-18T23:44:03Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.8255547054322214,21.0,62.95625632651464,-41.95625632651464,168.0,-22749
-2026-12-18T23:44:03Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.9e-05,8.0,-6.603384234420417,16.59,46.604475071826414,-30.014475071826414,168.0,-21852
-2026-12-18T23:44:03Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3e-06,8.0,-5.111494473195588,0.63,42.556400755037345,-41.92640075503734,168.0,-23053
-2026-12-18T23:44:03Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.18669908148695,21.0,63.130136512975334,-42.130136512975334,168.0,-23647
-2026-12-18T23:44:03Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.963740458017064,21.0,47.15791204656525,-26.15791204656525,168.0,-23647
-2026-12-18T23:44:03Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.9e-05,8.0,-6.711409395973034,12.389999999999999,53.42432123416664,-41.03432123416664,168.0,-24556
-2026-12-18T23:44:03Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.693241055386711,21.0,42.13597887882329,-21.135978878823288,168.0,-24872
-2026-12-18T23:44:03Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.6e-05,8.0,-10.835913312692291,3.36,49.291284107663685,-45.931284107663686,168.0,-25169
-2026-12-18T23:44:03Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-0.7662835249055977,21.0,47.15213616189038,-26.152136161890382,168.0,-26067
-2026-12-18T23:44:03Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.935221298964954,21.0,45.08833962117566,-24.088339621175663,168.0,-26985
-2026-12-18T23:44:03Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.9e-05,8.0,-9.641873278235513,8.19,48.26712153686634,-40.07712153686634,168.0,-27271
-2026-12-18T23:44:03Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.925511420969315,21.0,51.01035496746871,-30.010354967468707,168.0,-26984
-2026-12-18T23:44:03Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-17.01206309928871,21.0,67.86427629670106,-46.864276296701064,168.0,-28499
-2026-12-18T23:44:03Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.3112385808395945,21.0,44.6741157451037,-23.6741157451037,168.0,-29395
-2026-12-18T23:44:03Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-13.584117032392484,21.0,71.36217617027859,-50.36217617027859,168.0,-29396
-2026-12-18T23:44:03Z,bitget->gate,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.6399999999999995e-05,,,,,,,
-2026-12-18T23:44:03Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.54858661215e-05,,,,,,,
-2026-12-18T23:44:03Z,gate->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.63139395921e-05,,,,,,,
-2026-12-18T23:44:03Z,gate->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.3100000000000007e-05,,,,,,,
-2026-12-18T23:44:03Z,gate->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),2.000000000000008e-06,,,,,,,
-2026-12-18T23:44:03Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:44:03Z,gate->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.21e-05,,,,,,,
-2026-12-18T23:44:03Z,bitget->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.31835937161e-05,,,,,,,
-2026-12-18T23:44:03Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.00015110000000000001,,,,,,,
-2026-12-18T23:44:03Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.700000000000005e-06,,,,,,,
-2026-12-18T23:44:03Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.000135832514136,,,,,,,
-2026-12-18T23:44:03Z,okx->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.68612419999e-05,,,,,,,
-2026-12-18T23:44:03Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.400000000000001e-05,,,,,,,
-2026-12-18T23:44:03Z,okx->gate,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.920375871000037e-07,,,,,,,
-2026-12-18T23:44:03Z,okx->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:44:03Z,gate->bitget,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.25e-05,,,,,,,
-2026-12-18T23:44:03Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.1400000000000003e-05,,,,,,,
-2026-12-18T23:44:03Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.860000000000001e-05,,,,,,,
-2026-12-18T23:44:03Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
-2026-12-18T23:44:03Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:53:16Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.93727698831e-05,8.0,-5.148774493493047,12.468281675451,40.04364492093371,-27.57536324548271,168.0,669
+2026-12-18T23:53:16Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.53841928552e-05,8.0,-4.346895427526087,5.330680499592,40.131752745859956,-34.80107224626796,168.0,-826
+2026-12-18T23:53:16Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.42433121343e-05,8.0,-5.189862468643058,19.791095548203,43.46080660104448,-23.669711052841482,168.0,-1320
+2026-12-18T23:53:16Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.186385737439014,21.0,42.59386568259199,-21.59386568259199,168.0,-1520
+2026-12-18T23:53:16Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.161897825408767,21.0,44.16276425568166,-23.162764255681658,168.0,-2524
+2026-12-18T23:53:16Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.432926829266776,21.0,62.874577753789346,-41.874577753789346,168.0,-3124
+2026-12-18T23:53:16Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.419620774938851,21.0,44.94763810881136,-23.94763810881136,168.0,-3627
+2026-12-18T23:53:16Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.7173969586e-06,8.0,-8.544817568145735,0.360653361306,43.419388554253096,-43.0587351929471,168.0,-4022
+2026-12-18T23:53:16Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.62668738712e-05,8.0,-6.381213706845301,13.916043512952001,42.553300400523575,-28.637256887571574,168.0,-4721
+2026-12-18T23:53:16Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.389200812329406,21.0,44.77897258912264,-23.77897258912264,168.0,-6119
+2026-12-18T23:53:16Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.58070520007e-05,8.0,-6.7011028898511515,18.019480920147,42.23407542071197,-24.214594500564967,168.0,-6622
+2026-12-18T23:53:16Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.2575359397e-05,8.0,-5.337413489424625,6.84082547337,40.71184515322908,-33.871019679859074,168.0,-6518
+2026-12-18T23:53:16Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.725587144624679,21.0,49.27309380724076,-28.273093807240762,168.0,-7819
+2026-12-18T23:53:16Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.8004640371212,21.0,44.53978633261947,-23.53978633261947,168.0,-8424
+2026-12-18T23:53:16Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.483563096499669,21.0,48.48716469407824,-27.48716469407824,168.0,-8723
+2026-12-18T23:53:16Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.610350076102668,21.0,45.07485475160457,-24.07485475160457,168.0,-10120
+2026-12-18T23:53:16Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.1881532967e-05,8.0,-9.623315919714548,8.79512192307,48.251205000182416,-39.45608307711242,168.0,-10126
+2026-12-18T23:53:16Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.2035147132858377,21.0,44.57703620727474,-23.577036207274737,168.0,-11125
+2026-12-18T23:53:16Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.1012560086818297,21.0,49.30473010329702,-28.304730103297018,168.0,-11827
+2026-12-18T23:53:16Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-20.865936358893666,21.0,60.88775124269851,-39.88775124269851,168.0,-11829
+2026-12-18T23:53:16Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.41e-05,8.0,-4.736662311995987,17.660999999999998,40.04366621789887,-22.38266621789887,168.0,-14146
+2026-12-18T23:53:16Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.9e-05,8.0,-3.820326110943739,18.689999999999998,40.13176055635896,-21.441760556358965,168.0,-14535
+2026-12-18T23:53:16Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.64e-05,8.0,-3.4617048896601332,9.744,43.46230426718143,-33.71830426718143,168.0,-14902
+2026-12-18T23:53:16Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.84e-05,8.0,-7.132667617689714,18.563999999999997,43.891471632569115,-25.327471632569118,168.0,-15315
+2026-12-18T23:53:16Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.54e-05,8.0,-6.245446028937396,20.034,44.16493168502517,-24.130931685025168,168.0,-15710
+2026-12-18T23:53:16Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.05225046686309,21.0,49.91734782514999,-28.91734782514999,168.0,-16110
+2026-12-18T23:53:16Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.5e-05,8.0,-4.948453608247805,7.35,43.29978571604599,-35.94978571604599,168.0,-16484
+2026-12-18T23:53:16Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-6.46e-05,8.0,-11.108262838589456,-13.566,58.81760337676159,-72.38360337676158,168.0,-16881
+2026-12-18T23:53:16Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.51e-05,8.0,-5.745658835546452,11.570999999999998,43.83117325868158,-32.26017325868158,168.0,-17269
+2026-12-18T23:53:16Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.3e-05,8.0,-5.97514340344274,19.529999999999998,47.1716010314945,-27.6416010314945,168.0,-17644
+2026-12-18T23:53:16Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-5.22e-05,8.0,-6.1450797463769025,-10.962,42.23491795526881,-53.196917955268816,168.0,-18092
+2026-12-18T23:53:16Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.86e-05,8.0,-6.938267212242,8.106,43.914141365753736,-35.808141365753734,168.0,-18461
+2026-12-18T23:53:16Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.635352286773697,21.0,49.27213767056074,-28.27213767056074,168.0,-18862
+2026-12-18T23:53:16Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,2.523022581051304,21.0,45.045408758376226,-24.045408758376226,168.0,-19265
+2026-12-18T23:53:16Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.65748198389105,21.0,48.90257189858127,-27.90257189858127,168.0,-19634
+2026-12-18T23:53:16Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.073995771671669,21.0,43.383522464546445,-22.383522464546445,168.0,-20117
+2026-12-18T23:53:16Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4.62e-05,8.0,-8.24855650261247,-9.702,51.00261499366976,-60.70461499366976,168.0,-20489
+2026-12-18T23:53:16Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.79e-05,8.0,-5.9485677679149696,12.158999999999999,44.576366075630496,-32.4173660756305,168.0,-20912
+2026-12-18T23:53:16Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.7e-06,8.0,-16.265200216868394,1.827,50.85356158252134,-49.02656158252134,168.0,-21307
+2026-12-18T23:53:16Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-14.592453616844026,21.0,81.72318903211519,-60.72318903211519,168.0,-21691
+2026-12-18T23:53:16Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.5e-05,8.0,-5.252931431509733,5.25,40.024022378364386,-34.774022378364386,168.0,-20702
+2026-12-18T23:53:16Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.4683150671841485,21.0,40.13180267490822,-19.131802674908222,168.0,-21298
+2026-12-18T23:53:16Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6e-05,8.0,-5.623323816938974,12.6,41.90337618284852,-29.303376182848517,168.0,-22818
+2026-12-18T23:53:16Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.189076992930808,21.0,42.59521200895644,-21.595212008956437,168.0,-22817
+2026-12-18T23:53:16Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.327261371917638,21.0,44.165365712809106,-23.165365712809106,168.0,-22817
+2026-12-18T23:53:16Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.813882532417434,21.0,62.88620544443696,-41.88620544443696,168.0,-23741
+2026-12-18T23:53:16Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.7e-05,8.0,-4.948453608247805,16.17,46.59875478821204,-30.42875478821204,168.0,-23740
+2026-12-18T23:53:16Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.5060415081111795,21.0,63.43661721923323,-42.43661721923323,168.0,-24642
+2026-12-18T23:53:16Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6e-06,8.0,-5.745658835546452,1.26,43.83117325868158,-42.57117325868158,168.0,-25535
+2026-12-18T23:53:16Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.973715651134137,21.0,47.169887045712315,-26.169887045712315,168.0,-25535
+2026-12-18T23:53:16Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.6e-05,8.0,-7.541899441340094,11.759999999999998,52.85042697068532,-41.09042697068532,168.0,-27053
+2026-12-18T23:53:16Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.583512748885578,21.0,41.78026552550353,-20.78026552550353,168.0,-27656
+2026-12-18T23:53:16Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.5e-05,8.0,-10.81582200247233,3.15,49.27405053549669,-46.12405053549669,168.0,-27658
+2026-12-18T23:53:16Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-1.7661158067361349,21.0,49.0831486960186,-28.083148696018597,168.0,-28272
+2026-12-18T23:53:16Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.725190839694916,21.0,48.90609535498293,-27.90609535498293,168.0,-28863
+2026-12-18T23:53:16Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.920162381596317,21.0,45.07542687234401,-24.07542687234401,168.0,-29767
+2026-12-18T23:53:16Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.3e-05,8.0,-12.372834753918704,6.930000000000001,48.25196265120286,-41.32196265120286,168.0,-30669
+2026-12-18T23:53:16Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-12.355283027501995,21.0,50.0695319758788,-29.069531975878803,168.0,-30670
+2026-12-18T23:53:16Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.877471888328321,21.0,66.37282508871763,-45.37282508871763,168.0,-30990
+2026-12-18T23:53:16Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.350730688934105,21.0,69.23453670980189,-48.23453670980189,168.0,-31582
+2026-12-18T23:53:16Z,bitget->gate,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.91e-05,,,,,,,
+2026-12-18T23:53:16Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.46158071448e-05,,,,,,,
+2026-12-18T23:53:16Z,gate->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.78433121343e-05,,,,,,,
+2026-12-18T23:53:16Z,gate->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.1600000000000011e-05,,,,,,,
+2026-12-18T23:53:16Z,gate->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.600000000000003e-06,,,,,,,
+2026-12-18T23:53:16Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:53:16Z,gate->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.500000000000001e-05,,,,,,,
+2026-12-18T23:53:16Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001646,,,,,,,
+2026-12-18T23:53:16Z,bitget->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.026687387120001e-05,,,,,,,
+2026-12-18T23:53:16Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.0000000000000075e-06,,,,,,,
+2026-12-18T23:53:16Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001380070520007,,,,,,,
+2026-12-18T23:53:16Z,okx->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.7424640603e-05,,,,,,,
+2026-12-18T23:53:16Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.5e-05,,,,,,,
+2026-12-18T23:53:16Z,okx->okx,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:53:16Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:53:16Z,okx->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:53:16Z,gate->okx,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.8081532967e-05,,,,,,,
+2026-12-18T23:53:16Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.210000000000001e-05,,,,,,,
+2026-12-18T23:53:16Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.130000000000001e-05,,,,,,,
+2026-12-18T23:53:16Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:58:21Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.6755540752e-05,8.0,-5.746555071335369,11.91866355792,40.04371260201981,-28.12504904409981,168.0,124
+2026-12-18T23:58:21Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.44307108215e-05,8.0,-4.746319130634058,5.130449272515,40.13187350118781,-35.00142422867281,168.0,121
+2026-12-18T23:58:21Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.5123933802e-05,8.0,-6.928206460552477,19.97602609842,43.465304063358985,-23.489277964938985,168.0,-769
+2026-12-18T23:58:21Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.485504896557304,21.0,42.59504374003521,-21.59504374003521,168.0,-1293
+2026-12-18T23:58:21Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.171446449057203,21.0,44.17231686041735,-23.172316860417347,168.0,-1877
+2026-12-18T23:58:21Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.624857033929899,21.0,55.255532348696406,-34.255532348696406,168.0,-1780
+2026-12-18T23:58:21Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.901807079792935,21.0,43.30223807597555,-22.302238075975552,168.0,-2776
+2026-12-18T23:58:21Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.4898655455e-06,8.0,-8.562376915830505,0.312871764555,43.426418308866566,-43.11354654431157,168.0,-3875
+2026-12-18T23:58:21Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.59754820968e-05,8.0,-7.018887187340006,13.854851240328,43.82938027273182,-29.97452903240382,168.0,-3971
+2026-12-18T23:58:21Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.373205741626366,21.0,47.17903833078534,-26.17903833078534,168.0,-4368
+2026-12-18T23:58:21Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.5525019876e-05,8.0,-8.663573863954,17.96025417396,42.79518590834134,-24.83493173438134,168.0,-5168
+2026-12-18T23:58:21Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.00744879603e-05,8.0,-7.65042877984401,6.315642471663,41.77944192030093,-35.463799448637936,168.0,-5846
+2026-12-18T23:58:21Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.275003864583908,21.0,46.186206095044696,-25.186206095044696,168.0,-6768
+2026-12-18T23:58:21Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.534237929947448,21.0,40.50498038466177,-19.50498038466177,168.0,-6770
+2026-12-18T23:58:21Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.490766291656682,21.0,48.494374010497616,-27.494374010497616,168.0,-7274
+2026-12-18T23:58:21Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.080870522483627,21.0,43.38810796059905,-22.38810796059905,168.0,-7886
+2026-12-18T23:58:21Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.1211099706e-05,8.0,-9.633911368015502,8.654330938260001,48.26029265112568,-39.60596171286568,168.0,-8574
+2026-12-18T23:58:21Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.483708815060551,21.0,43.65630733606631,-22.656307336066313,168.0,-9376
+2026-12-18T23:58:21Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.661642452024051,21.0,46.21624797087327,-25.21624797087327,168.0,-9880
+2026-12-18T23:58:21Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-20.88772845952991,21.0,60.90958898120407,-39.90958898120407,168.0,-9883
+2026-12-18T23:58:21Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.2e-05,8.0,-6.09666158611355,17.220000000000002,40.04371699773553,-22.823716997735527,168.0,-12171
+2026-12-18T23:58:21Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.82e-05,8.0,-6.592153359855635,18.522,40.131886552348995,-21.609886552348996,168.0,-12568
+2026-12-18T23:58:21Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.65e-05,8.0,-5.196154845414913,9.764999999999999,43.46500369901355,-33.70000369901355,168.0,-12972
+2026-12-18T23:58:21Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.99e-05,8.0,-6.485504896557304,18.879,42.59504374003521,-23.716043740035207,168.0,-13345
+2026-12-18T23:58:21Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.14e-05,8.0,-6.257169673584695,19.194,44.17275233858263,-24.978752338582634,168.0,-13740
+2026-12-18T23:58:21Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.671545087278522,21.0,50.67968819684276,-29.67968819684276,168.0,-14112
+2026-12-18T23:58:21Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.71e-05,8.0,-6.601204719860476,7.791,43.301692477132846,-35.51069247713285,168.0,-14560
+2026-12-18T23:58:21Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-6.09e-05,8.0,-14.546076837513855,-12.789,58.84926374004482,-71.63826374004482,168.0,-14951
+2026-12-18T23:58:21Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.67e-05,8.0,-6.379585326954373,11.907000000000002,42.552648632579604,-30.6456486325796,168.0,-15336
+2026-12-18T23:58:21Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.03e-05,8.0,-7.177892092355975,18.963,44.786980033020654,-25.823980033020653,168.0,-15754
+2026-12-18T23:58:21Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-5.05e-05,8.0,-6.429430017051985,-10.605,42.79612373202416,-53.40112373202416,168.0,-16180
+2026-12-18T23:58:21Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.76e-05,8.0,-7.294075787226406,7.896,43.91415404376531,-36.01815404376531,168.0,-16776
+2026-12-18T23:58:21Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.730364873220763,21.0,49.27883003876089,-28.278830038760887,168.0,-17377
+2026-12-18T23:58:21Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,0.0,21.0,45.05114282106578,-24.05114282106578,168.0,-17777
+2026-12-18T23:58:21Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.094459774994675,21.0,45.09489255414505,-24.094892554145048,168.0,-18221
+2026-12-18T23:58:21Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.080870522483627,21.0,43.38810796059905,-22.38810796059905,168.0,-18647
+2026-12-18T23:58:21Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-5.28e-05,8.0,-8.256501995321797,-11.088000000000001,45.50660886875155,-56.59460886875155,168.0,-19079
+2026-12-18T23:58:21Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.46e-05,8.0,-5.482205674082197,13.566,45.4827068584925,-31.916706858492496,168.0,-19461
+2026-12-18T23:58:21Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.1e-06,8.0,-4.662004662002728,1.0710000000000002,49.32545895232317,-48.25445895232317,168.0,-19914
+2026-12-18T23:58:21Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-18.262457605010553,21.0,61.93404212925708,-40.93404212925708,168.0,-20302
+2026-12-18T23:58:21Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.1e-05,8.0,-4.673659562856036,4.41,40.024050553424786,-35.61405055342479,168.0,-20629
+2026-12-18T23:58:21Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.077363859060657,21.0,40.131913077793214,-19.131913077793214,168.0,-20629
+2026-12-18T23:58:21Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.8e-05,8.0,-6.148783233740351,12.18,41.905363342277866,-29.725363342277866,168.0,-20629
+2026-12-18T23:58:21Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.189076992930808,21.0,42.59521200895644,-21.595212008956437,168.0,-21558
+2026-12-18T23:58:21Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.342892898112186,21.0,44.173187998559875,-23.173187998559875,168.0,-21558
+2026-12-18T23:58:21Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.624857033929899,21.0,55.255532348696406,-34.255532348696406,168.0,-22149
+2026-12-18T23:58:21Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8e-05,8.0,-4.126093414753562,16.8,44.95199336467789,-28.15199336467789,168.0,-23067
+2026-12-18T23:58:21Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.111419467571764,21.0,62.6198532061187,-41.6198532061187,168.0,-23361
+2026-12-18T23:58:21Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8e-06,8.0,-5.742725880552024,1.68,43.82921720592877,-42.14921720592877,168.0,-23669
+2026-12-18T23:58:21Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.980861244017088,21.0,47.17846517714257,-26.17846517714257,168.0,-24869
+2026-12-18T23:58:21Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.6e-05,8.0,-6.989097008666123,11.759999999999998,47.26983404839327,-35.50983404839327,168.0,-26079
+2026-12-18T23:58:21Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.049929714051494,21.0,43.560721092151006,-22.560721092151006,168.0,-25793
+2026-12-18T23:58:21Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6e-06,8.0,-9.276437847866026,1.26,52.3743259437658,-51.1143259437658,168.0,-26395
+2026-12-18T23:58:21Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.674077817080624,21.0,48.33908012698254,-27.339080126982537,168.0,-27590
+2026-12-18T23:58:21Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.30672893228723,21.0,44.67014687100532,-23.670146871005322,168.0,-27911
+2026-12-18T23:58:21Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.080010160021242,21.0,43.38753409400235,-22.387534094002348,168.0,-27914
+2026-12-18T23:58:21Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.6e-05,8.0,-11.005640390701066,5.46,51.00867183000234,-45.54867183000234,168.0,-28519
+2026-12-18T23:58:21Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.503721971046875,21.0,50.04895917548445,-29.04895917548445,168.0,-29113
+2026-12-18T23:58:21Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-14.741252230585644,21.0,69.50541239004419,-48.505412390044185,168.0,-29729
+2026-12-18T23:58:21Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-13.054830287205776,21.0,78.65185412720392,-57.65185412720392,168.0,-30926
+2026-12-18T23:58:21Z,bitget->gate,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.1000000000000005e-05,,,,,,,
+2026-12-18T23:58:21Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.55692891785e-05,,,,,,,
+2026-12-18T23:58:21Z,gate->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.8623933802000004e-05,,,,,,,
+2026-12-18T23:58:21Z,gate->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.0100000000000002e-05,,,,,,,
+2026-12-18T23:58:21Z,gate->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.600000000000006e-06,,,,,,,
+2026-12-18T23:58:21Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:58:21Z,gate->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.290000000000001e-05,,,,,,,
+2026-12-18T23:58:21Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001609,,,,,,,
+2026-12-18T23:58:21Z,bitget->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.79754820968e-05,,,,,,,
+2026-12-18T23:58:21Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.700000000000005e-06,,,,,,,
+2026-12-18T23:58:21Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.000136025019876,,,,,,,
+2026-12-18T23:58:21Z,okx->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.99255120397e-05,,,,,,,
+2026-12-18T23:58:21Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.400000000000001e-05,,,,,,,
+2026-12-18T23:58:21Z,okx->okx,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:58:21Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:58:21Z,okx->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-18T23:58:21Z,gate->okx,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.401109970600001e-05,,,,,,,
+2026-12-18T23:58:21Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),3.540000000000001e-05,,,,,,,
+2026-12-18T23:58:21Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.49e-05,,,,,,,
+2026-12-18T23:58:21Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:03:25Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.55203913129e-05,8.0,-5.129173319131652,11.659282175708999,40.04366373970257,-28.384381563993575,168.0,370
+2026-12-19T00:03:25Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.29567934535e-05,8.0,-5.06847376406605,4.820926625235001,40.13168204900616,-35.310755423771155,168.0,-393
+2026-12-19T00:03:25Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.48887911138e-05,8.0,-5.17911091929224,19.926646133898,43.453635182498786,-23.526989048600786,168.0,-1181
+2026-12-19T00:03:25Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.474587245062224,21.0,42.59067384680955,-21.59067384680955,168.0,-1183
+2026-12-19T00:03:25Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.161897825408767,21.0,44.16276425568166,-23.162764255681658,168.0,-1689
+2026-12-19T00:03:25Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.613247049865768,21.0,55.232294668912715,-34.232294668912715,168.0,-2188
+2026-12-19T00:03:25Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.67705983617e-05,8.0,-9.07291322995607,20.321825655957,44.950359807403814,-24.628534151446814,168.0,-3006
+2026-12-19T00:03:25Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.682600017e-07,8.0,-9.425878320480363,0.056334600357,45.14300510221386,-45.086670501856865,168.0,-3583
+2026-12-19T00:03:25Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.53867670187e-05,8.0,-7.001018329938491,13.731221073927003,43.819629063542614,-30.08840798961561,168.0,-4186
+2026-12-19T00:03:25Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.167602436984888,21.0,44.78011533713306,-23.78011533713306,168.0,-5287
+2026-12-19T00:03:25Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.26600651103e-05,8.0,-9.799529622577241,17.358613673163003,42.80041489204297,-25.44180121887997,168.0,-5283
+2026-12-19T00:03:25Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.9653686531e-05,8.0,-5.869170846226623,6.22727417151,41.77874551337745,-35.551471341867455,168.0,-5964
+2026-12-19T00:03:25Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.636785162288604,21.0,49.27500430792568,-28.275004307925677,168.0,-6486
+2026-12-19T00:03:25Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.63322397255328,21.0,44.257673254316245,-23.257673254316245,168.0,-6991
+2026-12-19T00:03:25Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.483563096499669,21.0,48.48716469407824,-27.48716469407824,168.0,-7385
+2026-12-19T00:03:25Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.753904601096705,21.0,43.37809345195705,-22.37809345195705,168.0,-8088
+2026-12-19T00:03:25Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.27187448287e-05,8.0,-9.633911368015502,8.970936414027,48.26029265112568,-39.28935623709868,168.0,-8489
+2026-12-19T00:03:25Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.147875405935979,21.0,45.48956284603533,-24.489562846035327,168.0,-9091
+2026-12-19T00:03:25Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.449167055894266,21.0,44.67156346536186,-23.671563465361857,168.0,-9894
+2026-12-19T00:03:25Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-15.657620041754639,21.0,71.33160978558968,-50.33160978558968,168.0,-10985
+2026-12-19T00:03:25Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.925313898189952,21.0,40.043667789498784,-19.043667789498784,168.0,-11787
+2026-12-19T00:03:25Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.21e-05,8.0,-3.2911734020535377,15.141000000000002,40.13166860685896,-24.990668606858957,168.0,-12276
+2026-12-19T00:03:25Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.62738331463997,21.0,46.90339657198087,-25.90339657198087,168.0,-12718
+2026-12-19T00:03:25Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.47374894801489,21.0,42.59033831068858,-21.59033831068858,168.0,-13102
+2026-12-19T00:03:25Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,0.0,21.0,44.16363068595655,-23.163630685956548,168.0,-13490
+2026-12-19T00:03:25Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.091525165613509,21.0,50.66481020185227,-29.66481020185227,168.0,-13916
+2026-12-19T00:03:25Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.124731892426459,21.0,44.95035908826032,-23.95035908826032,168.0,-14312
+2026-12-19T00:03:25Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-0.0005458,8.0,-17.99331676805793,-114.61800000000001,62.30832962226482,-176.92632962226483,168.0,-14769
+2026-12-19T00:03:25Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.727741360657124,21.0,46.365615992856355,-25.365615992856355,168.0,-15216
+2026-12-19T00:03:25Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.24e-05,8.0,-8.361204013377366,17.304,47.1687453895917,-29.8647453895917,168.0,-15683
+2026-12-19T00:03:25Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-6.85e-05,8.0,-10.921310557266972,-14.384999999999998,41.680813959738444,-56.06581395973844,168.0,-16181
+2026-12-19T00:03:25Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.868753334518084,21.0,44.62449285430446,-23.624492854304457,168.0,-16622
+2026-12-19T00:03:25Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.727975270479526,21.0,49.275961036181606,-28.275961036181606,168.0,-16993
+2026-12-19T00:03:25Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.005631335252003,21.0,45.00688477993607,-24.006884779936073,168.0,-17390
+2026-12-19T00:03:25Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.37e-05,8.0,-7.631969472122746,2.877,45.08862733081281,-42.21162733081281,168.0,-17767
+2026-12-19T00:03:25Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.29e-05,8.0,-6.752764412932821,13.209,43.377522972478225,-30.168522972478225,168.0,-18187
+2026-12-19T00:03:25Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-0.0003604,8.0,-1.3770311209027053,-75.684,48.26256602059233,-123.94656602059233,168.0,-18586
+2026-12-19T00:03:25Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.3162924687908415,21.0,49.14603517757723,-28.146035177577232,168.0,-19123
+2026-12-19T00:03:25Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-2.44e-05,8.0,-3.1145371019225543,-5.124,49.34506681029655,-54.46906681029655,168.0,-19512
+2026-12-19T00:03:25Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-18.252933507171278,21.0,70.28586453484189,-49.28586453484189,168.0,-19895
+2026-12-19T00:03:25Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.9e-05,8.0,-5.094056675556402,3.99,40.0240242494409,-36.0340242494409,168.0,-19634
+2026-12-19T00:03:25Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.488827523558946,21.0,40.13167684271064,-19.13167684271064,168.0,-20241
+2026-12-19T00:03:25Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.8e-05,8.0,-6.9905929058433625,12.18,41.898800301772525,-29.718800301772525,168.0,-21140
+2026-12-19T00:03:25Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.885255455545744,21.0,42.59067367293415,-21.59067367293415,168.0,-22365
+2026-12-19T00:03:25Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.244146113019156,21.0,44.16406453272791,-23.164064532727913,168.0,-22043
+2026-12-19T00:03:25Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.424219345012032,21.0,62.85714949394544,-41.85714949394544,168.0,-22650
+2026-12-19T00:03:25Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.4e-05,8.0,-5.7736720554257825,17.64,44.94981474884712,-27.309814748847117,168.0,-22957
+2026-12-19T00:03:25Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.71811361200381,21.0,63.16952559697258,-42.16952559697258,168.0,-22958
+2026-12-19T00:03:25Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.1e-05,8.0,-5.0932705163309056,2.31,45.09391938192836,-42.78391938192836,168.0,-24771
+2026-12-19T00:03:25Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.966587112171684,21.0,47.16132939123028,-26.161329391230282,168.0,-25080
+2026-12-19T00:03:25Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.5e-05,8.0,-7.845334827681905,11.55,47.84709475922483,-36.297094759224834,168.0,-25080
+2026-12-19T00:03:25Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.938143779687822,21.0,43.91629501730983,-22.916295017309828,168.0,-26309
+2026-12-19T00:03:25Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5e-06,8.0,-12.359029816160216,1.05,52.362853181918105,-51.31285318191811,168.0,-26307
+2026-12-19T00:03:25Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.505068201726692,21.0,51.01396819876258,-30.013968198762583,168.0,-27208
+2026-12-19T00:03:25Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.57197371210505,21.0,44.6642601778947,-23.664260177894697,168.0,-27200
+2026-12-19T00:03:25Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.0645733096998935,21.0,43.3772376364645,-22.3772376364645,168.0,-27817
+2026-12-19T00:03:25Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.9e-05,8.0,-12.38304898183884,3.99,48.25877776609258,-44.268777766092576,168.0,-28126
+2026-12-19T00:03:25Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.884627691183258,21.0,49.145284664881665,-28.145284664881665,168.0,-29936
+2026-12-19T00:03:25Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-16.341140767256455,21.0,69.59515662245931,-48.595156622459314,168.0,-29623
+2026-12-19T00:03:25Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-15.135699373695077,21.0,68.19479232789908,-47.19479232789908,168.0,-30815
+2026-12-19T00:03:25Z,bitget->gate,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.1e-05,,,,,,,
+2026-12-19T00:03:25Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.704320654650001e-05,,,,,,,
+2026-12-19T00:03:25Z,bitget->gate,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.2000000000000004e-05,,,,,,,
+2026-12-19T00:03:25Z,okx->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:03:25Z,okx->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:03:25Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:03:25Z,bitget->gate,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.600000000000001e-05,,,,,,,
+2026-12-19T00:03:25Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0006458000000000001,,,,,,,
+2026-12-19T00:03:25Z,bitget->gate,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.900000000000001e-05,,,,,,,
+2026-12-19T00:03:25Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.7600000000000008e-05,,,,,,,
+2026-12-19T00:03:25Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001511600651103,,,,,,,
+2026-12-19T00:03:25Z,okx->gate,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.0346313469e-05,,,,,,,
+2026-12-19T00:03:25Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.5e-05,,,,,,,
+2026-12-19T00:03:25Z,okx->okx,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:03:25Z,gate->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.630000000000001e-05,,,,,,,
+2026-12-19T00:03:25Z,gate->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),3.710000000000001e-05,,,,,,,
+2026-12-19T00:03:25Z,gate->okx,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.00040311874482869996,,,,,,,
+2026-12-19T00:03:25Z,okx->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:03:25Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.00012440000000000002,,,,,,,
+2026-12-19T00:03:25Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:08:28Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.65696961588e-05,8.0,-3.947100135311965,11.879636193348,40.04362297704777,-28.16398678369977,168.0,51
+2026-12-19T00:08:28Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.48291701733e-05,8.0,-3.6083201301628787,5.214125736393,40.13123532232192,-34.91710958592892,168.0,-750
+2026-12-19T00:08:28Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.61172809701e-05,8.0,-6.892392521752333,20.184629003721,43.44738470686685,-23.26275570314585,168.0,-848
+2026-12-19T00:08:28Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.171633589760027,21.0,42.58648578570701,-21.586485785707012,168.0,-1551
+2026-12-19T00:08:28Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.163630685958264,21.0,44.16449783803253,-23.16449783803253,168.0,-1956
+2026-12-19T00:08:28Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-15.191796429926407,21.0,55.20335352116655,-34.20335352116655,168.0,-2846
+2026-12-19T00:08:28Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.76114925677e-05,8.0,-8.224360555965093,20.498413439217003,43.29109813802794,-22.792684698810938,168.0,-3451
+2026-12-19T00:08:28Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.93538731e-07,8.0,-5.988023952097077,0.04064313351,45.1336170422158,-45.0929739087058,168.0,-3352
+2026-12-19T00:08:28Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.38237715142e-05,8.0,-6.3520294734165095,13.402992017981997,42.54161926784776,-29.13862724986576,168.0,-4157
+2026-12-19T00:08:28Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.157342240247111,21.0,44.77327030148332,-23.773270301483322,168.0,-4263
+2026-12-19T00:08:28Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.86973268456e-05,8.0,-9.512352068934415,16.526438637576,42.23873325737566,-25.712294619799657,168.0,-5261
+2026-12-19T00:08:28Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.85298029356e-05,8.0,-5.157114150052822,5.991258616476,42.49074239861252,-36.499483782136515,168.0,-6360
+2026-12-19T00:08:28Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.635352286773697,21.0,49.27213767056074,-28.27213767056074,168.0,-6754
+2026-12-19T00:08:28Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.038227551548147,21.0,42.01541800328016,-21.01541800328016,168.0,-6955
+2026-12-19T00:08:28Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.47278119042505,21.0,48.47637363528167,-27.476373635281668,168.0,-8152
+2026-12-19T00:08:28Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.058595396677523,21.0,43.37325034240423,-22.373250342404233,168.0,-8153
+2026-12-19T00:08:28Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.80538351879e-05,8.0,-13.730605519701733,7.991305389459001,45.49601798281017,-37.50471259335117,168.0,-8954
+2026-12-19T00:08:28Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.940684549650133,21.0,46.398746829194195,-25.398746829194195,168.0,-9252
+2026-12-19T00:08:28Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.428039702234377,21.0,44.65344773381919,-23.653447733819192,168.0,-9749
+2026-12-19T00:08:28Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-20.88772845952991,21.0,60.90958898120407,-39.90958898120407,168.0,-10137
+2026-12-19T00:08:28Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-5.1e-06,8.0,-4.73105479629643,-1.0710000000000002,40.04361451124357,-41.114614511243566,168.0,-12252
+2026-12-19T00:08:28Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-8.4e-06,8.0,-5.672651915586968,-1.7639999999999998,41.11489366808568,-42.87889366808568,168.0,-12630
+2026-12-19T00:08:28Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-6.04e-05,8.0,-5.169294391316193,-12.684,43.44708744170411,-56.13108744170411,168.0,-13064
+2026-12-19T00:08:28Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.16e-05,8.0,-5.816959669080468,12.936000000000002,43.878725484145335,-30.942725484145335,168.0,-13508
+2026-12-19T00:08:28Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.14e-05,8.0,-4.162764075347214,6.594,44.16363086640932,-37.56963086640932,168.0,-13935
+2026-12-19T00:08:28Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.698005698004938,21.0,51.400342833256815,-30.400342833256815,168.0,-14306
+2026-12-19T00:08:28Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.93461633358061,21.0,43.29055630439778,-22.290556304397782,168.0,-14720
+2026-12-19T00:08:28Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-0.0005412,8.0,-18.81628463907159,-113.652,63.98024590598791,-177.6322459059879,168.0,-15119
+2026-12-19T00:08:28Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-3.98e-05,8.0,-6.984126984126426,-8.357999999999999,43.81041130262936,-52.16841130262936,168.0,-15539
+2026-12-19T00:08:28Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-3e-05,8.0,2.3869196801529213,-6.3,44.77326975770819,-51.07326975770819,168.0,-15911
+2026-12-19T00:08:28Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-0.0002508,8.0,-8.673269542834872,-52.668000000000006,43.91744618648239,-96.58544618648239,168.0,-16351
+2026-12-19T00:08:28Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-1.11e-05,8.0,-9.422222222220666,-2.331,44.623228207121265,-46.95422820712127,168.0,-16734
+2026-12-19T00:08:28Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.7232004942850985,21.0,55.45356426001397,-34.45356426001397,168.0,-17181
+2026-12-19T00:08:28Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.557626905151382,21.0,45.04032330092142,-24.040323300921422,168.0,-18000
+2026-12-19T00:08:28Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.0825921219821435,21.0,50.166045773268,-29.166045773268003,168.0,-18637
+2026-12-19T00:08:28Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.26e-05,8.0,-6.7413836689989015,15.245999999999999,43.371828757286245,-28.125828757286246,168.0,-19012
+2026-12-19T00:08:28Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-0.0001801,8.0,-9.612743751715724,-37.821,48.242137323023734,-86.06313732302374,168.0,-19442
+2026-12-19T00:08:28Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.85e-05,8.0,-4.566835639584488,8.085,49.13492321017277,-41.04992321017277,168.0,-19828
+2026-12-19T00:08:28Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.31e-05,8.0,0.0,11.151,49.308098045300106,-38.1570980453001,168.0,-20237
+2026-12-19T00:08:28Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-14.0867115354526,21.0,80.7243837493028,-59.7243837493028,168.0,-20618
+2026-12-19T00:08:28Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.6e-05,8.0,-5.232816747543501,3.36,40.023990160770914,-36.663990160770915,168.0,-20118
+2026-12-19T00:08:28Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.130700612721139,21.0,40.131160447607755,-19.131160447607755,168.0,-20424
+2026-12-19T00:08:28Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.8e-05,8.0,-4.393143250925879,12.18,41.89515712075283,-29.715157120752828,168.0,-20713
+2026-12-19T00:08:28Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.5851483228844785,21.0,42.585482558883704,-21.585482558883704,168.0,-21622
+2026-12-19T00:08:28Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.320332813311904,21.0,44.1618985463056,-23.1618985463056,168.0,-22219
+2026-12-19T00:08:28Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.595898214962649,21.0,55.19757058288529,-34.19757058288529,168.0,-23147
+2026-12-19T00:08:28Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.7e-05,8.0,-3.289744222384483,18.27,43.29028552131375,-25.02028552131375,168.0,-23743
+2026-12-19T00:08:28Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-16.852442748744867,21.0,62.099593473184235,-41.099593473184235,168.0,-23743
+2026-12-19T00:08:28Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.4e-05,8.0,-5.711384693489752,2.9399999999999995,43.80831509690954,-40.86831509690954,168.0,-24653
+2026-12-19T00:08:28Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.963740458017064,21.0,47.15791204656525,-26.15791204656525,168.0,-24652
+2026-12-19T00:08:28Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.5e-05,8.0,-8.391608391606908,11.55,47.83404725174125,-36.28404725174124,168.0,-26179
+2026-12-19T00:08:28Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.290573821505664,21.0,43.202815482459876,-22.202815482459876,168.0,-26179
+2026-12-19T00:08:28Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8e-06,8.0,-9.266409266408537,1.68,52.358077221270534,-50.678077221270534,168.0,-27071
+2026-12-19T00:08:28Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.1725179312953635,21.0,49.81665028300327,-28.81665028300327,168.0,-27074
+2026-12-19T00:08:28Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.291005291003792,21.0,44.656308732538086,-23.656308732538086,168.0,-28883
+2026-12-19T00:08:28Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.7402477041045294,21.0,43.371260391584805,-22.371260391584805,168.0,-27974
+2026-12-19T00:08:28Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.5e-05,8.0,-10.984484415761386,3.15,50.987504205293156,-47.83750420529316,168.0,-29497
+2026-12-19T00:08:28Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-14.148790506619546,21.0,51.868020888880835,-30.868020888880835,168.0,-29809
+2026-12-19T00:08:28Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.300883583939212,21.0,67.917081913317,-46.917081913317006,168.0,-30092
+2026-12-19T00:08:28Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-21.92066805845494,21.0,67.15363391974428,-46.15363391974428,168.0,-30093
+2026-12-19T00:08:28Z,gate->okx,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.16696961588e-05,,,,,,,
+2026-12-19T00:08:28Z,gate->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001084,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001565172809701,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),3.84e-05,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.860000000000001e-05,,,,,,,
+2026-12-19T00:08:28Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:08:28Z,bitget->gate,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.3000000000000004e-05,,,,,,,
+2026-12-19T00:08:28Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0006412000000000001,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001036237715142,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.00013000000000000002,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.00032949732684560006,,,,,,,
+2026-12-19T00:08:28Z,gate->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001111,,,,,,,
+2026-12-19T00:08:28Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.2e-05,,,,,,,
+2026-12-19T00:08:28Z,okx->okx,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:08:28Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),2.7400000000000002e-05,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0002181538351879,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.15e-05,,,,,,,
+2026-12-19T00:08:28Z,gate->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.69e-05,,,,,,,
+2026-12-19T00:08:28Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:13:33Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.60304220619e-05,8.0,-4.819597661730457,11.766388632999,40.043626784142745,-28.277238151143745,168.0,228
+2026-12-19T00:13:33Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.64722134284e-05,8.0,-3.5441791779466936,5.559164819964,40.13128916522079,-34.572124345256796,168.0,-51
+2026-12-19T00:13:33Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.94837943392e-05,8.0,-5.163955589981839,20.891596811232002,43.44352640048326,-22.551929589251255,168.0,-651
+2026-12-19T00:13:33Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.16829252535822,21.0,42.584814389176195,-21.584814389176195,168.0,-1253
+2026-12-19T00:13:33Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.080083203328531,21.0,44.16059917128802,-23.16059917128802,168.0,-2054
+2026-12-19T00:13:33Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.5901328273253466,21.0,55.18603104228883,-34.18603104228883,168.0,-2752
+2026-12-19T00:13:33Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.756578947370139,21.0,44.935157877415506,-23.935157877415506,168.0,-2451
+2026-12-19T00:13:33Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.242592721e-07,8.0,-5.130397605813686,0.194094447141,43.42114288688373,-43.22704843974273,168.0,-3755
+2026-12-19T00:13:33Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.38355181833e-05,8.0,-6.35445129313017,13.405458818492999,45.08436912902858,-31.67891031053558,168.0,-4455
+2026-12-19T00:13:33Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.339289969024888,21.0,47.1499514534532,-26.1499514534532,168.0,-5058
+2026-12-19T00:13:33Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.85921547892e-05,8.0,-6.7100958984545045,16.504352505732,41.11872477990562,-24.61437227417362,168.0,-5258
+2026-12-19T00:13:33Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.87472438094e-05,8.0,-4.626252201919145,6.0369211999740005,40.711895816564756,-34.67497461659075,168.0,-6357
+2026-12-19T00:13:33Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.7136686207956995,21.0,49.258784209589756,-28.258784209589756,168.0,-5756
+2026-12-19T00:13:33Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.6864919354835415,21.0,45.292532570681665,-24.292532570681665,168.0,-6952
+2026-12-19T00:13:33Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.462026655382537,21.0,48.46560998235969,-27.465609982359688,168.0,-7551
+2026-12-19T00:13:33Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.743656747870697,21.0,43.372966063812726,-22.372966063812726,168.0,-8353
+2026-12-19T00:13:33Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.10696853424e-05,8.0,-13.681762210973059,6.524633921904,50.949158710333656,-44.42452478842966,168.0,-8759
+2026-12-19T00:13:33Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.100975120749917,21.0,42.73435730042948,-21.73435730042948,168.0,-9949
+2026-12-19T00:13:33Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.8681726752276546,21.0,44.64240595227177,-23.642405952271773,168.0,-9757
+2026-12-19T00:13:33Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-20.865936358893666,21.0,60.88775124269851,-39.88775124269851,168.0,-10731
+2026-12-19T00:13:33Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4e-06,8.0,-4.362016865737672,-0.84,40.043629686403975,-40.88362968640398,168.0,-12278
+2026-12-19T00:13:33Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.9e-06,8.0,-4.8564556405417125,1.029,40.13128744517806,-39.102287445178064,168.0,-12711
+2026-12-19T00:13:33Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.36e-05,8.0,-2.5826446280996507,19.656,45.16573404128906,-25.509734041289065,168.0,-13262
+2026-12-19T00:13:33Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.460365656696387,21.0,45.16912779145718,-24.16912779145718,168.0,-13657
+2026-12-19T00:13:33Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.241547903879097,21.0,44.16233131093897,-23.162331310938967,168.0,-14126
+2026-12-19T00:13:33Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,0.7590708972204929,21.0,49.108274621766654,-28.108274621766654,168.0,-14637
+2026-12-19T00:13:33Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.757525908868244,21.0,44.93596987049206,-23.93596987049206,168.0,-15018
+2026-12-19T00:13:33Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-0.0002901,8.0,-17.962535283553294,-60.92100000000001,62.27011352084767,-123.19111352084768,168.0,-15523
+2026-12-19T00:13:33Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-5.2e-05,8.0,-8.897362567523714,-10.92,45.08533908940819,-56.00533908940819,168.0,-15950
+2026-12-19T00:13:33Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.3e-06,8.0,-4.767012275055382,1.5330000000000001,44.768149037253124,-43.23514903725312,168.0,-16346
+2026-12-19T00:13:33Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-7.31e-05,8.0,-9.785282934465789,-15.350999999999999,43.91575624035394,-59.26675624035394,168.0,-16808
+2026-12-19T00:13:33Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.58e-05,8.0,-7.649884362214143,3.318,43.91416672267778,-40.59616672267778,168.0,-17191
+2026-12-19T00:13:33Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.7160493827155285,21.0,49.26164259497663,-28.261642594976628,168.0,-17740
+2026-12-19T00:13:33Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.301991429290554,21.0,47.563979320758705,-26.563979320758705,168.0,-18170
+2026-12-19T00:13:33Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.134969325154449,21.0,44.65437439117352,-23.65437439117352,168.0,-18555
+2026-12-19T00:13:33Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8.93e-05,8.0,-7.584695769424776,18.753,45.057743207973175,-26.304743207973175,168.0,-18961
+2026-12-19T00:13:33Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-0.0001552,8.0,-9.578544061302763,-32.592,48.212804523181504,-80.8048045231815,168.0,-19411
+2026-12-19T00:13:33Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.16e-05,8.0,-8.196348071580761,19.236,50.93219938599955,-31.696199385999552,168.0,-19871
+2026-12-19T00:13:33Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.3209036051352605,21.0,47.73670454005632,-26.736704540056323,168.0,-20272
+2026-12-19T00:13:33Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-18.2434193380232,21.0,63.996118595154314,-42.996118595154314,168.0,-20706
+2026-12-19T00:13:33Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.4e-05,8.0,-4.881052300339528,2.9399999999999995,40.02400688787048,-37.08400688787048,168.0,-20657
+2026-12-19T00:13:33Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.120109228998748,21.0,40.13131847888338,-19.13131847888338,168.0,-21267
+2026-12-19T00:13:33Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.8e-05,8.0,-5.251829530780183,12.18,41.89419293308961,-29.714192933089613,168.0,-21268
+2026-12-19T00:13:33Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.5858167948800137,21.0,42.58615120377665,-21.58615120377665,168.0,-22480
+2026-12-19T00:13:33Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.242846738112595,21.0,44.163197741439056,-23.163197741439056,168.0,-21888
+2026-12-19T00:13:33Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.5901328273253466,21.0,55.18603104228883,-34.18603104228883,168.0,-22780
+2026-12-19T00:13:33Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9e-05,8.0,-8.224360555966204,18.900000000000002,46.58084236041429,-27.680842360414285,168.0,-23988
+2026-12-19T00:13:33Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-0.34216108944162826,21.0,61.21457293642211,-40.21457293642211,168.0,-23384
+2026-12-19T00:13:33Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.5e-05,8.0,-5.084207181441647,3.15,42.54275014851102,-39.39275014851102,168.0,-24901
+2026-12-19T00:13:33Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.9594755661518395,21.0,47.152792140457684,-26.152792140457684,168.0,-24899
+2026-12-19T00:13:33Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.6e-05,8.0,-5.314685314685708,11.759999999999998,46.15414363700242,-34.39414363700242,168.0,-26114
+2026-12-19T00:13:33Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.938884440884641,21.0,42.49236410339257,-21.492364103392568,168.0,-25796
+2026-12-19T00:13:33Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.4e-05,8.0,-7.7136686207956995,2.9399999999999995,49.258784209589756,-46.31878420958976,168.0,-27319
+2026-12-19T00:13:33Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-0.6299609424187391,21.0,42.771844021684075,-21.771844021684075,168.0,-26721
+2026-12-19T00:13:33Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.288766659615751,21.0,44.654338547290486,-23.654338547290486,168.0,-27935
+2026-12-19T00:13:33Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.055185778078952,21.0,43.3709761129933,-22.370976112993297,168.0,-28223
+2026-12-19T00:13:33Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9e-06,8.0,-8.204567209080249,1.89,50.94166861868726,-49.05166861868726,168.0,-29453
+2026-12-19T00:13:33Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-13.202221615223886,21.0,53.66108158277018,-32.66108158277018,168.0,-28861
+2026-12-19T00:13:33Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-18.55574454925124,21.0,67.86236313611242,-46.86236313611242,168.0,-30984
+2026-12-19T00:13:33Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-10.438413361167909,21.0,67.14641919882772,-46.146419198827715,168.0,-30982
+2026-12-19T00:13:33Z,gate->okx,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.00304220619e-05,,,,,,,
+2026-12-19T00:13:33Z,gate->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.510000000000001e-05,,,,,,,
+2026-12-19T00:13:33Z,bitget->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.14837943392e-05,,,,,,,
+2026-12-19T00:13:33Z,okx->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:13:33Z,okx->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:13:33Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:13:33Z,bitget->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.999999999999999e-06,,,,,,,
+2026-12-19T00:13:33Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0003901,,,,,,,
+2026-12-19T00:13:33Z,gate->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.00011583551818329998,,,,,,,
+2026-12-19T00:13:33Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.27e-05,,,,,,,
+2026-12-19T00:13:33Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001516921547892,,,,,,,
+2026-12-19T00:13:33Z,gate->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.42e-05,,,,,,,
+2026-12-19T00:13:33Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.6e-05,,,,,,,
+2026-12-19T00:13:33Z,okx->okx,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:13:33Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:13:33Z,gate->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),1.0700000000000003e-05,,,,,,,
+2026-12-19T00:13:33Z,gate->okx,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001862696853424,,,,,,,
+2026-12-19T00:13:33Z,gate->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),8.400000000000001e-06,,,,,,,
+2026-12-19T00:13:33Z,okx->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:13:33Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:18:37Z,okx,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.47760717265e-05,8.0,-5.696967183506096,11.502975062565,40.04366736306818,-28.54069230050318,168.0,574
+2026-12-19T00:18:37Z,okx,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.73165684208e-05,8.0,-4.920759371586092,5.736479368367999,40.13125255096715,-34.394773182599145,168.0,-329
+2026-12-19T00:18:37Z,okx,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.166623611470023,21.0,43.445306000927815,-22.445306000927815,168.0,-425
+2026-12-19T00:18:37Z,okx,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.169628432957207,21.0,42.58548268850648,-21.58548268850648,168.0,-1531
+2026-12-19T00:18:37Z,okx,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.162764075347214,21.0,44.16363086640932,-23.16363086640932,168.0,-2131
+2026-12-19T00:18:37Z,okx,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.572889057174681,21.0,55.15151732545919,-34.15151732545919,168.0,-3127
+2026-12-19T00:18:37Z,okx,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.584904107335143,21.0,43.29353679200897,-22.29353679200897,168.0,-3627
+2026-12-19T00:18:37Z,okx,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.6294838754e-06,8.0,-7.698887938409893,1.602191613834,45.13391014880915,-43.53171853497515,168.0,-3688
+2026-12-19T00:18:37Z,okx,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.31932959817e-05,8.0,-5.713560182832866,13.270592156156999,43.809765975941886,-30.539173819784885,168.0,-4830
+2026-12-19T00:18:37Z,okx,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.955216769891747,21.0,47.147679553440916,-26.147679553440916,168.0,-5137
+2026-12-19T00:18:37Z,okx,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.84626486842e-05,8.0,-6.710471130993989,16.477156223682,41.11878736067304,-24.641631136991037,168.0,-5133
+2026-12-19T00:18:37Z,okx,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.86127743021e-05,8.0,-4.2711466249023555,6.008682603441001,40.71200985822065,-34.703327254779644,168.0,-5737
+2026-12-19T00:18:37Z,okx,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-7.7136686207956995,21.0,49.258784209589756,-28.258784209589756,168.0,-6530
+2026-12-19T00:18:37Z,okx,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9.99363608898e-05,8.0,-4.033833780836549,20.986635786858,43.52970629811512,-22.543070511257124,168.0,-7431
+2026-12-19T00:18:37Z,okx,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.353240152477957,21.0,52.70917292633871,-31.70917292633871,168.0,-7729
+2026-12-19T00:18:37Z,okx,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.732306656567211,21.0,43.36728719045747,-22.367287190457468,168.0,-8427
+2026-12-19T00:18:37Z,okx,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,2.65525529373e-05,8.0,-12.325390304025463,5.576036116833,48.2203069297682,-42.6442708129352,168.0,-9125
+2026-12-19T00:18:37Z,okx,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.640291041380754,21.0,44.548308118504295,-23.548308118504295,168.0,-9724
+2026-12-19T00:18:37Z,okx,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.8723667905815606,21.0,47.7453336225044,-26.745333622504397,168.0,-10022
+2026-12-19T00:18:37Z,okx,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-20.88772845952991,21.0,60.90958898120407,-39.90958898120407,168.0,-10534
+2026-12-19T00:18:37Z,gate,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.94e-05,8.0,-3.9293974596443793,4.074,40.043668553014214,-35.969668553014216,168.0,-12574
+2026-12-19T00:18:37Z,gate,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.97e-05,8.0,-4.133112463302613,12.536999999999999,40.13123704594915,-27.59423704594915,168.0,-13016
+2026-12-19T00:18:37Z,gate,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.445009043149261,21.0,43.44560265201344,-22.44560265201344,168.0,-13435
+2026-12-19T00:18:37Z,gate,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.167624830437756,21.0,42.58448036905299,-21.58448036905299,168.0,-13849
+2026-12-19T00:18:37Z,gate,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.14e-05,8.0,-8.325528150693318,12.894,44.16449837972054,-31.270498379720543,168.0,-14268
+2026-12-19T00:18:37Z,gate,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-8.329547175526253,21.0,50.607554513931554,-29.607554513931554,168.0,-14658
+2026-12-19T00:18:37Z,gate,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,7.31e-05,8.0,-4.11590385248517,15.350999999999999,44.939762528583735,-29.588762528583736,168.0,-15027
+2026-12-19T00:18:37Z,gate,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,-4.63e-05,8.0,-17.962535283553294,-9.723,62.27011352084767,-71.99311352084767,168.0,-15408
+2026-12-19T00:18:37Z,gate,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.8e-05,8.0,-9.519578599986867,3.78,46.34880463272761,-42.568804632727606,168.0,-15792
+2026-12-19T00:18:37Z,gate,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,4.37e-05,8.0,-5.956635692160317,9.177,47.149382936849875,-37.972382936849876,168.0,-16173
+2026-12-19T00:18:37Z,gate,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.31e-05,8.0,-5.870677364346877,6.950999999999999,42.79621750869315,-35.845217508693146,168.0,-16586
+2026-12-19T00:18:37Z,gate,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.7e-06,8.0,-3.9152874176917596,0.7769999999999999,44.27150146438656,-43.49450146438656,168.0,-16997
+2026-12-19T00:18:37Z,gate,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.25640234495484,21.0,52.34758715111453,-31.34758715111453,168.0,-17410
+2026-12-19T00:18:37Z,gate,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.521750094565123,21.0,50.08763646102353,-29.08763646102353,168.0,-17795
+2026-12-19T00:18:37Z,gate,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.753070732739449,21.0,48.894652851710305,-27.894652851710305,168.0,-18206
+2026-12-19T00:18:37Z,gate,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.3672868086531693,21.0,43.36785393064238,-22.367853930642383,168.0,-18620
+2026-12-19T00:18:37Z,gate,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,3.6e-05,8.0,-12.325390304025463,7.56,48.2203069297682,-40.6603069297682,168.0,-18991
+2026-12-19T00:18:37Z,gate,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.097111667044633,21.0,49.09959665088274,-28.099596650882738,168.0,-19412
+2026-12-19T00:18:37Z,gate,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-13.15789473684048,21.0,50.842031840820475,-29.842031840820475,168.0,-19793
+2026-12-19T00:18:37Z,gate,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-17.220685696395233,21.0,59.8478843521938,-38.8478843521938,168.0,-20213
+2026-12-19T00:18:37Z,bitget,BTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.2e-05,8.0,-4.750590712098157,2.52,40.0240308327595,-37.5040308327595,168.0,-19579
+2026-12-19T00:18:37Z,bitget,ETH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-4.134658611739672,21.0,40.13128615032989,-19.131286150329892,168.0,-20805
+2026-12-19T00:18:37Z,bitget,SOL,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,5.8e-05,8.0,-4.565423378413147,12.18,41.89516009145657,-29.715160091456568,168.0,-21091
+2026-12-19T00:18:37Z,bitget,XRP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.8772213247184606,21.0,42.58531550567886,-21.585315505678857,168.0,-21695
+2026-12-19T00:18:37Z,bitget,DOGE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.245446028937396,21.0,44.16493168502517,-23.164931685025167,168.0,-21695
+2026-12-19T00:18:37Z,bitget,ADA,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-3.7878787878786735,21.0,62.7301434198003,-41.7301434198003,168.0,-22923
+2026-12-19T00:18:37Z,bitget,AVAX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,9e-05,8.0,-7.407407407405975,18.900000000000002,44.939491835133424,-26.039491835133422,168.0,-23527
+2026-12-19T00:18:37Z,bitget,DOT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.331472746106906,21.0,62.103331401720254,-41.103331401720254,168.0,-24119
+2026-12-19T00:18:37Z,bitget,LINK,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.5e-05,8.0,-5.079687599212068,3.15,42.54048920810717,-39.39048920810717,168.0,-24118
+2026-12-19T00:18:37Z,bitget,LTC,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-9.527212099559312,21.0,44.76587740801303,-23.765877408013033,168.0,-25026
+2026-12-19T00:18:37Z,bitget,BCH,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,6.1e-05,8.0,-7.550335570469802,12.81,52.86480246766904,-40.054802467669035,168.0,-25322
+2026-12-19T00:18:37Z,bitget,TRX,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.583512748885578,21.0,41.78026552550353,-20.78026552550353,168.0,-26231
+2026-12-19T00:18:37Z,bitget,SHIB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,8e-06,8.0,-6.171887054465808,1.68,52.3456798946535,-50.6656798946535,168.0,-26233
+2026-12-19T00:18:37Z,bitget,PEPE,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-2.142677085960054,21.0,47.81506363748933,-26.81506363748933,168.0,-27434
+2026-12-19T00:18:37Z,bitget,NEAR,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-6.565014824226889,21.0,48.89481445690983,-27.894814456909828,168.0,-28044
+2026-12-19T00:18:37Z,bitget,SUI,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-5.891264096952176,21.0,45.05064715314573,-24.050647153145732,168.0,-28046
+2026-12-19T00:18:37Z,bitget,APT,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,1.2e-05,8.0,-8.222557215294968,2.52,50.96566515659024,-48.44566515659024,168.0,-29247
+2026-12-19T00:18:37Z,bitget,ARB,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.376046596286438,21.0,53.654365399375145,-32.654365399375145,168.0,-28654
+2026-12-19T00:18:37Z,bitget,OP,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-12.397334573066576,21.0,64.81390473119767,-43.81390473119767,168.0,-29551
+2026-12-19T00:18:37Z,bitget,ATOM,"INDICATIVE (current predicted funding, not realised)",unprofitable,carry below costs + entry edge,0.0001,8.0,-11.494252873562871,21.0,67.17544878570284,-46.17544878570284,168.0,-31074
+2026-12-19T00:18:37Z,bitget->okx,BTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.27760717265e-05,,,,,,,
+2026-12-19T00:18:37Z,okx->bitget,ETH,INDICATIVE,info,cross-exchange funding differential (strategy C input),7.268343157920001e-05,,,,,,,
+2026-12-19T00:18:37Z,bitget->okx,SOL,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.2000000000000004e-05,,,,,,,
+2026-12-19T00:18:37Z,okx->okx,XRP,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:18:37Z,gate->okx,DOGE,INDICATIVE,info,cross-exchange funding differential (strategy C input),3.86e-05,,,,,,,
+2026-12-19T00:18:37Z,okx->okx,ADA,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:18:37Z,gate->okx,AVAX,INDICATIVE,info,cross-exchange funding differential (strategy C input),2.6900000000000003e-05,,,,,,,
+2026-12-19T00:18:37Z,gate->bitget,DOT,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0001463,,,,,,,
+2026-12-19T00:18:37Z,bitget->okx,LINK,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.8193295981699996e-05,,,,,,,
+2026-12-19T00:18:37Z,gate->okx,LTC,INDICATIVE,info,cross-exchange funding differential (strategy C input),5.6300000000000006e-05,,,,,,,
+2026-12-19T00:18:37Z,gate->okx,BCH,INDICATIVE,info,cross-exchange funding differential (strategy C input),4.536264868420001e-05,,,,,,,
+2026-12-19T00:18:37Z,gate->bitget,TRX,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.630000000000001e-05,,,,,,,
+2026-12-19T00:18:37Z,bitget->okx,SHIB,INDICATIVE,info,cross-exchange funding differential (strategy C input),9.2e-05,,,,,,,
+2026-12-19T00:18:37Z,okx->gate,PEPE,INDICATIVE,info,cross-exchange funding differential (strategy C input),6.363911020000005e-08,,,,,,,
+2026-12-19T00:18:37Z,okx->okx,NEAR,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:18:37Z,okx->okx,SUI,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:18:37Z,bitget->gate,APT,INDICATIVE,info,cross-exchange funding differential (strategy C input),2.4e-05,,,,,,,
+2026-12-19T00:18:37Z,okx->okx,ARB,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:18:37Z,okx->okx,OP,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
+2026-12-19T00:18:37Z,okx->okx,ATOM,INDICATIVE,info,cross-exchange funding differential (strategy C input),0.0,,,,,,,
