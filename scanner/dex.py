@@ -8,7 +8,7 @@ subtracts the network fee (GAS_UNITS x gas price + L1 data fee). Taking the pool
 the best gross round trip whenever a profitable one exists: any other pool gives fewer tokens to sell.
 
 A gap visible in block N cannot be traded in block N. Each newly seen profitable gap gets ONE paper trade, re-quoted
-`delay_blocks` later. It assumes an atomic arbitrage contract: if the round trip no longer returns more than it cost, the
+exactly `delay_blocks` later. It assumes an atomic arbitrage contract: if the round trip no longer returns more than it cost, the
 transaction reverts and only the network fee is lost. Not modelled: priority fees and faster bots, so results are optimistic.
 
 Outputs (results/dex/): latest.json, dex_<ts>.json, trades.csv."""
@@ -44,6 +44,7 @@ VENUES = {"uniswap3": ("0x3d4e44Eb1374240CE5F1B871ab261CD16335B76a", "v3", (100,
           "aeroslip": ("0x254cF9E1E6e233aa1AC962CB9B05b2cfeAaE15b0", "slip", (1, 50, 100, 200, 2000)),
           "aerodrome": ("0xcF77a3Ba9A5CA399B7c97c74d54e5b1Beb874E43", "v2", (0,))}
 GAS_UNITS = 300_000         # assumption: two swaps in one contract call
+SURVIVAL_BLOCKS = (1, 2, 5, 10, 25)
 TX_BYTES = 600              # assumption: size used for the L1 data fee
 
 
@@ -166,6 +167,7 @@ class DexScanner:
         self.counts = {"profitable": 0, "negative_after_network_fee": 0, "no_gross_gap": 0, "quote_failed": 0}
         self.best, self.episodes, self.open_eps, self.trades = {}, [], {}, []
         self.ticks, self.failed_ticks = 0, 0
+        self.seen_blocks = []                               # (block, monotonic s) of the first and latest scan
 
     # ---- setup ----------------------------------------------------------------------------------------------------
     def setup(self):
@@ -217,6 +219,7 @@ class DexScanner:
     # ---- one scan ---------------------------------------------------------------------------------------------------
     def tick(self):
         block = self.chain.block()
+        self.seen_blocks = self.seen_blocks[:1] + [(block, self.clock())]
         self._price(block, self.pools.get(("USDC", "WETH")) or [("uniswap3", 500)])
         jobs = [(q, t, usd, self._raw(q, usd), ps) for (q, t), ps in self.pools.items() for usd in self.sizes]
         flat = [(j, p) for j in jobs for p in j[4]]
@@ -257,24 +260,34 @@ class DexScanner:
             self._paper_trade(fresh, block)
 
     def _paper_trade(self, fresh, block):
-        """Re-quote each new gap `delay` blocks later: what a transaction sent after seeing it would have met."""
-        for _ in range(30):
-            later = self.chain.block()
-            if later >= block + self.delay:
+        """Re-quote each new gap at EXACT later blocks (a scan takes seconds, i.e. many blocks, so "latest" would be far too
+        late). The paper result uses `delay` blocks; the other delays only show how long the gap survived."""
+        delays = sorted({self.delay, *SURVIVAL_BLOCKS})
+        for _ in range(60):
+            if self.chain.block() >= block + delays[-1]:
                 break
             self.sleep(1)
         else:
             self.notes.append(f"block {block}: chain did not advance, {len(fresh)} paper trades skipped")
             return
-        got = self.chain.calls([quote_call(k[3], TOKENS[k[0]], TOKENS[k[1]], amt) for k, amt, _ in fresh], later)
-        qty = [amount_out(k[3], x) for (k, _, _), x in zip(fresh, got)]
-        back = self.chain.calls([quote_call(k[4], TOKENS[k[1]], TOKENS[k[0]], n) for (k, _, _), n in zip(fresh, qty)], later)
-        for (k, amt, row), x in zip(fresh, back):
-            gross = self._usd(k[0], amount_out(k[4], x) - amt)
+        after = {}
+        try:
+            for d in delays:
+                got = self.chain.calls([quote_call(k[3], TOKENS[k[0]], TOKENS[k[1]], amt) for k, amt, _ in fresh], block + d)
+                qty = [amount_out(k[3], x) for (k, _, _), x in zip(fresh, got)]
+                back = self.chain.calls([quote_call(k[4], TOKENS[k[1]], TOKENS[k[0]], n) for (k, _, _), n in zip(fresh, qty)], block + d)
+                after[d] = [self._usd(k[0], amount_out(k[4], x) - amt) for (k, amt, _), x in zip(fresh, back)]
+        except RpcError as e:
+            self.notes.append(f"block {block}: {len(fresh)} paper trades skipped, later quotes unavailable ({str(e)[:120]})")
+            return
+        for i, (_, _, row) in enumerate(fresh):
+            gross = after[self.delay][i]
             filled = gross > 0
-            self.trades.append({**{f: row[f] for f in ("ts", "pair", "size_usd", "buy", "sell")}, "seen_block": block, "exec_block": later,
-                                "seen_net_usd": row["net_usd"], "result": "filled" if filled else "reverted",
-                                "network_fee_usd": self.gas_usd, "paper_pnl_usd": (gross if filled else 0.0) - self.gas_usd})
+            self.trades.append({**{f: row[f] for f in ("ts", "pair", "size_usd", "buy", "sell")}, "seen_block": block,
+                                "exec_block": block + self.delay, "seen_net_usd": row["net_usd"],
+                                "result": "filled" if filled else "reverted", "network_fee_usd": self.gas_usd,
+                                "paper_pnl_usd": (gross if filled else 0.0) - self.gas_usd,
+                                **{f"net_after_{d}_blocks": after[d][i] - self.gas_usd for d in delays}})
 
     def _close(self, key, censored=False):
         ep = self.open_eps.pop(key)
@@ -291,13 +304,19 @@ class DexScanner:
         return {"scans": self.ticks, "failed_scans": self.failed_ticks, "evaluations": sum(self.counts.values()),
                 "statuses": self.counts, "episodes": len(self.episodes), "by_size_usd": by}
 
+    def _block_ms(self):
+        if len(self.seen_blocks) < 2 or self.seen_blocks[1][0] <= self.seen_blocks[0][0]:
+            return None
+        (b0, t0), (b1, t1) = self.seen_blocks
+        return round((t1 - t0) / (b1 - b0) * 1000)
+
     def save(self, final=False):
         if final:
             for k in list(self.open_eps):
                 self._close(k, censored=True)
         rep = {"mode": "PAPER: read-only DEX quotes; nothing is signed or sent", "chain": "base", "started": iso(self.started),
                "updated": iso(now_ms()), "final": final, "minutes": self.minutes, "every_s": self.every_s, "stop_reason": self.stop_reason,
-               "assumptions": {"gas_units": GAS_UNITS, "tx_bytes": TX_BYTES, "delay_blocks": self.delay,
+               "assumptions": {"gas_units": GAS_UNITS, "tx_bytes": TX_BYTES, "delay_blocks": self.delay, "measured_block_ms": self._block_ms(),
                                "not_modelled": "priority fees, competing bots, cost of deploying an atomic contract"},
                "eth_usd": self.eth_usd, "network_fee_usd": self.gas_usd,
                "pools": {f"{t}/{q}": [_name(p) for p in ps] for (q, t), ps in self.pools.items()}, "summary": self.summary(),

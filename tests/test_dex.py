@@ -92,7 +92,7 @@ def test_persistent_gap_is_one_paper_trade_net_of_all_costs(monkeypatch, tmp_pat
     assert rep["summary"]["statuses"]["profitable"] == 3 and len(rep["episodes"]) == 1
     (t,) = rep["trades"]                                    # same gap three times: traded once, not added up
     assert (t["buy"], t["sell"], t["result"]) == ("uniswap3:500", "uniswap3:3000", "filled")
-    assert t["paper_pnl_usd"] == pytest.approx(gross - sc.gas_usd, abs=1e-4) and t["exec_block"] >= t["seen_block"] + 2
+    assert t["paper_pnl_usd"] == pytest.approx(gross - sc.gas_usd, abs=1e-4) and t["exec_block"] == t["seen_block"] + 2
     assert json.load(open(tmp_path / "dex" / "latest.json"))["final"]
     assert fake.methods == {"eth_chainId", "eth_blockNumber", "eth_call", "eth_gasPrice"}
 
@@ -102,6 +102,18 @@ def test_gap_gone_two_blocks_later_loses_the_network_fee(monkeypatch, tmp_path):
     sc.setup(); sc.tick()
     (t,) = sc.trades
     assert t["seen_net_usd"] > 0 and t["result"] == "reverted" and t["paper_pnl_usd"] == pytest.approx(-sc.gas_usd)
+
+
+def test_delay_is_exact_even_when_the_scan_is_slow(monkeypatch, tmp_path):
+    # seen at 102; still there at 104, gone from 105 on. The chain is far past 104 by the time the trade is re-quoted.
+    sc, fake = scanner(monkeypatch, tmp_path, {500: 2000.0, 3000: lambda b: 2040.0 if b <= 104 else 2000.0})
+    sc.setup()
+    price = sc._price
+    sc._price = lambda *a: (price(*a), setattr(fake, "n", 140))
+    sc.tick()
+    (t,) = sc.trades
+    assert t["seen_block"] == 102 and t["result"] == "filled" and t["net_after_2_blocks"] == t["paper_pnl_usd"] > 0
+    assert t["net_after_5_blocks"] < 0
 
 
 def test_pool_fees_kill_a_small_gap(monkeypatch, tmp_path):
