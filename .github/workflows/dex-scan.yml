@@ -1,0 +1,48 @@
+name: 13. DEX scanner (paper)
+
+# Manual only. Reads public DEX quotes on the Base chain for `minutes`, paper-trades the gaps it finds, saves and stops.
+# No wallet, no key, nothing is signed or sent. Cancelling the run saves partial results.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Runtime in minutes (1-340)"
+        type: string
+        default: "20"
+      every_s:
+        description: "Seconds between scans (>= 2)"
+        type: string
+        default: "10"
+      sizes:
+        description: "Trade sizes in USD, comma separated"
+        type: string
+        default: "30,100,1000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dex-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: scripts/results_branch.sh pull
+      - name: Scan (bounded)
+        env:
+          MINUTES: ${{ inputs.minutes }}
+          EVERY: ${{ inputs.every_s }}
+          SIZES: ${{ inputs.sizes }}
+        run: python -m scanner.dex --minutes "$MINUTES" --every "$EVERY" --sizes "$SIZES"
+      - name: Persist results
+        if: always()
+        run: scripts/results_branch.sh push "dex scan run ${{ github.run_id }}"
