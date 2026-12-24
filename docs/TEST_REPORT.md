@@ -241,6 +241,24 @@ Baselines were measured again under the new risk basis. The old records are kept
 - **Equity.** It ended at 99.41 (−0.59 %): +0.15 from the trades and +0.20 from OP's price rise, against about −0.94 because OP is now held on htx at htx's lower mark (0.06365, against 0.06602 on okx). No risk halt.
 - **Conclusion.** The gap is real at htx's ask but cannot be harvested repeatedly. Each cycle needs OP moved from htx to okx and USDT moved back, which costs transfers that were not simulated. With pre-funded inventory, the total result is negative because the inventory ends up on the venue with the lower price.
 
+### DEX scanner on Base, paper only (runs 51453232399, 51453785758, 51459345629)
+
+Read-only quotes from Uniswap v3, PancakeSwap v3 and Aerodrome pools, 13 pairs. The sizes (30, 100, 1000 USD) are alternatives on the same gaps, so their results must not be added together.
+
+| Run | Minutes | Evaluations | Profitable after network fee | Distinct moments | Paper trades filled |
+|---|---|---|---|---|---|
+| 51453232399 | 2 | 468 | 0 | 0 | 0 |
+| 51453785758 (before the fix) | 30 | 10,257 | 5 | 2 | 0 of 5 |
+| 51459345629 (after the fix) | 60 | 28,080 | 2 | 1 | 0 of 2 |
+
+- **Bug found.** The delayed re-quote used the latest block after a scan lasting several seconds. In run 51453785758 it came 31 to 34 blocks late instead of 2, so its reverted trades do not measure a two-block delay.
+  - **Fix:** the re-quote is pinned to exactly the seen block plus the delay, and is also recorded after 1, 2, 5, 10 and 25 blocks.
+- **Block time.** Measured at about 200 ms, so two blocks are about 0.4 s.
+- **The one gap in the corrected run.** VIRTUAL/WETH at 23:55:10 UTC, bought on Uniswap v3 and sold on Aerodrome Slipstream. It showed +0.066 USD net on 30 USD and +0.175 USD on 100 USD. One block later the same trades were worth -0.035 and -0.161 USD.
+- **Paper P&L of the corrected run.** -0.0028 USD at 30 USD, -0.0028 at 100 USD, and no trades at 1000 USD. Each loss is the network fee of one reverted transaction.
+- **Conclusion.** Gaps were rare, small and, in the one case measured properly, gone within one block. The scan samples every 5 seconds, so gaps that opened and closed between scans were not seen. One gap is too few to estimate how long gaps usually last.
+- **Not modelled.** Priority fees, competing bots, and the cost of deploying an atomic contract. All three would make real results worse.
+
 ## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
