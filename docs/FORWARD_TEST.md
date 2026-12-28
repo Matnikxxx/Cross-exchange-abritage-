@@ -1,5 +1,9 @@
 # Strategy forward tests
 
+**The active ledgers are not in this repository.** They run in `Matnikxxx/Crypto-arb` (branch `platform-results`,
+`results/forward/`), from which this code was imported on 2026-12-18. Read results there and run the daily check there.
+Do not run workflow 7 with `mode=forward` here: it would start new ledgers at 1000 that conflict with the real ones.
+
 Three separate paper ledgers, each starting at 1000 (250 per coin: BTC, ETH, SOL, XRP):
 
 | Key | Spec | Code | Ledger | Started |
