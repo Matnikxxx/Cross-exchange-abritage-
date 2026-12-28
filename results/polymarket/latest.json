@@ -1,0 +1,163 @@
+{
+ "mode": "RESEARCH: read-only public data; nothing is traded",
+ "created": "2026-12-28T21:28:33Z",
+ "params": {
+  "start": "2026-11-01",
+  "end": "2026-11-15",
+  "per_day": 40,
+  "seed": 1
+ },
+ "counts": {
+  "markets_listed": 44962,
+  "markets_used": 523,
+  "no_usable_price": 37
+ },
+ "requests": 1063,
+ "requests_failed": 0,
+ "half_spread_by_price": {
+  "0.01-0.05": {
+   "n": 1263,
+   "mean": 0.012747426761678544,
+   "median": 0.011
+  },
+  "0.05-0.1": {
+   "n": 227,
+   "mean": 0.03027973568281938,
+   "median": 0.024999999999999998
+  },
+  "0.1-0.2": {
+   "n": 173,
+   "mean": 0.045,
+   "median": 0.03
+  },
+  "0.2-0.3": {
+   "n": 96,
+   "mean": 0.05665104166666667,
+   "median": 0.030000000000000013
+  },
+  "0.3-0.4": {
+   "n": 92,
+   "mean": 0.08814130434782609,
+   "median": 0.02499999999999998
+  },
+  "0.4-0.5": {
+   "n": 88,
+   "mean": 0.07908522727272728,
+   "median": 0.014749999999999985
+  },
+  "0.5-0.6": {
+   "n": 88,
+   "mean": 0.07616477272727272,
+   "median": 0.015000000000000013
+  },
+  "0.6-0.7": {
+   "n": 92,
+   "mean": 0.09202173913043478,
+   "median": 0.023249999999999993
+  },
+  "0.7-0.8": {
+   "n": 95,
+   "mean": 0.054615789473684215,
+   "median": 0.02999999999999997
+  },
+  "0.8-0.9": {
+   "n": 175,
+   "mean": 0.045457142857142856,
+   "median": 0.03
+  },
+  "0.9-0.95": {
+   "n": 221,
+   "mean": 0.031092760180995473,
+   "median": 0.025
+  },
+  "0.95-0.99": {
+   "n": 1225,
+   "mean": 0.013023673469387756,
+   "median": 0.011
+  }
+ },
+ "current_fee_rates": {
+  "politics": 0.05,
+  "crypto": 0.01,
+  "finance": 0.05,
+  "economics": 0.01,
+  "tech": 0.05,
+  "zero": 0,
+  "general": 0.05,
+  "culture": 0.01,
+  "weather": 0.01,
+  "mentions": 0.01,
+  "sports": 0.05
+ },
+ "split": "2026-11-09T09:36:00Z",
+ "cells_tested": 3,
+ "z_needed_discovery": 2.13,
+ "z_needed_holdout": 1.64,
+ "picked": 0,
+ "survived": 0,
+ "verdict": "NO EDGE FOUND",
+ "cells": [
+  {
+   "kind": "other",
+   "price": "0.4-0.5",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 55,
+    "events": 55,
+    "avg_price": 0.4613,
+    "win_rate": 0.4091,
+    "gross_roi": -0.0672,
+    "net_roi": -0.2274,
+    "z": -3.62
+   },
+   "holdout": null,
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.5-0.6",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 80,
+    "events": 49,
+    "avg_price": 0.5135,
+    "win_rate": 0.5,
+    "gross_roi": -0.0652,
+    "net_roi": -0.1924,
+    "z": -4.66
+   },
+   "holdout": {
+    "n": 59,
+    "events": 46,
+    "avg_price": 0.523,
+    "win_rate": 0.6356,
+    "gross_roi": 0.1662,
+    "net_roi": 0.0092,
+    "z": 0.11
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.5-0.6",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 75,
+    "events": 64,
+    "avg_price": 0.5257,
+    "win_rate": 0.5667,
+    "gross_roi": 0.0449,
+    "net_roi": -0.0988,
+    "z": -1.98
+   },
+   "holdout": null,
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  }
+ ]
+}
