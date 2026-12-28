@@ -1,0 +1,56 @@
+{
+ "mode": "RESEARCH: read-only public data; nothing is traded",
+ "calibration": "2026-12-28T21:31:33Z",
+ "requests_failed": 0,
+ "verdict": "NOT CONFIRMED AT REAL PRICES",
+ "patterns": [
+  {
+   "cell": {
+    "kind": "no",
+    "price": "0.5-0.6",
+    "days_before_end": 7
+   },
+   "counts": {
+    "priced": 167,
+    "nobody_bought_within_a_day": 1156
+   },
+   "in_range": {
+    "discovery": {
+     "n": 27,
+     "price_paid": 0.5532,
+     "chart_price": 0.5428,
+     "win_rate": 0.4815,
+     "net_roi": -0.1487,
+     "z": -0.85
+    },
+    "holdout": {
+     "n": 19,
+     "price_paid": 0.5529,
+     "chart_price": 0.5429,
+     "win_rate": 0.5789,
+     "net_roi": 0.027,
+     "z": 0.12
+    }
+   },
+   "any_price": {
+    "discovery": {
+     "n": 93,
+     "price_paid": 0.6407,
+     "chart_price": 0.5323,
+     "win_rate": 0.6237,
+     "net_roi": -0.0374,
+     "z": -0.6
+    },
+    "holdout": {
+     "n": 73,
+     "price_paid": 0.4013,
+     "chart_price": 0.5239,
+     "win_rate": 0.3425,
+     "net_roi": -0.1585,
+     "z": -1.27
+    }
+   },
+   "confirmed": false
+  }
+ ]
+}
