@@ -1,0 +1,65 @@
+name: 15. Polymarket pattern check
+
+# Manual only. Re-checks a pattern found by workflow 14 against real trades. Public data only: no wallet, no key, no orders.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run number (id) of the calibration run to check"
+        type: string
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: polymarket-observations
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Diagnose
+        run: |
+          cat > an.py <<'P'
+          import gzip,json,collections,statistics as st
+          O=[json.loads(l) for l in gzip.open('polymarket_observations.jsonl.gz','rt')]
+          S=[o for o in O if o['kind']=='no' and o['bucket']==6 and o['h']==7]
+          print(len(O),len(S), 'both-side ids')
+          def show(n,key,rows,top=14):
+              g=collections.defaultdict(list)
+              for r in rows: g[key(r)].append(r)
+              print('--',n)
+              for k,v in sorted(g.items(),key=lambda x:-len(x[1]))[:top]:
+                  print(k,len(v),'sig',round(st.fmean(r['signal'] for r in v),3),'fill',round(st.fmean(r['fill'] for r in v),3),'win',round(st.fmean(r['pay'] for r in v),3))
+          show('family',lambda r:r['family'],S)
+          show('signal',lambda r:round(r['signal'],3),S)
+          show('volume',lambda r:'<3k' if r['volume']<3e3 else '<10k' if r['volume']<1e4 else '<100k' if r['volume']<1e5 else '100k+',S)
+          show('unchanged signal=fill',lambda r:r['signal']==r['fill'],S)
+          show('fill',lambda r:round(r['fill'],1),S)
+          Y=[o for o in O if o['kind']=='yes' and o['bucket'] in(5,6) and o['h']==7]
+          show('YES near .5 by signal',lambda r:round(r['signal'],2),Y)
+
+          import requests
+          from collections import Counter
+          def g(u,n=1500,**p):
+              r=requests.get(u,params=p,timeout=60); print("\n###",r.status_code,r.url[:300]); print(r.text[:n]); return r
+          t=requests.get("https://docs.polymarket.com/llms.txt").text
+          print([l[:160] for l in t.splitlines() if "trade" in l.lower() and "api-reference" in l])
+          sp=requests.get("https://data-api.polymarket.com/v2/openapi.json").json()
+          op=sp["paths"]["/v2/trades"]["get"]; print(op["description"][:3500])
+          for p in op["parameters"]: print(p["name"],"|",p.get("description","")[:350].replace("\n"," "))
+          print(json.dumps(sp["components"]["schemas"].get("Trade") or {})[:3000])
+          ids=[o["id"] for o in S[::len(S)//3]][:3]
+          ms=requests.get("https://gamma-api.polymarket.com/markets/keyset",params={"id":ids,"closed":"true","limit":100}).json()["markets"]
+          for m in ms:
+              o=next(x for x in S if x["id"]==m["id"]); at=int(o["end"]-7*86400)
+              print("\nMARKET",m["question"],m["startDate"],m["endDate"],m.get("gameStartTime"),m["volumeNum"],"signal",o["signal"],"fill",o["fill"],"pay",o["pay"],"entry",at)
+              g("https://data-api.polymarket.com/v2/trades",1300,condition=m["conditionId"],limit=3)
+              g("https://data-api.polymarket.com/v2/prices-history",900,token_id=json.loads(m["clobTokenIds"])[0],start=at-86400,end=at+86400,bucket_seconds=10800)
+          P
+          pip -q install requests && python an.py
