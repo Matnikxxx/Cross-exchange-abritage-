@@ -3,10 +3,10 @@ after the spread and fees? Read-only public data; no wallet, no key, no orders.
 
     python -m polymarket.calibration --start 2025-10-01 --end 2026-12-10 --per-day 60
 
-Rules fixed before any data was seen:
+Rules (the spread was changed from mean to median after a 15-day smoke run, because of the spreads and not the results):
 - entry 1 day and 7 days before the SCHEDULED end; markets already closed by then are skipped;
 - signal = last history bucket completed before entry; fill = first bucket starting at or after entry, plus half the
-  spread measured on comparable open markets, plus the taker fee; settlement points are never used as prices;
+  median spread of comparable open markets (a trader skips near-empty books, which inflate the mean), plus the taker fee; settlement points are never used as prices;
 - one cell = (side kind, price bucket, horizon); patterns are picked on the first 60 % of the period (Bonferroni over all
   cells) and judged once on the rest;
 - z-scores are the lower of clustering by event and by end day, because markets of one event or day are not independent.
@@ -195,16 +195,19 @@ def stats(rows):
     return {"n": n, "events": len({r["event"] for r in rows}), "avg_price": round(statistics.fmean(r["signal"] for r in rows), 4),
             "win_rate": round(statistics.fmean(r["pay"] for r in rows), 4),
             "gross_roi": round(sum(r["pay"] - r["fill"] for r in rows) / sum(r["fill"] for r in rows), 4),
-            "net_roi": round(sum(r["pnl"] for r in rows) / cost, 4), "z": round(z_score(rows), 2)}
+            "net_roi": round(sum(r["pnl"] for r in rows) / cost, 4),
+            "net_roi_mean_spread": round(sum(r["pnl_strict"] for r in rows) / sum(r["cost_strict"] for r in rows), 4), "z": round(z_score(rows), 2)}
 
 
 def analyze(obs, spreads, fees, start, end):
     """Pick patterns on the discovery period, judge them once on the holdout."""
     split = start + DISCOVERY * (end - start)
     cells = collections.defaultdict(lambda: ([], []))
-    worst = max(s["mean"] for s in spreads.values())
+    worst = {k: max(s[k] for s in spreads.values()) for k in ("mean", "median")}
     for o in obs:
-        o["pnl"], o["cost"] = pnl(o, spreads.get(o["bucket"], {"mean": worst})["mean"], fees)
+        s = spreads.get(o["bucket"], worst)
+        o["pnl"], o["cost"] = pnl(o, s["median"], fees)
+        o["pnl_strict"], o["cost_strict"] = pnl(o, s["mean"], fees)
         if o["end"] < split:
             cells[o["kind"], o["bucket"], o["h"]][0].append(o)
         elif o["end"] - o["h"] * DAY >= split:          # holdout trades start after every discovery market has ended
