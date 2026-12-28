@@ -1,0 +1,1670 @@
+{
+ "mode": "RESEARCH: read-only public data; nothing is traded",
+ "created": "2026-12-28T21:31:33Z",
+ "params": {
+  "start": "2025-10-01",
+  "end": "2026-12-10",
+  "per_day": 60,
+  "seed": 1
+ },
+ "counts": {
+  "markets_listed": 680187,
+  "days_failed": 3,
+  "markets_used": 20946,
+  "no_usable_price": 4863
+ },
+ "requests": 32913,
+ "requests_failed": 3,
+ "half_spread_by_price": {
+  "0.01-0.05": {
+   "n": 1257,
+   "mean": 0.012771280827366746,
+   "median": 0.011
+  },
+  "0.05-0.1": {
+   "n": 232,
+   "mean": 0.030372844827586207,
+   "median": 0.02499999999999998
+  },
+  "0.1-0.2": {
+   "n": 175,
+   "mean": 0.04698285714285714,
+   "median": 0.0315
+  },
+  "0.2-0.3": {
+   "n": 95,
+   "mean": 0.05486315789473685,
+   "median": 0.02600000000000001
+  },
+  "0.3-0.4": {
+   "n": 94,
+   "mean": 0.09081382978723404,
+   "median": 0.023250000000000007
+  },
+  "0.4-0.5": {
+   "n": 85,
+   "mean": 0.07734117647058823,
+   "median": 0.010000000000000009
+  },
+  "0.5-0.6": {
+   "n": 85,
+   "mean": 0.07392941176470588,
+   "median": 0.010000000000000009
+  },
+  "0.6-0.7": {
+   "n": 92,
+   "mean": 0.0931141304347826,
+   "median": 0.02075000000000002
+  },
+  "0.7-0.8": {
+   "n": 98,
+   "mean": 0.05410204081632654,
+   "median": 0.025750000000000016
+  },
+  "0.8-0.9": {
+   "n": 174,
+   "mean": 0.047540229885057475,
+   "median": 0.032
+  },
+  "0.9-0.95": {
+   "n": 228,
+   "mean": 0.030975877192982452,
+   "median": 0.025
+  },
+  "0.95-0.99": {
+   "n": 1219,
+   "mean": 0.013060295324036096,
+   "median": 0.011000000000000001
+  }
+ },
+ "current_fee_rates": {
+  "politics": 0.05,
+  "crypto": 0.01,
+  "finance": 0.05,
+  "economics": 0.01,
+  "tech": 0.05,
+  "zero": 0,
+  "general": 0.05,
+  "culture": 0.01,
+  "weather": 0.01,
+  "mentions": 0.01,
+  "sports": 0.05
+ },
+ "split": "2026-06-19T00:00:00Z",
+ "cells_tested": 56,
+ "z_needed_discovery": 3.12,
+ "z_needed_holdout": 1.64,
+ "picked": 1,
+ "survived": 1,
+ "verdict": "CANDIDATE FOR PAPER TRADING",
+ "cells": [
+  {
+   "kind": "no",
+   "price": "0.1-0.2",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 105,
+    "events": 104,
+    "avg_price": 0.1476,
+    "win_rate": 0.1429,
+    "gross_roi": 0.0165,
+    "net_roi": -0.1985,
+    "net_roi_mean_spread": -0.2643,
+    "z": -1.04
+   },
+   "holdout": {
+    "n": 38,
+    "events": 37,
+    "avg_price": 0.1479,
+    "win_rate": 0.0526,
+    "gross_roi": -0.6218,
+    "net_roi": -0.6992,
+    "net_roi_mean_spread": -0.7241,
+    "z": -3.89
+   },
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.1-0.2",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 51,
+    "events": 51,
+    "avg_price": 0.148,
+    "win_rate": 0.098,
+    "gross_roi": -0.3514,
+    "net_roi": -0.481,
+    "net_roi_mean_spread": -0.5213,
+    "z": -2.06
+   },
+   "holdout": {
+    "n": 17,
+    "events": 17,
+    "avg_price": 0.1619,
+    "win_rate": 0.1176,
+    "gross_roi": -0.3568,
+    "net_roi": -0.4618,
+    "net_roi_mean_spread": -0.498,
+    "z": -1.22
+   },
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.2-0.3",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 118,
+    "events": 116,
+    "avg_price": 0.2516,
+    "win_rate": 0.2966,
+    "gross_roi": 0.1263,
+    "net_roi": -0.0054,
+    "net_roi_mean_spread": -0.0947,
+    "z": -0.05
+   },
+   "holdout": {
+    "n": 53,
+    "events": 53,
+    "avg_price": 0.2599,
+    "win_rate": 0.2264,
+    "gross_roi": -0.1847,
+    "net_roi": -0.27,
+    "net_roi_mean_spread": -0.3328,
+    "z": -1.52
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.2-0.3",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 57,
+    "events": 56,
+    "avg_price": 0.2503,
+    "win_rate": 0.2807,
+    "gross_roi": 0.1682,
+    "net_roi": 0.0189,
+    "net_roi_mean_spread": -0.0796,
+    "z": 0.09
+   },
+   "holdout": {
+    "n": 23,
+    "events": 23,
+    "avg_price": 0.2502,
+    "win_rate": 0.2609,
+    "gross_roi": 0.0068,
+    "net_roi": -0.1102,
+    "net_roi_mean_spread": -0.1912,
+    "z": -0.36
+   },
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.3-0.4",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 155,
+    "events": 153,
+    "avg_price": 0.348,
+    "win_rate": 0.4129,
+    "gross_roi": 0.1539,
+    "net_roi": 0.0545,
+    "net_roi_mean_spread": -0.1017,
+    "z": 0.54
+   },
+   "holdout": {
+    "n": 112,
+    "events": 112,
+    "avg_price": 0.3581,
+    "win_rate": 0.4196,
+    "gross_roi": 0.2025,
+    "net_roi": 0.0988,
+    "net_roi_mean_spread": -0.0674,
+    "z": 0.8
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.3-0.4",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 86,
+    "events": 83,
+    "avg_price": 0.3508,
+    "win_rate": 0.3605,
+    "gross_roi": 0.023,
+    "net_roi": -0.068,
+    "net_roi_mean_spread": -0.2077,
+    "z": -0.51
+   },
+   "holdout": {
+    "n": 43,
+    "events": 43,
+    "avg_price": 0.351,
+    "win_rate": 0.3488,
+    "gross_roi": -0.0208,
+    "net_roi": -0.1012,
+    "net_roi_mean_spread": -0.2328,
+    "z": -0.55
+   },
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.4-0.5",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 330,
+    "events": 323,
+    "avg_price": 0.4537,
+    "win_rate": 0.4697,
+    "gross_roi": 0.0268,
+    "net_roi": -0.0191,
+    "net_roi_mean_spread": -0.1389,
+    "z": -0.36
+   },
+   "holdout": {
+    "n": 254,
+    "events": 253,
+    "avg_price": 0.4542,
+    "win_rate": 0.4449,
+    "gross_roi": -0.0249,
+    "net_roi": -0.0648,
+    "net_roi_mean_spread": -0.1806,
+    "z": -1.02
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.4-0.5",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 266,
+    "events": 263,
+    "avg_price": 0.4642,
+    "win_rate": 0.4981,
+    "gross_roi": 0.0499,
+    "net_roi": 0.004,
+    "net_roi_mean_spread": -0.115,
+    "z": 0.07
+   },
+   "holdout": {
+    "n": 157,
+    "events": 157,
+    "avg_price": 0.4644,
+    "win_rate": 0.3439,
+    "gross_roi": -0.2334,
+    "net_roi": -0.2678,
+    "net_roi_mean_spread": -0.3588,
+    "z": -3.36
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.5-0.6",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 484,
+    "events": 466,
+    "avg_price": 0.5422,
+    "win_rate": 0.5795,
+    "gross_roi": 0.0366,
+    "net_roi": -0.0002,
+    "net_roi_mean_spread": -0.0959,
+    "z": -0.01
+   },
+   "holdout": {
+    "n": 385,
+    "events": 382,
+    "avg_price": 0.5457,
+    "win_rate": 0.587,
+    "gross_roi": 0.0344,
+    "net_roi": 0.0019,
+    "net_roi_mean_spread": -0.0946,
+    "z": 0.04
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.5-0.6",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 663,
+    "events": 630,
+    "avg_price": 0.5302,
+    "win_rate": 0.6433,
+    "gross_roi": 0.1507,
+    "net_roi": 0.1083,
+    "net_roi_mean_spread": 0.0006,
+    "z": 3.48
+   },
+   "holdout": {
+    "n": 647,
+    "events": 637,
+    "avg_price": 0.5269,
+    "win_rate": 0.6321,
+    "gross_roi": 0.1931,
+    "net_roi": 0.1472,
+    "net_roi_mean_spread": 0.0301,
+    "z": 4.1
+   },
+   "holdout_enough": true,
+   "picked": true,
+   "survived": true
+  },
+  {
+   "kind": "no",
+   "price": "0.6-0.7",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 599,
+    "events": 572,
+    "avg_price": 0.6557,
+    "win_rate": 0.6928,
+    "gross_roi": 0.0392,
+    "net_roi": -0.0053,
+    "net_roi_mean_spread": -0.0951,
+    "z": -0.2
+   },
+   "holdout": {
+    "n": 424,
+    "events": 422,
+    "avg_price": 0.6502,
+    "win_rate": 0.6156,
+    "gross_roi": -0.0522,
+    "net_roi": -0.0902,
+    "net_roi_mean_spread": -0.1763,
+    "z": -2.58
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.6-0.7",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 286,
+    "events": 277,
+    "avg_price": 0.6484,
+    "win_rate": 0.7133,
+    "gross_roi": 0.0885,
+    "net_roi": 0.0393,
+    "net_roi_mean_spread": -0.0568,
+    "z": 0.94
+   },
+   "holdout": {
+    "n": 227,
+    "events": 218,
+    "avg_price": 0.6425,
+    "win_rate": 0.7489,
+    "gross_roi": 0.1424,
+    "net_roi": 0.0914,
+    "net_roi_mean_spread": -0.0086,
+    "z": 2.09
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.7-0.8",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 885,
+    "events": 862,
+    "avg_price": 0.7452,
+    "win_rate": 0.7695,
+    "gross_roi": 0.0302,
+    "net_roi": -0.0131,
+    "net_roi_mean_spread": -0.046,
+    "z": -0.75
+   },
+   "holdout": {
+    "n": 558,
+    "events": 556,
+    "avg_price": 0.7481,
+    "win_rate": 0.7527,
+    "gross_roi": 0.0006,
+    "net_roi": -0.0397,
+    "net_roi_mean_spread": -0.0723,
+    "z": -1.73
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.7-0.8",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 338,
+    "events": 328,
+    "avg_price": 0.7431,
+    "win_rate": 0.7811,
+    "gross_roi": 0.0535,
+    "net_roi": 0.0069,
+    "net_roi_mean_spread": -0.0275,
+    "z": 0.24
+   },
+   "holdout": {
+    "n": 279,
+    "events": 268,
+    "avg_price": 0.746,
+    "win_rate": 0.8136,
+    "gross_roi": 0.0803,
+    "net_roi": 0.034,
+    "net_roi_mean_spread": -0.0007,
+    "z": 1.15
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.8-0.9",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 671,
+    "events": 657,
+    "avg_price": 0.849,
+    "win_rate": 0.8793,
+    "gross_roi": 0.0264,
+    "net_roi": -0.0136,
+    "net_roi_mean_spread": -0.0286,
+    "z": -0.98
+   },
+   "holdout": {
+    "n": 561,
+    "events": 551,
+    "avg_price": 0.8526,
+    "win_rate": 0.8378,
+    "gross_roi": -0.014,
+    "net_roi": -0.0532,
+    "net_roi_mean_spread": -0.0687,
+    "z": -3.26
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.8-0.9",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 217,
+    "events": 205,
+    "avg_price": 0.8494,
+    "win_rate": 0.8618,
+    "gross_roi": 0.0243,
+    "net_roi": -0.0189,
+    "net_roi_mean_spread": -0.0353,
+    "z": -0.77
+   },
+   "holdout": {
+    "n": 169,
+    "events": 164,
+    "avg_price": 0.8456,
+    "win_rate": 0.8757,
+    "gross_roi": 0.0392,
+    "net_roi": -0.0038,
+    "net_roi_mean_spread": -0.0203,
+    "z": -0.14
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.9-0.95",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 484,
+    "events": 469,
+    "avg_price": 0.9258,
+    "win_rate": 0.936,
+    "gross_roi": 0.009,
+    "net_roi": -0.0165,
+    "net_roi_mean_spread": -0.021,
+    "z": -1.55
+   },
+   "holdout": {
+    "n": 569,
+    "events": 560,
+    "avg_price": 0.9268,
+    "win_rate": 0.9297,
+    "gross_roi": 0.0029,
+    "net_roi": -0.0245,
+    "net_roi_mean_spread": -0.0302,
+    "z": -2.19
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.9-0.95",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 147,
+    "events": 133,
+    "avg_price": 0.9237,
+    "win_rate": 0.9184,
+    "gross_roi": 0.0046,
+    "net_roi": -0.0236,
+    "net_roi_mean_spread": -0.029,
+    "z": -0.99
+   },
+   "holdout": {
+    "n": 152,
+    "events": 148,
+    "avg_price": 0.9284,
+    "win_rate": 0.8947,
+    "gross_roi": -0.0303,
+    "net_roi": -0.0577,
+    "net_roi_mean_spread": -0.0632,
+    "z": -2.55
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "no",
+   "price": "0.95-0.99",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 1085,
+    "events": 999,
+    "avg_price": 0.9748,
+    "win_rate": 0.9843,
+    "gross_roi": 0.0107,
+    "net_roi": 0.0011,
+    "net_roi_mean_spread": -0.0001,
+    "z": 0.27
+   },
+   "holdout": {
+    "n": 874,
+    "events": 847,
+    "avg_price": 0.9727,
+    "win_rate": 0.9577,
+    "gross_roi": -0.016,
+    "net_roi": -0.0266,
+    "net_roi_mean_spread": -0.0282,
+    "z": -4.07
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.05-0.1",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 127,
+    "events": 125,
+    "avg_price": 0.073,
+    "win_rate": 0.063,
+    "gross_roi": -0.1647,
+    "net_roi": -0.399,
+    "net_roi_mean_spread": -0.4294,
+    "z": -1.91
+   },
+   "holdout": {
+    "n": 277,
+    "events": 271,
+    "avg_price": 0.0729,
+    "win_rate": 0.0975,
+    "gross_roi": 0.2584,
+    "net_roi": -0.0878,
+    "net_roi_mean_spread": -0.133,
+    "z": -0.56
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.1-0.2",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 356,
+    "events": 349,
+    "avg_price": 0.1504,
+    "win_rate": 0.1419,
+    "gross_roi": -0.0705,
+    "net_roi": -0.2585,
+    "net_roi_mean_spread": -0.3154,
+    "z": -2.68
+   },
+   "holdout": {
+    "n": 478,
+    "events": 467,
+    "avg_price": 0.1502,
+    "win_rate": 0.1956,
+    "gross_roi": 0.2871,
+    "net_roi": 0.0258,
+    "net_roi_mean_spread": -0.0533,
+    "z": 0.25
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.1-0.2",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 131,
+    "events": 131,
+    "avg_price": 0.1585,
+    "win_rate": 0.0954,
+    "gross_roi": -0.3885,
+    "net_roi": -0.5099,
+    "net_roi_mean_spread": -0.547,
+    "z": -3.93
+   },
+   "holdout": {
+    "n": 234,
+    "events": 231,
+    "avg_price": 0.1536,
+    "win_rate": 0.1731,
+    "gross_roi": 0.0098,
+    "net_roi": -0.1745,
+    "net_roi_mean_spread": -0.2321,
+    "z": -1.52
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.2-0.3",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 473,
+    "events": 467,
+    "avg_price": 0.2521,
+    "win_rate": 0.26,
+    "gross_roi": 0.024,
+    "net_roi": -0.1027,
+    "net_roi_mean_spread": -0.1855,
+    "z": -1.48
+   },
+   "holdout": {
+    "n": 630,
+    "events": 611,
+    "avg_price": 0.2511,
+    "win_rate": 0.2992,
+    "gross_roi": 0.1944,
+    "net_roi": 0.0466,
+    "net_roi_mean_spread": -0.051,
+    "z": 0.66
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.2-0.3",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 296,
+    "events": 293,
+    "avg_price": 0.2536,
+    "win_rate": 0.2179,
+    "gross_roi": -0.1705,
+    "net_roi": -0.2671,
+    "net_roi_mean_spread": -0.3318,
+    "z": -3.56
+   },
+   "holdout": {
+    "n": 367,
+    "events": 354,
+    "avg_price": 0.253,
+    "win_rate": 0.2847,
+    "gross_roi": 0.0598,
+    "net_roi": -0.0624,
+    "net_roi_mean_spread": -0.1444,
+    "z": -0.83
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.3-0.4",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 607,
+    "events": 598,
+    "avg_price": 0.3502,
+    "win_rate": 0.3394,
+    "gross_roi": 0.0026,
+    "net_roi": -0.0902,
+    "net_roi_mean_spread": -0.2309,
+    "z": -1.92
+   },
+   "holdout": {
+    "n": 688,
+    "events": 668,
+    "avg_price": 0.3476,
+    "win_rate": 0.3605,
+    "gross_roi": 0.0541,
+    "net_roi": -0.0422,
+    "net_roi_mean_spread": -0.1892,
+    "z": -0.91
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.3-0.4",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 518,
+    "events": 509,
+    "avg_price": 0.3522,
+    "win_rate": 0.3629,
+    "gross_roi": 0.0058,
+    "net_roi": -0.0778,
+    "net_roi_mean_spread": -0.2098,
+    "z": -1.59
+   },
+   "holdout": {
+    "n": 458,
+    "events": 451,
+    "avg_price": 0.3498,
+    "win_rate": 0.3504,
+    "gross_roi": -0.016,
+    "net_roi": -0.1009,
+    "net_roi_mean_spread": -0.2335,
+    "z": -1.82
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.4-0.5",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 1394,
+    "events": 1321,
+    "avg_price": 0.4638,
+    "win_rate": 0.4709,
+    "gross_roi": 0.0207,
+    "net_roi": -0.0263,
+    "net_roi_mean_spread": -0.1451,
+    "z": -0.98
+   },
+   "holdout": {
+    "n": 1262,
+    "events": 1204,
+    "avg_price": 0.4651,
+    "win_rate": 0.46,
+    "gross_roi": 0.0192,
+    "net_roi": -0.0232,
+    "net_roi_mean_spread": -0.1455,
+    "z": -0.8
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.4-0.5",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 1224,
+    "events": 1150,
+    "avg_price": 0.4622,
+    "win_rate": 0.44,
+    "gross_roi": -0.0501,
+    "net_roi": -0.0909,
+    "net_roi_mean_spread": -0.1986,
+    "z": -3.32
+   },
+   "holdout": {
+    "n": 1261,
+    "events": 1202,
+    "avg_price": 0.4651,
+    "win_rate": 0.3826,
+    "gross_roi": -0.1632,
+    "net_roi": -0.2008,
+    "net_roi_mean_spread": -0.2987,
+    "z": -7.12
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.5-0.6",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 5077,
+    "events": 3123,
+    "avg_price": 0.5092,
+    "win_rate": 0.5065,
+    "gross_roi": -0.0066,
+    "net_roi": -0.0487,
+    "net_roi_mean_spread": -0.1501,
+    "z": -7.32
+   },
+   "holdout": {
+    "n": 1778,
+    "events": 1429,
+    "avg_price": 0.5234,
+    "win_rate": 0.5278,
+    "gross_roi": -0.0094,
+    "net_roi": -0.0427,
+    "net_roi_mean_spread": -0.1412,
+    "z": -2.47
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.5-0.6",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 1527,
+    "events": 1265,
+    "avg_price": 0.5277,
+    "win_rate": 0.5435,
+    "gross_roi": 0.0324,
+    "net_roi": -0.0066,
+    "net_roi_mean_spread": -0.1061,
+    "z": -0.35
+   },
+   "holdout": {
+    "n": 2046,
+    "events": 1533,
+    "avg_price": 0.52,
+    "win_rate": 0.5704,
+    "gross_roi": 0.0866,
+    "net_roi": 0.0436,
+    "net_roi_mean_spread": -0.0641,
+    "z": 2.81
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.6-0.7",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 619,
+    "events": 611,
+    "avg_price": 0.6448,
+    "win_rate": 0.6688,
+    "gross_roi": 0.0182,
+    "net_roi": -0.0282,
+    "net_roi_mean_spread": -0.1181,
+    "z": -1.14
+   },
+   "holdout": {
+    "n": 692,
+    "events": 673,
+    "avg_price": 0.6492,
+    "win_rate": 0.6358,
+    "gross_roi": -0.0309,
+    "net_roi": -0.0748,
+    "net_roi_mean_spread": -0.161,
+    "z": -2.87
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.6-0.7",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 538,
+    "events": 526,
+    "avg_price": 0.6425,
+    "win_rate": 0.6348,
+    "gross_roi": -0.0028,
+    "net_roi": -0.0466,
+    "net_roi_mean_spread": -0.1329,
+    "z": -1.64
+   },
+   "holdout": {
+    "n": 464,
+    "events": 457,
+    "avg_price": 0.6441,
+    "win_rate": 0.639,
+    "gross_roi": -0.0004,
+    "net_roi": -0.0455,
+    "net_roi_mean_spread": -0.1339,
+    "z": -1.41
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.7-0.8",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 486,
+    "events": 479,
+    "avg_price": 0.7441,
+    "win_rate": 0.7243,
+    "gross_roi": -0.023,
+    "net_roi": -0.0664,
+    "net_roi_mean_spread": -0.0983,
+    "z": -2.57
+   },
+   "holdout": {
+    "n": 633,
+    "events": 616,
+    "avg_price": 0.7459,
+    "win_rate": 0.6959,
+    "gross_roi": -0.0669,
+    "net_roi": -0.1075,
+    "net_roi_mean_spread": -0.1378,
+    "z": -4.53
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.7-0.8",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 313,
+    "events": 310,
+    "avg_price": 0.7432,
+    "win_rate": 0.7812,
+    "gross_roi": 0.0653,
+    "net_roi": 0.0198,
+    "net_roi_mean_spread": -0.014,
+    "z": 0.64
+   },
+   "holdout": {
+    "n": 385,
+    "events": 373,
+    "avg_price": 0.7429,
+    "win_rate": 0.7195,
+    "gross_roi": -0.0082,
+    "net_roi": -0.0515,
+    "net_roi_mean_spread": -0.0836,
+    "z": -1.78
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.8-0.9",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 352,
+    "events": 346,
+    "avg_price": 0.8456,
+    "win_rate": 0.8594,
+    "gross_roi": 0.0185,
+    "net_roi": -0.0242,
+    "net_roi_mean_spread": -0.0402,
+    "z": -1.14
+   },
+   "holdout": {
+    "n": 483,
+    "events": 471,
+    "avg_price": 0.8468,
+    "win_rate": 0.8043,
+    "gross_roi": -0.0491,
+    "net_roi": -0.0891,
+    "net_roi_mean_spread": -0.1043,
+    "z": -4.27
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.8-0.9",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 133,
+    "events": 133,
+    "avg_price": 0.8408,
+    "win_rate": 0.906,
+    "gross_roi": 0.0749,
+    "net_roi": 0.0322,
+    "net_roi_mean_spread": 0.016,
+    "z": 1.11
+   },
+   "holdout": {
+    "n": 236,
+    "events": 233,
+    "avg_price": 0.8439,
+    "win_rate": 0.8326,
+    "gross_roi": 0.0063,
+    "net_roi": -0.0359,
+    "net_roi_mean_spread": -0.0517,
+    "z": -1.32
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "other",
+   "price": "0.9-0.95",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 133,
+    "events": 132,
+    "avg_price": 0.922,
+    "win_rate": 0.9248,
+    "gross_roi": 0.0039,
+    "net_roi": -0.0246,
+    "net_roi_mean_spread": -0.03,
+    "z": -1.01
+   },
+   "holdout": {
+    "n": 266,
+    "events": 257,
+    "avg_price": 0.9239,
+    "win_rate": 0.891,
+    "gross_roi": -0.03,
+    "net_roi": -0.0582,
+    "net_roi_mean_spread": -0.0638,
+    "z": -3.07
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.01-0.05",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 1073,
+    "events": 989,
+    "avg_price": 0.0241,
+    "win_rate": 0.014,
+    "gross_roi": -0.448,
+    "net_roi": -0.6291,
+    "net_roi_mean_spread": -0.6464,
+    "z": -6.39
+   },
+   "holdout": {
+    "n": 859,
+    "events": 836,
+    "avg_price": 0.0258,
+    "win_rate": 0.0384,
+    "gross_roi": 0.5171,
+    "net_roi": 0.0282,
+    "net_roi_mean_spread": -0.0195,
+    "z": 0.16
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.05-0.1",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 492,
+    "events": 476,
+    "avg_price": 0.0712,
+    "win_rate": 0.061,
+    "gross_roi": -0.0987,
+    "net_roi": -0.3635,
+    "net_roi_mean_spread": -0.3983,
+    "z": -3.53
+   },
+   "holdout": {
+    "n": 578,
+    "events": 570,
+    "avg_price": 0.0702,
+    "win_rate": 0.0692,
+    "gross_roi": -0.0111,
+    "net_roi": -0.2928,
+    "net_roi_mean_spread": -0.3305,
+    "z": -2.77
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.05-0.1",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 142,
+    "events": 129,
+    "avg_price": 0.0726,
+    "win_rate": 0.0704,
+    "gross_roi": -0.1542,
+    "net_roi": -0.3727,
+    "net_roi_mean_spread": -0.4021,
+    "z": -1.97
+   },
+   "holdout": {
+    "n": 172,
+    "events": 167,
+    "avg_price": 0.0679,
+    "win_rate": 0.0872,
+    "gross_roi": 0.2125,
+    "net_roi": -0.1348,
+    "net_roi_mean_spread": -0.1801,
+    "z": -0.72
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.1-0.2",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 668,
+    "events": 649,
+    "avg_price": 0.147,
+    "win_rate": 0.1243,
+    "gross_roi": -0.1161,
+    "net_roi": -0.3005,
+    "net_roi_mean_spread": -0.3579,
+    "z": -4.26
+   },
+   "holdout": {
+    "n": 568,
+    "events": 557,
+    "avg_price": 0.1426,
+    "win_rate": 0.1585,
+    "gross_roi": 0.0952,
+    "net_roi": -0.1237,
+    "net_roi_mean_spread": -0.1942,
+    "z": -1.56
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.1-0.2",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 216,
+    "events": 202,
+    "avg_price": 0.1444,
+    "win_rate": 0.1389,
+    "gross_roi": -0.0817,
+    "net_roi": -0.2678,
+    "net_roi_mean_spread": -0.3245,
+    "z": -2.34
+   },
+   "holdout": {
+    "n": 163,
+    "events": 158,
+    "avg_price": 0.1503,
+    "win_rate": 0.1227,
+    "gross_roi": -0.2067,
+    "net_roi": -0.362,
+    "net_roi_mean_spread": -0.4106,
+    "z": -2.84
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.2-0.3",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 879,
+    "events": 855,
+    "avg_price": 0.2513,
+    "win_rate": 0.223,
+    "gross_roi": -0.1042,
+    "net_roi": -0.2127,
+    "net_roi_mean_spread": -0.2866,
+    "z": -4.45
+   },
+   "holdout": {
+    "n": 562,
+    "events": 560,
+    "avg_price": 0.248,
+    "win_rate": 0.2473,
+    "gross_roi": 0.0073,
+    "net_roi": -0.1109,
+    "net_roi_mean_spread": -0.1956,
+    "z": -1.73
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.2-0.3",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 333,
+    "events": 323,
+    "avg_price": 0.252,
+    "win_rate": 0.2192,
+    "gross_roi": -0.1371,
+    "net_roi": -0.2435,
+    "net_roi_mean_spread": -0.3133,
+    "z": -3.3
+   },
+   "holdout": {
+    "n": 274,
+    "events": 264,
+    "avg_price": 0.2495,
+    "win_rate": 0.1825,
+    "gross_roi": -0.2511,
+    "net_roi": -0.3457,
+    "net_roi_mean_spread": -0.408,
+    "z": -4.32
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.3-0.4",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 619,
+    "events": 592,
+    "avg_price": 0.3406,
+    "win_rate": 0.3021,
+    "gross_roi": -0.0862,
+    "net_roi": -0.1694,
+    "net_roi_mean_spread": -0.3006,
+    "z": -3.43
+   },
+   "holdout": {
+    "n": 429,
+    "events": 427,
+    "avg_price": 0.3457,
+    "win_rate": 0.3753,
+    "gross_roi": 0.0867,
+    "net_roi": -0.0003,
+    "net_roi_mean_spread": -0.1536,
+    "z": -0.01
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.3-0.4",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 292,
+    "events": 282,
+    "avg_price": 0.3461,
+    "win_rate": 0.2877,
+    "gross_roi": -0.1592,
+    "net_roi": -0.2359,
+    "net_roi_mean_spread": -0.3531,
+    "z": -3.4
+   },
+   "holdout": {
+    "n": 233,
+    "events": 222,
+    "avg_price": 0.3522,
+    "win_rate": 0.2618,
+    "gross_roi": -0.2293,
+    "net_roi": -0.2992,
+    "net_roi_mean_spread": -0.4074,
+    "z": -3.88
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.4-0.5",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 446,
+    "events": 429,
+    "avg_price": 0.451,
+    "win_rate": 0.435,
+    "gross_roi": -0.0049,
+    "net_roi": -0.05,
+    "net_roi_mean_spread": -0.1714,
+    "z": -1.0
+   },
+   "holdout": {
+    "n": 382,
+    "events": 380,
+    "avg_price": 0.45,
+    "win_rate": 0.4162,
+    "gross_roi": -0.0257,
+    "net_roi": -0.0658,
+    "net_roi_mean_spread": -0.1887,
+    "z": -1.18
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.4-0.5",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 605,
+    "events": 575,
+    "avg_price": 0.4648,
+    "win_rate": 0.3537,
+    "gross_roi": -0.1839,
+    "net_roi": -0.2222,
+    "net_roi_mean_spread": -0.3218,
+    "z": -5.35
+   },
+   "holdout": {
+    "n": 532,
+    "events": 522,
+    "avg_price": 0.4656,
+    "win_rate": 0.3008,
+    "gross_roi": -0.328,
+    "net_roi": -0.3587,
+    "net_roi_mean_spread": -0.4385,
+    "z": -8.45
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.5-0.6",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 373,
+    "events": 366,
+    "avg_price": 0.5386,
+    "win_rate": 0.5027,
+    "gross_roi": -0.0526,
+    "net_roi": -0.089,
+    "net_roi_mean_spread": -0.182,
+    "z": -2.05
+   },
+   "holdout": {
+    "n": 265,
+    "events": 263,
+    "avg_price": 0.5412,
+    "win_rate": 0.5434,
+    "gross_roi": 0.0061,
+    "net_roi": -0.029,
+    "net_roi_mean_spread": -0.1274,
+    "z": -0.54
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.5-0.6",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 333,
+    "events": 327,
+    "avg_price": 0.5274,
+    "win_rate": 0.4655,
+    "gross_roi": -0.0988,
+    "net_roi": -0.1351,
+    "net_roi_mean_spread": -0.2251,
+    "z": -2.82
+   },
+   "holdout": {
+    "n": 275,
+    "events": 275,
+    "avg_price": 0.5182,
+    "win_rate": 0.6436,
+    "gross_roi": 0.1623,
+    "net_roi": 0.1215,
+    "net_roi_mean_spread": 0.0189,
+    "z": 2.24
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.6-0.7",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 158,
+    "events": 156,
+    "avg_price": 0.6472,
+    "win_rate": 0.5633,
+    "gross_roi": -0.1133,
+    "net_roi": -0.1541,
+    "net_roi_mean_spread": -0.2337,
+    "z": -2.74
+   },
+   "holdout": {
+    "n": 116,
+    "events": 116,
+    "avg_price": 0.6379,
+    "win_rate": 0.5776,
+    "gross_roi": -0.1062,
+    "net_roi": -0.1459,
+    "net_roi_mean_spread": -0.227,
+    "z": -2.25
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.6-0.7",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 88,
+    "events": 85,
+    "avg_price": 0.6459,
+    "win_rate": 0.6477,
+    "gross_roi": 0.0013,
+    "net_roi": -0.0446,
+    "net_roi_mean_spread": -0.1333,
+    "z": -0.59
+   },
+   "holdout": {
+    "n": 48,
+    "events": 48,
+    "avg_price": 0.6418,
+    "win_rate": 0.6667,
+    "gross_roi": 0.0455,
+    "net_roi": -0.0002,
+    "net_roi_mean_spread": -0.0943,
+    "z": -0.0
+   },
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.7-0.8",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 124,
+    "events": 122,
+    "avg_price": 0.746,
+    "win_rate": 0.7097,
+    "gross_roi": -0.035,
+    "net_roi": -0.0766,
+    "net_roi_mean_spread": -0.1071,
+    "z": -1.67
+   },
+   "holdout": {
+    "n": 56,
+    "events": 56,
+    "avg_price": 0.738,
+    "win_rate": 0.7679,
+    "gross_roi": 0.0642,
+    "net_roi": 0.0196,
+    "net_roi_mean_spread": -0.0167,
+    "z": 0.27
+   },
+   "holdout_enough": true,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.7-0.8",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 59,
+    "events": 58,
+    "avg_price": 0.748,
+    "win_rate": 0.7119,
+    "gross_roi": -0.0554,
+    "net_roi": -0.096,
+    "net_roi_mean_spread": -0.1265,
+    "z": -1.35
+   },
+   "holdout": {
+    "n": 24,
+    "events": 24,
+    "avg_price": 0.7477,
+    "win_rate": 0.7083,
+    "gross_roi": -0.0417,
+    "net_roi": -0.0825,
+    "net_roi_mean_spread": -0.1143,
+    "z": -0.7
+   },
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.8-0.9",
+   "days_before_end": 1,
+   "discovery": {
+    "n": 105,
+    "events": 104,
+    "avg_price": 0.8524,
+    "win_rate": 0.8571,
+    "gross_roi": -0.0027,
+    "net_roi": -0.0418,
+    "net_roi_mean_spread": -0.0559,
+    "z": -1.1
+   },
+   "holdout": {
+    "n": 38,
+    "events": 37,
+    "avg_price": 0.8521,
+    "win_rate": 0.9474,
+    "gross_roi": 0.1005,
+    "net_roi": 0.0589,
+    "net_roi_mean_spread": 0.043,
+    "z": 1.44
+   },
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  },
+  {
+   "kind": "yes",
+   "price": "0.8-0.9",
+   "days_before_end": 7,
+   "discovery": {
+    "n": 51,
+    "events": 51,
+    "avg_price": 0.852,
+    "win_rate": 0.902,
+    "gross_roi": 0.0626,
+    "net_roi": 0.0198,
+    "net_roi_mean_spread": 0.0034,
+    "z": 0.39
+   },
+   "holdout": {
+    "n": 17,
+    "events": 17,
+    "avg_price": 0.8381,
+    "win_rate": 0.8824,
+    "gross_roi": 0.0799,
+    "net_roi": 0.0355,
+    "net_roi_mean_spread": 0.0174,
+    "z": 0.36
+   },
+   "holdout_enough": false,
+   "picked": false,
+   "survived": false
+  }
+ ]
+}
