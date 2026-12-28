@@ -259,6 +259,22 @@ Read-only quotes from Uniswap v3, PancakeSwap v3 and Aerodrome pools, 13 pairs. 
 - **Conclusion.** Gaps were rare, small and, in the one case measured properly, gone within one block. The scan samples every 5 seconds, so gaps that opened and closed between scans were not seen. One gap is too few to estimate how long gaps usually last.
 - **Not modelled.** Priority fees, competing bots, and the cost of deploying an atomic contract. All three would make real results worse.
 
+## 9b. Polymarket calibration test (runs 52389694440 and 52396321914)
+
+Question: do outcomes priced at p happen a fraction p of the time, and would buying them have paid after costs?
+
+- **Data.** 680,187 finished markets listed, with scheduled ends from 2025-10-01 to 2026-12-10. Up to 60 were sampled per day and 20,946 had a usable price. 3 days were dropped because a page failed.
+- **Method.** Entry 1 and 7 days before the scheduled end. Costs are the median half-spread of comparable open markets plus the taker fee. Patterns are picked before 2026-06-19 and judged after it.
+- **Result.** 56 price patterns tested. 46 lost money after costs in the first period, and 43 of 56 lost in the second.
+- **One pattern passed on chart prices.** Buying No at 0.50 to 0.60, 7 days before the end: +10.8 % and then +14.7 % net.
+- **It was not confirmed at real prices.** Chart prices are midpoints, which are fictional in a near-empty book. In one checked market the chart showed 0.50 while buyers paid 0.95. Re-priced at the first real purchase within 24 hours:
+  - in 1,156 of 1,323 markets nobody bought No within a day;
+  - where the real price was still 0.50 to 0.60, the result was -14.9 % (27 trades) and then +2.7 % (19 trades, z 0.12);
+  - at any real price it was -3.7 % (93 trades) and then -15.9 % (73 trades).
+- **Verdict.** No tradable edge found, so nothing goes to paper trading.
+- **Limits.** The re-priced samples are small, so this shows no evidence of an edge rather than proof that none exists. The other 55 patterns were judged on chart midpoints only. Holding to the end was the only exit tested, and resting (maker) orders were not tested. The volume floor of 1,000 uses final volume. The second period has now been used, so a new idea needs newer data.
+- **Changed during the work.** The spread was switched from mean to median after a 15-day smoke run (52389231891), because near-empty markets inflated the mean. That makes the test more generous, not stricter.
+
 ## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
