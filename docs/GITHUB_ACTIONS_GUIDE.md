@@ -16,6 +16,7 @@ Every workflow except Tests is **manual** (`workflow_dispatch`). No workflow is 
 | 11 | Scanner - start | `scan-start.yml` | Bounded live arbitrage scan on public books (`minutes` ≤ 340), with an optional perp funding snapshot. Writes `results/scan`. | 350 min |
 | 12 | Scanner - stop | `scan-stop.yml` | Cancels queued and running scanner runs. The scanner saves partial results on SIGTERM. | 5 min |
 | 13 | DEX scanner (paper) | `dex-scan.yml` | Reads on-chain DEX quotes on Base (`minutes` ≤ 340, `sizes` in USD), paper-trades each gap once after a two-block delay. No wallet or key. Writes `results/dex`. See `scanner/dex.py`. | 350 min |
+| 14 | Polymarket calibration test | `polymarket-test.yml` | Samples finished Polymarket markets, compares prices with outcomes after spread and fees, and judges any pattern on a later period. Public data only, no wallet or key. Writes `results/polymarket`. See `polymarket/calibration.py`. | 150 min |
 | - | Tests | `tests.yml` | Config validation and the test suite, on push, pull request and manual run. No network needed. | 20 min |
 
 Run order: 1, then 2, then 4 and 11, then 10, then 5, then 6. The numbers are labels. Number 8 is not used.

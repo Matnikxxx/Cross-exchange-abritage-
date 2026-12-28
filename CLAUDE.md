@@ -1,6 +1,7 @@
 # Project rules
 
 This is a cryptocurrency-only research, backtesting and paper-trading platform. Architecture: `docs/ARCHITECTURE.md`.
+Exception approved by the owner: `polymarket/` studies Polymarket prediction markets, research and paper trading only. Keep it separate from the crypto strategies.
 
 Authoritative strategy specs live in `strategies/` and must be read before changing either strategy. Their crypto mapping is `strategies/CRYPTO_ADAPTATION.md`.
 Never edit, simplify or merge the two `*_STRATEGY.md` originals except via a documented, justified research revision.

@@ -1,41 +1,51 @@
 name: 14. Polymarket calibration test
 
-# Manual only. Read-only public data; no wallet, no key, no orders.
+# Manual only. Reads finished Polymarket markets and checks whether prices matched what happened, after costs.
+# Public data only: no wallet, no key, no orders.
 on:
   workflow_dispatch:
+    inputs:
+      start:
+        description: "First scheduled end date (YYYY-MM-DD)"
+        type: string
+        default: "2025-10-01"
+      end:
+        description: "Last scheduled end date (YYYY-MM-DD, at least 14 days ago)"
+        type: string
+        default: "2026-12-10"
+      per_day:
+        description: "Markets sampled per day"
+        type: string
+        default: "60"
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: polymarket-test
+  cancel-in-progress: false
 
 jobs:
-  probe:
+  calibrate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 150
     steps:
-      - name: Probe public endpoints
-        run: |
-          cat > p.py <<'P'
-          import requests, json, time, collections
-          def g(u, n=1500, **p):
-              t=time.time(); r = requests.get(u, params=p, timeout=60); print("\n###", r.status_code, round(time.time()-t,2), r.url[:260]); print(r.text[:n]); return r
-          G="https://gamma-api.polymarket.com/markets/keyset"; H="https://data-api.polymarket.com/v2/prices-history"
-          t=requests.get("https://docs.polymarket.com/market-data/prices-order-books.md").text
-          i=t.lower().find("histor"); print(t[max(0,i-300):i+5000])
-          t=requests.get("https://docs.polymarket.com/api-reference/markets/get-a-tokens-price-history.md").text
-          i=t.find("/v2/prices-history:"); print(t[i:i+9000])
-          from datetime import datetime, timedelta, timezone
-          for day in ("2026-12-01","2026-10-07","2026-06-10","2026-01-14","2025-08-06"):
-              d=datetime.fromisoformat(day).replace(tzinfo=timezone.utc); f=lambda x:x.strftime("%Y-%m-%dT%H:%M:%SZ")
-              q=dict(closed="true",limit=100,end_date_min=f(d),end_date_max=f(d+timedelta(days=1)),start_date_max=f(d-timedelta(days=1)),volume_num_min=1000)
-              n=0; c=collections.Counter(); last=None; t0=time.time(); keep=[]
-              for _ in range(40):
-                  j=requests.get(G,params=q,timeout=60).json(); ms=j.get("markets",[]); n+=len(ms); keep+=ms
-                  for m in ms: c[(m.get("feeType"),(m.get("feeSchedule") or {}).get("rate"),m.get("feesEnabled"),m["outcomes"][:14])]+=1
-                  if not j.get("next_cursor"): break
-                  q["after_cursor"]=j["next_cursor"]
-              print("\nDAY",day,n,round(time.time()-t0,1),c.most_common(14))
-              m=keep[len(keep)//2]; print(m["question"],m["startDate"],m["endDate"],m.get("closedTime"),m.get("gameStartTime"),m["outcomePrices"],[ (e.get("id"),e.get("title")) for e in m.get("events",[])], m.get("spread"))
-              tok=json.loads(m["clobTokenIds"])[0]; e=int(datetime.fromisoformat(m["endDate"].replace("Z","+00:00")).timestamp())
-              g(H,1500,token_id=tok,start=e-8*86400,end=e,bucket_seconds=10800)
-          P
-          pip -q install requests && python p.py
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: scripts/results_branch.sh pull
+      - name: Collect and test
+        env:
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+          PER_DAY: ${{ inputs.per_day }}
+        run: python -m polymarket.calibration --start "$START" --end "$END" --per-day "$PER_DAY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polymarket-observations
+          path: data/polymarket_observations.jsonl.gz
+      - name: Persist results
+        run: scripts/results_branch.sh push "polymarket calibration run ${{ github.run_id }}"
