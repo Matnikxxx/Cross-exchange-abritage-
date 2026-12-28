@@ -4,6 +4,7 @@ import random
 import pytest
 
 from polymarket import calibration as C
+from polymarket import confirm as F
 
 T0 = C.epoch("2026-01-01")
 SPREADS = {b: {"n": 9, "mean": 0.005, "median": 0.005} for b in range(len(C.EDGES) - 1)}
@@ -92,3 +93,27 @@ def test_failed_page_discards_the_day(monkeypatch):
             self.calls += 1
             return {"markets": [{}], "next_cursor": "x"} if self.calls == 1 else None
     assert C.list_markets(Api()) is None
+
+
+def trade(t, price, idx=1, side="BUY"):
+    return {"timestamp": t, "price": price, "outcome_index": idx, "side": side}
+
+
+def test_real_price_is_the_first_later_buy_of_the_same_outcome():
+    at = T0
+    ts = [trade(at + 90, 0.7), trade(at + 50, 0.95), trade(at + 10, 0.4, side="SELL"), trade(at + 5, 0.3, idx=0), trade(at - 1, 0.5)]
+    assert F.first_buy(ts, 1, at) == 0.95
+    assert F.first_buy([trade(at + 2 * C.DAY, 0.5)], 1, at) is None
+
+
+@pytest.mark.parametrize("paid,confirmed", [(0.52, True), (0.95, False)])
+def test_phantom_midpoint_is_not_confirmed(paid, confirmed):
+    """The chart says 0.52 and the outcome wins 90 %: an edge only if 0.52 could really be paid."""
+    obs = [{"kind": "no", "bucket": C.bucket(0.52), "h": 7, "signal": 0.52, "fill": 0.52, "pay": float(i % 10 > 0), "event": i,
+            "end": T0 + i * C.DAY, "id": str(i), "family": "x", "rate": 0.05} for i in range(300)]
+
+    class Api:
+        def get(self, url, condition, **q):
+            return {"data": [trade(obs[int(condition)]["end"] - 7 * C.DAY + 60, paid)], "pagination": {"next_cursor": None}}
+    r = F.check({"kind": "no", "price": "0.5-0.6", "days_before_end": 7}, obs, T0 + 150 * C.DAY, {o["id"]: o["id"] for o in obs}, Api(), {})
+    assert r["counts"] == {"priced": 300} and r["confirmed"] is confirmed
