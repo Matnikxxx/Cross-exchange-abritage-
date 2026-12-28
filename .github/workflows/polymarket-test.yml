@@ -15,27 +15,27 @@ jobs:
       - name: Probe public endpoints
         run: |
           cat > p.py <<'P'
-          import requests, json, time
+          import requests, json, time, collections
           def g(u, n=1500, **p):
-              try:
-                  r = requests.get(u, params=p, timeout=30); print("\n###", r.status_code, r.url[:300]); print(r.text[:n]); return r
-              except Exception as e: print("\n### ERR", u, e)
-          G="https://gamma-api.polymarket.com"; C="https://clob.polymarket.com"; D="https://docs.polymarket.com"
-          r=g(D+"/llms.txt", 0)
-          if r is not None: print("\n".join(l[:200] for l in r.text.splitlines() if any(k in l.lower() for k in ("fee","history","keyset","list-markets","rate-limit","geo","resolution"))))
-          for p in ("/trading/fees.md","/api-reference/rate-limits.md","/api-reference/markets/list-markets-keyset-pagination.md","/api-reference/markets/get-prices-history.md","/api-reference/geoblock.md"): g(D+p, 9000)
-          q=dict(closed="true",limit=100,end_date_min="2026-09-01T00:00:00Z",end_date_max="2026-09-08T00:00:00Z",volume_num_min=1000)
-          r=g(G+"/markets/keyset", 5000, **q)
-          d=r.json(); ms=d.get("markets") or d.get("data") or []; print("n",len(ms),{k:v for k,v in d.items() if k not in("markets","data")})
-          for m in ms[:3]+ms[-2:]:
-              print(json.dumps({k:m.get(k) for k in ("question","outcomes","outcomePrices","clobTokenIds","umaResolutionStatus","startDate","closedTime","endDate","volumeNum","feesEnabled","feeSchedule","feeType","category","negRisk","orderMinSize")}))
-              t=json.loads(m["clobTokenIds"])[0]
-              from datetime import datetime
-              e=int(datetime.fromisoformat(m["endDate"].replace("Z","+00:00")).timestamp())
-              for f in (60,720): g(C+"/prices-history", 400, market=t,startTs=e-10*86400,endTs=e,fidelity=f)
-              g(C+"/prices-history", 300, market=t,interval="max",fidelity=720)
-          g(G+"/markets", 200, closed="true",limit=2,offset=20000)
-          r=g(G+"/markets/keyset", 0, closed="false",limit=3,volume_num_min=10000); m=(r.json().get("markets") or [])
-          for x in m: print(x["question"],x.get("bestBid"),x.get("bestAsk"),x.get("feeSchedule")); g(C+"/book",600,token_id=json.loads(x["clobTokenIds"])[0])
+              t=time.time(); r = requests.get(u, params=p, timeout=60); print("\n###", r.status_code, round(time.time()-t,2), r.url[:260]); print(r.text[:n]); return r
+          G="https://gamma-api.polymarket.com/markets/keyset"; H="https://data-api.polymarket.com/v2/prices-history"
+          t=requests.get("https://docs.polymarket.com/market-data/prices-order-books.md").text
+          i=t.lower().find("histor"); print(t[max(0,i-300):i+5000])
+          t=requests.get("https://docs.polymarket.com/api-reference/markets/get-a-tokens-price-history.md").text
+          i=t.find("/v2/prices-history:"); print(t[i:i+9000])
+          from datetime import datetime, timedelta, timezone
+          for day in ("2026-12-01","2026-10-07","2026-06-10","2026-01-14","2025-08-06"):
+              d=datetime.fromisoformat(day).replace(tzinfo=timezone.utc); f=lambda x:x.strftime("%Y-%m-%dT%H:%M:%SZ")
+              q=dict(closed="true",limit=100,end_date_min=f(d),end_date_max=f(d+timedelta(days=1)),start_date_max=f(d-timedelta(days=1)),volume_num_min=1000)
+              n=0; c=collections.Counter(); last=None; t0=time.time(); keep=[]
+              for _ in range(40):
+                  j=requests.get(G,params=q,timeout=60).json(); ms=j.get("markets",[]); n+=len(ms); keep+=ms
+                  for m in ms: c[(m.get("feeType"),(m.get("feeSchedule") or {}).get("rate"),m.get("feesEnabled"),m["outcomes"][:14])]+=1
+                  if not j.get("next_cursor"): break
+                  q["after_cursor"]=j["next_cursor"]
+              print("\nDAY",day,n,round(time.time()-t0,1),c.most_common(14))
+              m=keep[len(keep)//2]; print(m["question"],m["startDate"],m["endDate"],m.get("closedTime"),m.get("gameStartTime"),m["outcomePrices"],[ (e.get("id"),e.get("title")) for e in m.get("events",[])], m.get("spread"))
+              tok=json.loads(m["clobTokenIds"])[0]; e=int(datetime.fromisoformat(m["endDate"].replace("Z","+00:00")).timestamp())
+              g(H,1500,token_id=tok,start=e-8*86400,end=e,bucket_seconds=10800)
           P
           pip -q install requests && python p.py
