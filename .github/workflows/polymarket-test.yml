@@ -1,0 +1,41 @@
+name: 14. Polymarket calibration test
+
+# Manual only. Read-only public data; no wallet, no key, no orders.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Probe public endpoints
+        run: |
+          cat > p.py <<'P'
+          import requests, json, time
+          def g(u, n=1500, **p):
+              try:
+                  r = requests.get(u, params=p, timeout=30); print("\n###", r.status_code, r.url[:300]); print(r.text[:n]); return r
+              except Exception as e: print("\n### ERR", u, e)
+          G="https://gamma-api.polymarket.com"; C="https://clob.polymarket.com"; D="https://docs.polymarket.com"
+          r=g(D+"/llms.txt", 0)
+          if r is not None: print("\n".join(l[:200] for l in r.text.splitlines() if any(k in l.lower() for k in ("fee","history","keyset","list-markets","rate-limit","geo","resolution"))))
+          for p in ("/trading/fees.md","/api-reference/rate-limits.md","/api-reference/markets/list-markets-keyset-pagination.md","/api-reference/markets/get-prices-history.md","/api-reference/geoblock.md"): g(D+p, 9000)
+          q=dict(closed="true",limit=100,end_date_min="2026-09-01T00:00:00Z",end_date_max="2026-09-08T00:00:00Z",volume_num_min=1000)
+          r=g(G+"/markets/keyset", 5000, **q)
+          d=r.json(); ms=d.get("markets") or d.get("data") or []; print("n",len(ms),{k:v for k,v in d.items() if k not in("markets","data")})
+          for m in ms[:3]+ms[-2:]:
+              print(json.dumps({k:m.get(k) for k in ("question","outcomes","outcomePrices","clobTokenIds","umaResolutionStatus","startDate","closedTime","endDate","volumeNum","feesEnabled","feeSchedule","feeType","category","negRisk","orderMinSize")}))
+              t=json.loads(m["clobTokenIds"])[0]
+              from datetime import datetime
+              e=int(datetime.fromisoformat(m["endDate"].replace("Z","+00:00")).timestamp())
+              for f in (60,720): g(C+"/prices-history", 400, market=t,startTs=e-10*86400,endTs=e,fidelity=f)
+              g(C+"/prices-history", 300, market=t,interval="max",fidelity=720)
+          g(G+"/markets", 200, closed="true",limit=2,offset=20000)
+          r=g(G+"/markets/keyset", 0, closed="false",limit=3,volume_num_min=10000); m=(r.json().get("markets") or [])
+          for x in m: print(x["question"],x.get("bestBid"),x.get("bestAsk"),x.get("feeSchedule")); g(C+"/book",600,token_id=json.loads(x["clobTokenIds"])[0])
+          P
+          pip -q install requests && python p.py
