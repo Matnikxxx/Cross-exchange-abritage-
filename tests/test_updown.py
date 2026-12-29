@@ -98,3 +98,10 @@ def test_four_hour_windows_follow_new_york_time():
     s = {d["t0"] + int(i) * 60 for i in U.window_starts(d, 240)}
     assert int(epoch("2025-03-05T13:00:00Z")) in s and int(epoch("2025-03-05T12:00:00Z")) not in s      # winter: 8 AM = 13:00 UTC
     assert int(epoch("2025-03-20T12:00:00Z")) in s and int(epoch("2025-03-20T13:00:00Z")) not in s      # summer: 8 AM = 12:00 UTC
+
+
+def test_priced_keeps_quotes_only_and_marks_unreadable_markets(monkeypatch):
+    trade = {"side": "BUY", "outcome_index": 0, "price": 0.51, "timestamp": 1002}
+    monkeypatch.setattr(U, "trades_since", lambda api, c, t: [trade] if c == "ok" else None)
+    got = U.priced(None, {1000: ("ok", 1.0), 2000: ("bad", 0.0)}, 15)
+    assert got == [(1000, [(0.51, None)] + [(None, None)] * 4), (2000, None)]

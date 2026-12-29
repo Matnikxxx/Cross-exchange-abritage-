@@ -180,6 +180,20 @@ def quotes(trades, start, n):
     return [(first_buy(trades, 0, t, MAX_WAIT), first_buy(trades, 1, t, MAX_WAIT)) for t in at]
 
 
+def priced(api, found, n):
+    """[(start, quotes or None)]. Raw trades are dropped at once: keeping them for 10,000 markets exhausts the runner's memory."""
+    def one(t):
+        trades = trades_since(api, found[t][0], t)
+        return t, None if trades is None else quotes(trades, t, n)
+    out = []
+    with cf.ThreadPoolExecutor(8) as ex:
+        for x in ex.map(one, sorted(found)):
+            out.append(x)
+            if len(out) % 500 == 0:
+                print(iso(time.time()), "markets", len(out), "of", len(found), "requests", api.requests, "failed", api.failed, flush=True)
+    return out
+
+
 def candidates(rows, thr):
     """Rows bought at this threshold, with profit per share and cost per share after the fee."""
     out = []
@@ -284,14 +298,13 @@ def main():
         starts = sorted(preds[0])
         starts = sorted(random.Random(1).sample(starts, min(a.sample, len(starts))))
         found = find_markets(api, w, starts)
-        with cf.ThreadPoolExecutor(8) as ex:
-            got = list(ex.map(lambda t: (t, trades_since(api, found[t][0], t)), sorted(found)))
+        got = priced(api, found, n)
         agree = [preds[0][t][1] == found[t][1] for t in found]
-        counts[w] = {"wanted": len(starts), "found": len(found), "trades_unavailable": sum(tr is None for _, tr in got),
+        counts[w] = {"wanted": len(starts), "found": len(found), "trades_unavailable": sum(q is None for _, q in got),
                      "binance_agrees_with_result": round(statistics.fmean(agree), 4) if agree else None}
         print(w, counts[w], flush=True)
-        for t, tr in got:
-            for f, pr, (up, down) in zip(FRACTIONS, preds, quotes(tr, t, n) if tr is not None else []):
+        for t, q in got:
+            for f, pr, (up, down) in zip(FRACTIONS, preds, q or []):
                 rows.append({"w": w, "f": f, "start": t, "p": pr[t][0], "pay": found[t][1], "up": up, "down": down})
     res = {"mode": "RESEARCH: read-only public data; nothing is traded", "created": iso(time.time()), "params": vars(a),
            "counts": counts, "requests": api.requests, "requests_failed": api.failed, **analyze(rows, start, end)}
