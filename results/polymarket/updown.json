@@ -1,112 +1,161 @@
 {
  "mode": "RESEARCH: read-only public data; nothing is traded",
- "created": "2026-12-29T08:51:15Z",
+ "created": "2026-12-29T11:51:33Z",
  "params": {
   "mode": "market",
   "first": "2023-01",
   "last": "2026-11",
   "test_from": "2025-10",
-  "sample": 60,
+  "sample": 10500,
   "klines": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-{}.zip"
  },
  "counts": {
   "15m": {
-   "wanted": 60,
-   "found": 60,
+   "wanted": 10500,
+   "found": 10483,
    "trades_unavailable": 0,
-   "binance_agrees_with_result": 0.9333
+   "binance_agrees_with_result": 0.9701
   },
   "1h": {
-   "wanted": 60,
-   "found": 60,
+   "wanted": 10224,
+   "found": 10198,
    "trades_unavailable": 0,
-   "binance_agrees_with_result": 1.0
+   "binance_agrees_with_result": 0.9991
   },
   "4h": {
-   "wanted": 60,
-   "found": 40,
+   "wanted": 2555,
+   "found": 2426,
    "trades_unavailable": 0,
-   "binance_agrees_with_result": 1.0
+   "binance_agrees_with_result": 0.988
   }
  },
- "requests": 302,
+ "requests": 47618,
  "requests_failed": 0,
  "split": "2026-06-13T14:24:00Z",
- "rules_tested": 0,
- "z_needed": 1.64,
+ "rules_tested": 40,
+ "z_needed": 3.02,
  "picked": 0,
  "survived": 0,
  "verdict": "NO EDGE FOUND",
- "best_of_first_period": null,
+ "best_of_first_period": {
+  "window": "15m",
+  "decided_at": 0,
+  "threshold": 0.05,
+  "discovery": {
+   "n": 456,
+   "model_said": 0.5412,
+   "paid": 0.4572,
+   "won": 0.5154,
+   "net_roi": 0.1272,
+   "z": 2.48
+  },
+  "holdout": {
+   "n": 856,
+   "model_said": 0.5292,
+   "paid": 0.439,
+   "won": 0.4089,
+   "net_roi": -0.0686,
+   "z": -1.79
+  },
+  "picked": false,
+  "survived": false,
+  "account_of_30_usd_on_holdout": {
+   "start": 30.0,
+   "end": 0.02,
+   "lowest": 0.02,
+   "trades": 392
+  }
+ },
  "model_vs_market": {
   "15m at 0%": {
-   "n": 59,
-   "brier_model": 0.24142,
-   "brier_market": 0.24731,
-   "model_worse_z": -0.9
+   "n": 10354,
+   "brier_model": 0.24924,
+   "brier_market": 0.2474,
+   "model_worse_z": 4.17
   },
   "15m at 25%": {
-   "n": 58,
-   "brier_model": 0.21387,
-   "brier_market": 0.20742,
-   "model_worse_z": 0.72
+   "n": 10320,
+   "brier_model": 0.20409,
+   "brier_market": 0.20015,
+   "model_worse_z": 7.0
   },
   "15m at 50%": {
-   "n": 56,
-   "brier_model": 0.19645,
-   "brier_market": 0.17634,
-   "model_worse_z": 1.8
+   "n": 10198,
+   "brier_model": 0.15481,
+   "brier_market": 0.15009,
+   "model_worse_z": 8.2
   },
   "15m at 75%": {
-   "n": 53,
-   "brier_model": 0.15092,
-   "brier_market": 0.13289,
-   "model_worse_z": 1.44
+   "n": 9754,
+   "brier_model": 0.11938,
+   "brier_market": 0.11398,
+   "model_worse_z": 8.05
   },
   "15m at 90%": {
-   "n": 35
+   "n": 6003,
+   "brier_model": 0.09012,
+   "brier_market": 0.07607,
+   "model_worse_z": 10.78
   },
   "1h at 0%": {
-   "n": 60,
-   "brier_model": 0.2495,
-   "brier_market": 0.24937,
-   "model_worse_z": 0.02
+   "n": 10117,
+   "brier_model": 0.24994,
+   "brier_market": 0.24854,
+   "model_worse_z": 3.63
   },
   "1h at 25%": {
-   "n": 50,
-   "brier_model": 0.2114,
-   "brier_market": 0.19902,
-   "model_worse_z": 2.06
+   "n": 9328,
+   "brier_model": 0.20883,
+   "brier_market": 0.20704,
+   "model_worse_z": 3.93
   },
   "1h at 50%": {
-   "n": 51,
-   "brier_model": 0.22119,
-   "brier_market": 0.22114,
-   "model_worse_z": 0.01
+   "n": 9472,
+   "brier_model": 0.17034,
+   "brier_market": 0.16787,
+   "model_worse_z": 5.15
   },
   "1h at 75%": {
-   "n": 52,
-   "brier_model": 0.12376,
-   "brier_market": 0.11871,
-   "model_worse_z": 0.76
+   "n": 9008,
+   "brier_model": 0.11873,
+   "brier_market": 0.11656,
+   "model_worse_z": 5.13
   },
   "1h at 90%": {
-   "n": 41
+   "n": 6818,
+   "brier_model": 0.09276,
+   "brier_market": 0.08946,
+   "model_worse_z": 6.07
   },
   "4h at 0%": {
-   "n": 25
+   "n": 1259,
+   "brier_model": 0.25209,
+   "brier_market": 0.24994,
+   "model_worse_z": 1.78
   },
   "4h at 25%": {
-   "n": 10
+   "n": 436,
+   "brier_model": 0.20662,
+   "brier_market": 0.20327,
+   "model_worse_z": 1.54
   },
   "4h at 50%": {
-   "n": 13
+   "n": 490,
+   "brier_model": 0.17817,
+   "brier_market": 0.17441,
+   "model_worse_z": 1.5
   },
   "4h at 75%": {
-   "n": 12
+   "n": 743,
+   "brier_model": 0.12338,
+   "brier_market": 0.12294,
+   "model_worse_z": 0.29
   },
   "4h at 90%": {
-   "n": 6
+   "n": 411,
+   "brier_model": 0.13927,
+   "brier_market": 0.13477,
+   "model_worse_z": 1.6
   }
  },
  "rules": [
@@ -115,20 +164,20 @@
    "decided_at": 0,
    "threshold": 0.02,
    "discovery": {
-    "n": 10,
-    "model_said": 0.5542,
-    "paid": 0.4954,
-    "won": 0.7,
-    "net_roi": 0.4131,
-    "z": 1.43
+    "n": 1569,
+    "model_said": 0.528,
+    "paid": 0.4811,
+    "won": 0.4908,
+    "net_roi": 0.0201,
+    "z": 0.77
    },
    "holdout": {
-    "n": 9,
-    "model_said": 0.5338,
-    "paid": 0.4673,
-    "won": 0.4444,
-    "net_roi": -0.0489,
-    "z": -0.13
+    "n": 1808,
+    "model_said": 0.5239,
+    "paid": 0.4636,
+    "won": 0.4414,
+    "net_roi": -0.048,
+    "z": -1.91
    },
    "picked": false,
    "survived": false
@@ -138,33 +187,49 @@
    "decided_at": 0,
    "threshold": 0.05,
    "discovery": {
-    "n": 3,
-    "model_said": 0.5912,
-    "paid": 0.4755,
-    "won": 0.6667,
-    "net_roi": 0.4021,
-    "z": 0.62
+    "n": 456,
+    "model_said": 0.5412,
+    "paid": 0.4572,
+    "won": 0.5154,
+    "net_roi": 0.1272,
+    "z": 2.48
    },
    "holdout": {
-    "n": 5,
-    "model_said": 0.5435,
-    "paid": 0.4483,
-    "won": 0.6,
-    "net_roi": 0.3384,
-    "z": 0.63
+    "n": 856,
+    "model_said": 0.5292,
+    "paid": 0.439,
+    "won": 0.4089,
+    "net_roi": -0.0686,
+    "z": -1.79
    },
    "picked": false,
-   "survived": false
+   "survived": false,
+   "account_of_30_usd_on_holdout": {
+    "start": 30.0,
+    "end": 0.02,
+    "lowest": 0.02,
+    "trades": 392
+   }
   },
   {
    "window": "15m",
    "decided_at": 0,
    "threshold": 0.1,
    "discovery": {
-    "n": 1
+    "n": 93,
+    "model_said": 0.5372,
+    "paid": 0.3856,
+    "won": 0.4839,
+    "net_roi": 0.2547,
+    "z": 1.9
    },
    "holdout": {
-    "n": 1
+    "n": 247,
+    "model_said": 0.5416,
+    "paid": 0.4029,
+    "won": 0.3522,
+    "net_roi": -0.1258,
+    "z": -1.75
    },
    "picked": false,
    "survived": false
@@ -174,20 +239,20 @@
    "decided_at": 0.25,
    "threshold": 0.02,
    "discovery": {
-    "n": 18,
-    "model_said": 0.5165,
-    "paid": 0.4515,
-    "won": 0.3889,
-    "net_roi": -0.1387,
-    "z": -0.58
+    "n": 3154,
+    "model_said": 0.4971,
+    "paid": 0.4406,
+    "won": 0.4274,
+    "net_roi": -0.0301,
+    "z": -1.65
    },
    "holdout": {
-    "n": 17,
-    "model_said": 0.4758,
-    "paid": 0.4157,
-    "won": 0.4118,
-    "net_roi": -0.0095,
-    "z": -0.04
+    "n": 2731,
+    "model_said": 0.4955,
+    "paid": 0.4264,
+    "won": 0.4123,
+    "net_roi": -0.0331,
+    "z": -1.67
    },
    "picked": false,
    "survived": false
@@ -197,20 +262,20 @@
    "decided_at": 0.25,
    "threshold": 0.05,
    "discovery": {
-    "n": 9,
-    "model_said": 0.5428,
-    "paid": 0.4497,
-    "won": 0.4444,
-    "net_roi": -0.0117,
-    "z": -0.03
+    "n": 1463,
+    "model_said": 0.4997,
+    "paid": 0.417,
+    "won": 0.4046,
+    "net_roi": -0.0296,
+    "z": -1.05
    },
    "holdout": {
-    "n": 7,
-    "model_said": 0.3699,
-    "paid": 0.2793,
-    "won": 0.5714,
-    "net_roi": 1.0457,
-    "z": 1.57
+    "n": 1587,
+    "model_said": 0.4906,
+    "paid": 0.3967,
+    "won": 0.3856,
+    "net_roi": -0.0279,
+    "z": -0.99
    },
    "picked": false,
    "survived": false
@@ -220,20 +285,20 @@
    "decided_at": 0.25,
    "threshold": 0.1,
    "discovery": {
-    "n": 3,
-    "model_said": 0.6333,
-    "paid": 0.49,
-    "won": 0.3333,
-    "net_roi": -0.3197,
-    "z": -0.49
+    "n": 309,
+    "model_said": 0.5162,
+    "paid": 0.3865,
+    "won": 0.4207,
+    "net_roi": 0.0886,
+    "z": 1.27
    },
    "holdout": {
-    "n": 3,
-    "model_said": 0.4001,
-    "paid": 0.2831,
-    "won": 0.3333,
-    "net_roi": 0.1774,
-    "z": 0.14
+    "n": 516,
+    "model_said": 0.5061,
+    "paid": 0.365,
+    "won": 0.3372,
+    "net_roi": -0.0761,
+    "z": -1.43
    },
    "picked": false,
    "survived": false
@@ -243,67 +308,67 @@
    "decided_at": 0.5,
    "threshold": 0.02,
    "discovery": {
-    "n": 14,
-    "model_said": 0.5755,
-    "paid": 0.5004,
-    "won": 0.3571,
-    "net_roi": -0.2863,
+    "n": 3146,
+    "model_said": 0.5414,
+    "paid": 0.4826,
+    "won": 0.4739,
+    "net_roi": -0.0179,
+    "z": -1.31
+   },
+   "holdout": {
+    "n": 2641,
+    "model_said": 0.5158,
+    "paid": 0.4402,
+    "won": 0.4298,
+    "net_roi": -0.0238,
+    "z": -1.37
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "15m",
+   "decided_at": 0.5,
+   "threshold": 0.05,
+   "discovery": {
+    "n": 1458,
+    "model_said": 0.522,
+    "paid": 0.4338,
+    "won": 0.4225,
+    "net_roi": -0.026,
+    "z": -1.09
+   },
+   "holdout": {
+    "n": 1558,
+    "model_said": 0.4972,
+    "paid": 0.3926,
+    "won": 0.3761,
+    "net_roi": -0.042,
+    "z": -1.59
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "15m",
+   "decided_at": 0.5,
+   "threshold": 0.1,
+   "discovery": {
+    "n": 372,
+    "model_said": 0.5381,
+    "paid": 0.3969,
+    "won": 0.3871,
+    "net_roi": -0.0248,
+    "z": -0.45
+   },
+   "holdout": {
+    "n": 617,
+    "model_said": 0.5148,
+    "paid": 0.36,
+    "won": 0.3371,
+    "net_roi": -0.0635,
     "z": -1.35
    },
-   "holdout": {
-    "n": 11,
-    "model_said": 0.5766,
-    "paid": 0.4795,
-    "won": 0.3636,
-    "net_roi": -0.2416,
-    "z": -1.12
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "15m",
-   "decided_at": 0.5,
-   "threshold": 0.05,
-   "discovery": {
-    "n": 8,
-    "model_said": 0.5948,
-    "paid": 0.4846,
-    "won": 0.625,
-    "net_roi": 0.2898,
-    "z": 1.04
-   },
-   "holdout": {
-    "n": 6,
-    "model_said": 0.6485,
-    "paid": 0.5034,
-    "won": 0.5,
-    "net_roi": -0.0068,
-    "z": -0.02
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "15m",
-   "decided_at": 0.5,
-   "threshold": 0.1,
-   "discovery": {
-    "n": 2,
-    "model_said": 0.7105,
-    "paid": 0.4571,
-    "won": 0.5,
-    "net_roi": 0.0938,
-    "z": 0.1
-   },
-   "holdout": {
-    "n": 4,
-    "model_said": 0.5608,
-    "paid": 0.3859,
-    "won": 0.25,
-    "net_roi": -0.3522,
-    "z": -0.71
-   },
    "picked": false,
    "survived": false
   },
@@ -312,20 +377,20 @@
    "decided_at": 0.75,
    "threshold": 0.02,
    "discovery": {
-    "n": 11,
-    "model_said": 0.6925,
-    "paid": 0.5814,
-    "won": 0.6364,
-    "net_roi": 0.0945,
-    "z": 0.37
+    "n": 2758,
+    "model_said": 0.5261,
+    "paid": 0.4605,
+    "won": 0.4536,
+    "net_roi": -0.0149,
+    "z": -0.98
    },
    "holdout": {
-    "n": 15,
-    "model_said": 0.4935,
-    "paid": 0.3746,
-    "won": 0.3333,
-    "net_roi": -0.11,
-    "z": -0.47
+    "n": 2294,
+    "model_said": 0.4946,
+    "paid": 0.4071,
+    "won": 0.3936,
+    "net_roi": -0.033,
+    "z": -1.83
    },
    "picked": false,
    "survived": false
@@ -335,65 +400,19 @@
    "decided_at": 0.75,
    "threshold": 0.05,
    "discovery": {
-    "n": 6,
-    "model_said": 0.7047,
-    "paid": 0.5291,
-    "won": 0.5,
-    "net_roi": -0.055,
-    "z": -0.14
+    "n": 1386,
+    "model_said": 0.5153,
+    "paid": 0.4177,
+    "won": 0.4192,
+    "net_roi": 0.0036,
+    "z": 0.14
    },
    "holdout": {
-    "n": 12,
-    "model_said": 0.5274,
-    "paid": 0.3864,
-    "won": 0.3333,
-    "net_roi": -0.1372,
-    "z": -0.48
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "15m",
-   "decided_at": 0.75,
-   "threshold": 0.1,
-   "discovery": {
-    "n": 5,
-    "model_said": 0.6981,
-    "paid": 0.5046,
-    "won": 0.4,
-    "net_roi": -0.2074,
-    "z": -0.46
-   },
-   "holdout": {
-    "n": 9,
-    "model_said": 0.5714,
-    "paid": 0.4079,
-    "won": 0.3333,
-    "net_roi": -0.1829,
-    "z": -0.54
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "15m",
-   "decided_at": 0.9,
-   "threshold": 0.02,
-   "discovery": {
-    "n": 14,
-    "model_said": 0.4866,
-    "paid": 0.387,
-    "won": 0.2143,
-    "net_roi": -0.4463,
-    "z": -1.99
-   },
-   "holdout": {
-    "n": 7,
-    "model_said": 0.8249,
-    "paid": 0.625,
-    "won": 0.4286,
-    "net_roi": -0.3143,
+    "n": 1428,
+    "model_said": 0.4955,
+    "paid": 0.3754,
+    "won": 0.3641,
+    "net_roi": -0.0299,
     "z": -1.05
    },
    "picked": false,
@@ -401,23 +420,69 @@
   },
   {
    "window": "15m",
+   "decided_at": 0.75,
+   "threshold": 0.1,
+   "discovery": {
+    "n": 470,
+    "model_said": 0.5396,
+    "paid": 0.3893,
+    "won": 0.4149,
+    "net_roi": 0.0658,
+    "z": 1.28
+   },
+   "holdout": {
+    "n": 699,
+    "model_said": 0.5248,
+    "paid": 0.3543,
+    "won": 0.3519,
+    "net_roi": -0.0067,
+    "z": -0.15
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "15m",
+   "decided_at": 0.9,
+   "threshold": 0.02,
+   "discovery": {
+    "n": 1559,
+    "model_said": 0.5512,
+    "paid": 0.4565,
+    "won": 0.4413,
+    "net_roi": -0.0332,
+    "z": -1.66
+   },
+   "holdout": {
+    "n": 1201,
+    "model_said": 0.4316,
+    "paid": 0.2869,
+    "won": 0.2756,
+    "net_roi": -0.0392,
+    "z": -1.25
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "15m",
    "decided_at": 0.9,
    "threshold": 0.05,
    "discovery": {
-    "n": 10,
-    "model_said": 0.4059,
-    "paid": 0.2765,
-    "won": 0.1,
-    "net_roi": -0.6383,
-    "z": -1.69
+    "n": 934,
+    "model_said": 0.551,
+    "paid": 0.4147,
+    "won": 0.3983,
+    "net_roi": -0.0396,
+    "z": -1.3
    },
    "holdout": {
-    "n": 5,
-    "model_said": 0.7696,
-    "paid": 0.5018,
-    "won": 0.4,
-    "net_roi": -0.2028,
-    "z": -0.53
+    "n": 903,
+    "model_said": 0.4345,
+    "paid": 0.2528,
+    "won": 0.2403,
+    "net_roi": -0.0494,
+    "z": -1.14
    },
    "picked": false,
    "survived": false
@@ -427,276 +492,296 @@
    "decided_at": 0.9,
    "threshold": 0.1,
    "discovery": {
-    "n": 4,
-    "model_said": 0.4651,
-    "paid": 0.2634,
-    "won": 0.25,
-    "net_roi": -0.051,
+    "n": 456,
+    "model_said": 0.6201,
+    "paid": 0.4147,
+    "won": 0.3969,
+    "net_roi": -0.0428,
+    "z": -0.96
+   },
+   "holdout": {
+    "n": 596,
+    "model_said": 0.4659,
+    "paid": 0.2276,
+    "won": 0.2097,
+    "net_roi": -0.0785,
+    "z": -1.31
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0,
+   "threshold": 0.02,
+   "discovery": {
+    "n": 2896,
+    "model_said": 0.5495,
+    "paid": 0.5042,
+    "won": 0.5007,
+    "net_roi": -0.007,
+    "z": -0.4
+   },
+   "holdout": {
+    "n": 1990,
+    "model_said": 0.5341,
+    "paid": 0.4899,
+    "won": 0.4955,
+    "net_roi": 0.0113,
+    "z": 0.5
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0,
+   "threshold": 0.05,
+   "discovery": {
+    "n": 908,
+    "model_said": 0.5729,
+    "paid": 0.5014,
+    "won": 0.5242,
+    "net_roi": 0.0455,
+    "z": 1.38
+   },
+   "holdout": {
+    "n": 557,
+    "model_said": 0.5508,
+    "paid": 0.4777,
+    "won": 0.4614,
+    "net_roi": -0.0341,
+    "z": -0.79
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0,
+   "threshold": 0.1,
+   "discovery": {
+    "n": 82,
+    "model_said": 0.6088,
+    "paid": 0.4859,
+    "won": 0.4512,
+    "net_roi": -0.0714,
+    "z": -0.63
+   },
+   "holdout": {
+    "n": 60,
+    "model_said": 0.5676,
+    "paid": 0.4423,
+    "won": 0.3833,
+    "net_roi": -0.1333,
+    "z": -1.02
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0.25,
+   "threshold": 0.02,
+   "discovery": {
+    "n": 3411,
+    "model_said": 0.5252,
+    "paid": 0.4748,
+    "won": 0.4679,
+    "net_roi": -0.0146,
+    "z": -0.89
+   },
+   "holdout": {
+    "n": 2193,
+    "model_said": 0.5156,
+    "paid": 0.4617,
+    "won": 0.471,
+    "net_roi": 0.0203,
+    "z": 0.96
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0.25,
+   "threshold": 0.05,
+   "discovery": {
+    "n": 1334,
+    "model_said": 0.534,
+    "paid": 0.4575,
+    "won": 0.4633,
+    "net_roi": 0.0127,
+    "z": 0.46
+   },
+   "holdout": {
+    "n": 982,
+    "model_said": 0.5216,
+    "paid": 0.4427,
+    "won": 0.4552,
+    "net_roi": 0.0282,
+    "z": 0.81
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0.25,
+   "threshold": 0.1,
+   "discovery": {
+    "n": 194,
+    "model_said": 0.5783,
+    "paid": 0.452,
+    "won": 0.433,
+    "net_roi": -0.0421,
+    "z": -0.59
+   },
+   "holdout": {
+    "n": 168,
+    "model_said": 0.5195,
+    "paid": 0.3947,
+    "won": 0.4524,
+    "net_roi": 0.1463,
+    "z": 1.51
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0.5,
+   "threshold": 0.02,
+   "discovery": {
+    "n": 3571,
+    "model_said": 0.5412,
+    "paid": 0.4868,
+    "won": 0.4937,
+    "net_roi": 0.0142,
+    "z": 0.98
+   },
+   "holdout": {
+    "n": 2283,
+    "model_said": 0.5395,
+    "paid": 0.4786,
+    "won": 0.4906,
+    "net_roi": 0.025,
+    "z": 1.36
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0.5,
+   "threshold": 0.05,
+   "discovery": {
+    "n": 1527,
+    "model_said": 0.5261,
+    "paid": 0.4439,
+    "won": 0.4499,
+    "net_roi": 0.0135,
+    "z": 0.55
+   },
+   "holdout": {
+    "n": 1128,
+    "model_said": 0.5348,
+    "paid": 0.4461,
+    "won": 0.43,
+    "net_roi": -0.0362,
+    "z": -1.23
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0.5,
+   "threshold": 0.1,
+   "discovery": {
+    "n": 311,
+    "model_said": 0.5455,
+    "paid": 0.4105,
+    "won": 0.4469,
+    "net_roi": 0.0888,
+    "z": 1.39
+   },
+   "holdout": {
+    "n": 321,
+    "model_said": 0.5556,
+    "paid": 0.4198,
+    "won": 0.3738,
+    "net_roi": -0.1094,
+    "z": -1.81
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0.75,
+   "threshold": 0.02,
+   "discovery": {
+    "n": 2812,
+    "model_said": 0.5472,
+    "paid": 0.492,
+    "won": 0.4954,
+    "net_roi": 0.0068,
+    "z": 0.47
+   },
+   "holdout": {
+    "n": 1866,
+    "model_said": 0.5771,
+    "paid": 0.5175,
+    "won": 0.5198,
+    "net_roi": 0.0045,
+    "z": 0.26
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0.75,
+   "threshold": 0.05,
+   "discovery": {
+    "n": 1185,
+    "model_said": 0.5018,
+    "paid": 0.4161,
+    "won": 0.4143,
+    "net_roi": -0.0042,
     "z": -0.16
    },
    "holdout": {
-    "n": 4,
-    "model_said": 0.7298,
-    "paid": 0.4083,
-    "won": 0.25,
-    "net_roi": -0.3877,
-    "z": -0.67
+    "n": 891,
+    "model_said": 0.5378,
+    "paid": 0.4488,
+    "won": 0.4411,
+    "net_roi": -0.0173,
+    "z": -0.56
    },
    "picked": false,
    "survived": false
   },
   {
    "window": "1h",
-   "decided_at": 0,
-   "threshold": 0.02,
-   "discovery": {
-    "n": 15,
-    "model_said": 0.5607,
-    "paid": 0.5178,
-    "won": 0.6667,
-    "net_roi": 0.2874,
-    "z": 1.21
-   },
-   "holdout": {
-    "n": 17,
-    "model_said": 0.5388,
-    "paid": 0.4923,
-    "won": 0.4706,
-    "net_roi": -0.044,
-    "z": -0.18
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0,
-   "threshold": 0.05,
-   "discovery": {
-    "n": 5,
-    "model_said": 0.5777,
-    "paid": 0.5125,
-    "won": 0.6,
-    "net_roi": 0.1708,
-    "z": 0.36
-   },
-   "holdout": {
-    "n": 7,
-    "model_said": 0.5484,
-    "paid": 0.4862,
-    "won": 0.5714,
-    "net_roi": 0.1753,
-    "z": 0.43
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0,
+   "decided_at": 0.75,
    "threshold": 0.1,
    "discovery": {
-    "n": 0
-   },
-   "holdout": {
-    "n": 0
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.25,
-   "threshold": 0.02,
-   "discovery": {
-    "n": 22,
-    "model_said": 0.5611,
-    "paid": 0.5029,
-    "won": 0.4091,
-    "net_roi": -0.1866,
-    "z": -0.98
-   },
-   "holdout": {
-    "n": 15,
-    "model_said": 0.4802,
-    "paid": 0.428,
-    "won": 0.1333,
-    "net_roi": -0.6885,
-    "z": -3.25
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.25,
-   "threshold": 0.05,
-   "discovery": {
-    "n": 12,
-    "model_said": 0.5146,
-    "paid": 0.4371,
-    "won": 0.4167,
-    "net_roi": -0.0467,
-    "z": -0.18
-   },
-   "holdout": {
-    "n": 7,
-    "model_said": 0.4815,
-    "paid": 0.4077,
-    "won": 0.1429,
-    "net_roi": -0.6496,
-    "z": -1.43
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.25,
-   "threshold": 0.1,
-   "discovery": {
-    "n": 1
-   },
-   "holdout": {
-    "n": 1
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.5,
-   "threshold": 0.02,
-   "discovery": {
-    "n": 22,
-    "model_said": 0.5176,
-    "paid": 0.436,
-    "won": 0.4545,
-    "net_roi": 0.0426,
-    "z": 0.2
-   },
-   "holdout": {
-    "n": 13,
-    "model_said": 0.4228,
-    "paid": 0.3538,
-    "won": 0.3077,
-    "net_roi": -0.1304,
-    "z": -0.36
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.5,
-   "threshold": 0.05,
-   "discovery": {
-    "n": 12,
-    "model_said": 0.4966,
-    "paid": 0.3754,
-    "won": 0.5,
-    "net_roi": 0.3318,
-    "z": 1.03
-   },
-   "holdout": {
-    "n": 5,
-    "model_said": 0.3554,
-    "paid": 0.2357,
-    "won": 0.4,
-    "net_roi": 0.6972,
-    "z": 0.64
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.5,
-   "threshold": 0.1,
-   "discovery": {
-    "n": 4,
-    "model_said": 0.6075,
-    "paid": 0.3819,
-    "won": 0.5,
-    "net_roi": 0.3092,
+    "n": 286,
+    "model_said": 0.4682,
+    "paid": 0.3304,
+    "won": 0.3462,
+    "net_roi": 0.0477,
     "z": 0.7
    },
    "holdout": {
-    "n": 3,
-    "model_said": 0.4008,
-    "paid": 0.2484,
-    "won": 0.3333,
-    "net_roi": 0.342,
-    "z": 0.22
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.75,
-   "threshold": 0.02,
-   "discovery": {
-    "n": 16,
-    "model_said": 0.5871,
-    "paid": 0.5064,
-    "won": 0.4375,
-    "net_roi": -0.136,
-    "z": -0.8
-   },
-   "holdout": {
-    "n": 14,
-    "model_said": 0.4853,
-    "paid": 0.4096,
-    "won": 0.5,
-    "net_roi": 0.2207,
-    "z": 0.77
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.75,
-   "threshold": 0.05,
-   "discovery": {
-    "n": 8,
-    "model_said": 0.5587,
-    "paid": 0.4291,
-    "won": 0.375,
-    "net_roi": -0.1261,
-    "z": -0.51
-   },
-   "holdout": {
-    "n": 10,
-    "model_said": 0.5064,
-    "paid": 0.4138,
-    "won": 0.6,
-    "net_roi": 0.4498,
-    "z": 1.25
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.75,
-   "threshold": 0.1,
-   "discovery": {
-    "n": 2,
-    "model_said": 0.6665,
-    "paid": 0.3917,
-    "won": 0.5,
-    "net_roi": 0.2765,
-    "z": 0.45
-   },
-   "holdout": {
-    "n": 4,
-    "model_said": 0.5336,
-    "paid": 0.4046,
-    "won": 0.25,
-    "net_roi": -0.3821,
-    "z": -0.89
+    "n": 239,
+    "model_said": 0.5312,
+    "paid": 0.3919,
+    "won": 0.41,
+    "net_roi": 0.0462,
+    "z": 0.62
    },
    "picked": false,
    "survived": false
@@ -706,20 +791,20 @@
    "decided_at": 0.9,
    "threshold": 0.02,
    "discovery": {
-    "n": 12,
-    "model_said": 0.5989,
-    "paid": 0.5106,
-    "won": 0.5833,
-    "net_roi": 0.1424,
-    "z": 0.89
+    "n": 1872,
+    "model_said": 0.5356,
+    "paid": 0.474,
+    "won": 0.4717,
+    "net_roi": -0.0048,
+    "z": -0.31
    },
    "holdout": {
-    "n": 10,
-    "model_said": 0.6392,
-    "paid": 0.5758,
-    "won": 0.6,
-    "net_roi": 0.0421,
-    "z": 0.52
+    "n": 1247,
+    "model_said": 0.5276,
+    "paid": 0.4551,
+    "won": 0.4643,
+    "net_roi": 0.0202,
+    "z": 0.85
    },
    "picked": false,
    "survived": false
@@ -729,67 +814,67 @@
    "decided_at": 0.9,
    "threshold": 0.05,
    "discovery": {
-    "n": 5,
-    "model_said": 0.6281,
-    "paid": 0.4578,
-    "won": 0.4,
-    "net_roi": -0.1262,
-    "z": -0.36
-   },
-   "holdout": {
-    "n": 5,
-    "model_said": 0.3372,
-    "paid": 0.2427,
-    "won": 0.2,
-    "net_roi": -0.176,
-    "z": -0.51
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "1h",
-   "decided_at": 0.9,
-   "threshold": 0.1,
-   "discovery": {
-    "n": 2,
-    "model_said": 0.6189,
-    "paid": 0.302,
-    "won": 0.5,
-    "net_roi": 0.6555,
-    "z": 0.9
-   },
-   "holdout": {
-    "n": 2,
-    "model_said": 0.2729,
-    "paid": 0.1612,
-    "won": 0.0,
-    "net_roi": -1.0,
-    "z": -1.6
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "4h",
-   "decided_at": 0,
-   "threshold": 0.02,
-   "discovery": {
-    "n": 7,
-    "model_said": 0.5577,
-    "paid": 0.506,
-    "won": 0.7143,
-    "net_roi": 0.4115,
-    "z": 1.11
-   },
-   "holdout": {
-    "n": 12,
-    "model_said": 0.5623,
-    "paid": 0.5107,
-    "won": 0.4167,
-    "net_roi": -0.1841,
+    "n": 891,
+    "model_said": 0.4961,
+    "paid": 0.4022,
+    "won": 0.3951,
+    "net_roi": -0.0178,
     "z": -0.64
    },
+   "holdout": {
+    "n": 693,
+    "model_said": 0.5027,
+    "paid": 0.3987,
+    "won": 0.4271,
+    "net_roi": 0.0713,
+    "z": 1.9
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "1h",
+   "decided_at": 0.9,
+   "threshold": 0.1,
+   "discovery": {
+    "n": 263,
+    "model_said": 0.4952,
+    "paid": 0.3448,
+    "won": 0.3156,
+    "net_roi": -0.0847,
+    "z": -1.28
+   },
+   "holdout": {
+    "n": 279,
+    "model_said": 0.4994,
+    "paid": 0.3477,
+    "won": 0.3763,
+    "net_roi": 0.0823,
+    "z": 1.22
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "4h",
+   "decided_at": 0,
+   "threshold": 0.02,
+   "discovery": {
+    "n": 404,
+    "model_said": 0.5521,
+    "paid": 0.5031,
+    "won": 0.5074,
+    "net_roi": 0.0085,
+    "z": 0.17
+   },
+   "holdout": {
+    "n": 396,
+    "model_said": 0.5509,
+    "paid": 0.5066,
+    "won": 0.4899,
+    "net_roi": -0.033,
+    "z": -0.74
+   },
    "picked": false,
    "survived": false
   },
@@ -798,20 +883,20 @@
    "decided_at": 0,
    "threshold": 0.05,
    "discovery": {
-    "n": 2,
-    "model_said": 0.6024,
-    "paid": 0.5075,
-    "won": 1.0,
-    "net_roi": 0.9704,
-    "z": 98.51
+    "n": 152,
+    "model_said": 0.5714,
+    "paid": 0.4963,
+    "won": 0.4803,
+    "net_roi": -0.0324,
+    "z": -0.43
    },
    "holdout": {
-    "n": 5,
-    "model_said": 0.5969,
-    "paid": 0.5182,
-    "won": 0.4,
-    "net_roi": -0.228,
-    "z": -0.49
+    "n": 119,
+    "model_said": 0.5726,
+    "paid": 0.503,
+    "won": 0.5042,
+    "net_roi": 0.0025,
+    "z": 0.03
    },
    "picked": false,
    "survived": false
@@ -821,179 +906,204 @@
    "decided_at": 0,
    "threshold": 0.1,
    "discovery": {
-    "n": 0
-   },
-   "holdout": {
-    "n": 1
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "4h",
-   "decided_at": 0.25,
-   "threshold": 0.02,
-   "discovery": {
-    "n": 3,
-    "model_said": 0.6964,
-    "paid": 0.6494,
-    "won": 0.0,
-    "net_roi": -1.0,
-    "z": -9.89
-   },
-   "holdout": {
-    "n": 5,
-    "model_said": 0.4772,
-    "paid": 0.4235,
-    "won": 0.8,
-    "net_roi": 0.8889,
-    "z": 2.12
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "4h",
-   "decided_at": 0.25,
-   "threshold": 0.05,
-   "discovery": {
-    "n": 2,
-    "model_said": 0.6623,
-    "paid": 0.6032,
-    "won": 0.0,
-    "net_roi": -1.0,
-    "z": -7.48
-   },
-   "holdout": {
-    "n": 2,
-    "model_said": 0.5708,
-    "paid": 0.4756,
-    "won": 0.5,
-    "net_roi": 0.0514,
-    "z": 0.09
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "4h",
-   "decided_at": 0.25,
-   "threshold": 0.1,
-   "discovery": {
-    "n": 0
-   },
-   "holdout": {
-    "n": 0
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "4h",
-   "decided_at": 0.5,
-   "threshold": 0.02,
-   "discovery": {
-    "n": 6,
-    "model_said": 0.681,
-    "paid": 0.5726,
-    "won": 0.1667,
-    "net_roi": -0.7089,
-    "z": -1.72
-   },
-   "holdout": {
-    "n": 9,
-    "model_said": 0.544,
-    "paid": 0.4867,
-    "won": 0.6667,
-    "net_roi": 0.3698,
-    "z": 1.32
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "4h",
-   "decided_at": 0.5,
-   "threshold": 0.05,
-   "discovery": {
-    "n": 6,
-    "model_said": 0.681,
-    "paid": 0.5726,
-    "won": 0.1667,
-    "net_roi": -0.7089,
-    "z": -1.72
-   },
-   "holdout": {
-    "n": 5,
-    "model_said": 0.6822,
-    "paid": 0.6064,
-    "won": 1.0,
-    "net_roi": 0.6491,
-    "z": 3.65
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "4h",
-   "decided_at": 0.5,
-   "threshold": 0.1,
-   "discovery": {
-    "n": 2,
-    "model_said": 0.9116,
-    "paid": 0.7643,
-    "won": 0.0,
-    "net_roi": -1.0,
-    "z": -9.91
-   },
-   "holdout": {
-    "n": 0
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "4h",
-   "decided_at": 0.75,
-   "threshold": 0.02,
-   "discovery": {
-    "n": 5,
-    "model_said": 0.5899,
-    "paid": 0.5117,
-    "won": 0.6,
-    "net_roi": 0.1725,
-    "z": 0.5
-   },
-   "holdout": {
-    "n": 10,
-    "model_said": 0.7211,
-    "paid": 0.6687,
-    "won": 0.8,
-    "net_roi": 0.1963,
-    "z": 1.34
-   },
-   "picked": false,
-   "survived": false
-  },
-  {
-   "window": "4h",
-   "decided_at": 0.75,
-   "threshold": 0.05,
-   "discovery": {
-    "n": 3,
-    "model_said": 0.5725,
-    "paid": 0.4617,
+    "n": 15,
+    "model_said": 0.5882,
+    "paid": 0.4468,
     "won": 0.3333,
-    "net_roi": -0.278,
-    "z": -0.91
+    "net_roi": -0.2539,
+    "z": -0.94
    },
    "holdout": {
-    "n": 3,
-    "model_said": 0.5779,
-    "paid": 0.4801,
+    "n": 7,
+    "model_said": 0.6262,
+    "paid": 0.4939,
+    "won": 0.5714,
+    "net_roi": 0.157,
+    "z": 0.36
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "4h",
+   "decided_at": 0.25,
+   "threshold": 0.02,
+   "discovery": {
+    "n": 269,
+    "model_said": 0.5682,
+    "paid": 0.5141,
+    "won": 0.5316,
+    "net_roi": 0.0341,
+    "z": 0.63
+   },
+   "holdout": {
+    "n": 247,
+    "model_said": 0.5599,
+    "paid": 0.5066,
+    "won": 0.498,
+    "net_roi": -0.0169,
+    "z": -0.32
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "4h",
+   "decided_at": 0.25,
+   "threshold": 0.05,
+   "discovery": {
+    "n": 122,
+    "model_said": 0.5922,
+    "paid": 0.5137,
+    "won": 0.5656,
+    "net_roi": 0.101,
+    "z": 1.22
+   },
+   "holdout": {
+    "n": 117,
+    "model_said": 0.5958,
+    "paid": 0.5211,
+    "won": 0.5385,
+    "net_roi": 0.0334,
+    "z": 0.42
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "4h",
+   "decided_at": 0.25,
+   "threshold": 0.1,
+   "discovery": {
+    "n": 18,
+    "model_said": 0.6323,
+    "paid": 0.4983,
+    "won": 0.5556,
+    "net_roi": 0.115,
+    "z": 0.55
+   },
+   "holdout": {
+    "n": 15,
+    "model_said": 0.6474,
+    "paid": 0.5273,
     "won": 0.6667,
-    "net_roi": 0.3885,
-    "z": 1.17
+    "net_roi": 0.2643,
+    "z": 1.15
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "4h",
+   "decided_at": 0.5,
+   "threshold": 0.02,
+   "discovery": {
+    "n": 330,
+    "model_said": 0.6607,
+    "paid": 0.6017,
+    "won": 0.6333,
+    "net_roi": 0.0526,
+    "z": 1.42
+   },
+   "holdout": {
+    "n": 292,
+    "model_said": 0.6335,
+    "paid": 0.5759,
+    "won": 0.6062,
+    "net_roi": 0.0526,
+    "z": 1.16
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "4h",
+   "decided_at": 0.5,
+   "threshold": 0.05,
+   "discovery": {
+    "n": 163,
+    "model_said": 0.6877,
+    "paid": 0.6035,
+    "won": 0.6196,
+    "net_roi": 0.0267,
+    "z": 0.52
+   },
+   "holdout": {
+    "n": 132,
+    "model_said": 0.6281,
+    "paid": 0.5416,
+    "won": 0.553,
+    "net_roi": 0.0211,
+    "z": 0.28
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "4h",
+   "decided_at": 0.5,
+   "threshold": 0.1,
+   "discovery": {
+    "n": 38,
+    "model_said": 0.7551,
+    "paid": 0.6216,
+    "won": 0.5789,
+    "net_roi": -0.0685,
+    "z": -0.67
+   },
+   "holdout": {
+    "n": 29,
+    "model_said": 0.6823,
+    "paid": 0.5396,
+    "won": 0.6207,
+    "net_roi": 0.1503,
+    "z": 0.95
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "4h",
+   "decided_at": 0.75,
+   "threshold": 0.02,
+   "discovery": {
+    "n": 355,
+    "model_said": 0.6708,
+    "paid": 0.6151,
+    "won": 0.6451,
+    "net_roi": 0.0487,
+    "z": 1.55
+   },
+   "holdout": {
+    "n": 264,
+    "model_said": 0.6937,
+    "paid": 0.6389,
+    "won": 0.6326,
+    "net_roi": -0.0099,
+    "z": -0.29
+   },
+   "picked": false,
+   "survived": false
+  },
+  {
+   "window": "4h",
+   "decided_at": 0.75,
+   "threshold": 0.05,
+   "discovery": {
+    "n": 139,
+    "model_said": 0.6348,
+    "paid": 0.5448,
+    "won": 0.6115,
+    "net_roi": 0.1224,
+    "z": 2.0
+   },
+   "holdout": {
+    "n": 109,
+    "model_said": 0.6311,
+    "paid": 0.5453,
+    "won": 0.5413,
+    "net_roi": -0.0074,
+    "z": -0.1
    },
    "picked": false,
    "survived": false
@@ -1003,15 +1113,20 @@
    "decided_at": 0.75,
    "threshold": 0.1,
    "discovery": {
-    "n": 2,
-    "model_said": 0.4,
-    "paid": 0.2669,
-    "won": 0.0,
-    "net_roi": -1.0,
-    "z": -5.9
+    "n": 41,
+    "model_said": 0.5812,
+    "paid": 0.4441,
+    "won": 0.561,
+    "net_roi": 0.263,
+    "z": 1.79
    },
    "holdout": {
-    "n": 1
+    "n": 24,
+    "model_said": 0.5693,
+    "paid": 0.4231,
+    "won": 0.4583,
+    "net_roi": 0.0834,
+    "z": 0.41
    },
    "picked": false,
    "survived": false
@@ -1021,20 +1136,20 @@
    "decided_at": 0.9,
    "threshold": 0.02,
    "discovery": {
-    "n": 3,
-    "model_said": 0.7807,
-    "paid": 0.7077,
-    "won": 1.0,
-    "net_roi": 0.413,
-    "z": 1.28
+    "n": 226,
+    "model_said": 0.6755,
+    "paid": 0.6113,
+    "won": 0.6549,
+    "net_roi": 0.0712,
+    "z": 1.66
    },
    "holdout": {
-    "n": 4,
-    "model_said": 0.6436,
-    "paid": 0.5531,
-    "won": 0.5,
-    "net_roi": -0.0961,
-    "z": -0.34
+    "n": 164,
+    "model_said": 0.6564,
+    "paid": 0.5844,
+    "won": 0.5793,
+    "net_roi": -0.0088,
+    "z": -0.17
    },
    "picked": false,
    "survived": false
@@ -1044,15 +1159,20 @@
    "decided_at": 0.9,
    "threshold": 0.05,
    "discovery": {
-    "n": 1
+    "n": 101,
+    "model_said": 0.6062,
+    "paid": 0.5027,
+    "won": 0.5149,
+    "net_roi": 0.0241,
+    "z": 0.29
    },
    "holdout": {
-    "n": 2,
-    "model_said": 0.4438,
-    "paid": 0.292,
-    "won": 0.0,
-    "net_roi": -1.0,
-    "z": -4.85
+    "n": 85,
+    "model_said": 0.5995,
+    "paid": 0.4903,
+    "won": 0.5294,
+    "net_roi": 0.0797,
+    "z": 0.85
    },
    "picked": false,
    "survived": false
@@ -1062,10 +1182,20 @@
    "decided_at": 0.9,
    "threshold": 0.1,
    "discovery": {
-    "n": 1
+    "n": 33,
+    "model_said": 0.6189,
+    "paid": 0.4452,
+    "won": 0.5758,
+    "net_roi": 0.2933,
+    "z": 1.76
    },
    "holdout": {
-    "n": 1
+    "n": 35,
+    "model_said": 0.5572,
+    "paid": 0.3975,
+    "won": 0.4571,
+    "net_roi": 0.1501,
+    "z": 0.81
    },
    "picked": false,
    "survived": false

@@ -1,5 +1,5 @@
 {
- "created": "2026-12-29T08:49:54Z",
+ "created": "2026-12-29T10:15:10Z",
  "tested": "2024-01 to 2026-11",
  "windows": {
   "15m": {
@@ -98,48 +98,48 @@
   },
   "4h": {
    "0%": {
-    "n": 6390,
-    "accuracy": 0.5294,
+    "n": 6389,
+    "accuracy": 0.5245,
     "break_even_at_50.5c": 0.5075,
-    "confident_n": 3870,
-    "confident_accuracy": 0.5331,
-    "brier": 0.24965,
+    "confident_n": 3861,
+    "confident_accuracy": 0.5361,
+    "brier": 0.24976,
     "brier_coin_flip": 0.25
    },
    "25%": {
-    "n": 6390,
-    "accuracy": 0.6538,
+    "n": 6389,
+    "accuracy": 0.6528,
     "break_even_at_50.5c": 0.5075,
-    "confident_n": 5662,
-    "confident_accuracy": 0.6681,
-    "brier": 0.2152,
+    "confident_n": 5678,
+    "confident_accuracy": 0.6749,
+    "brier": 0.21452,
     "brier_coin_flip": 0.25
    },
    "50%": {
-    "n": 6390,
-    "accuracy": 0.741,
+    "n": 6389,
+    "accuracy": 0.7483,
     "break_even_at_50.5c": 0.5075,
     "confident_n": 6014,
-    "confident_accuracy": 0.7534,
-    "brier": 0.17367,
+    "confident_accuracy": 0.7606,
+    "brier": 0.17157,
     "brier_coin_flip": 0.25
    },
    "75%": {
-    "n": 6390,
+    "n": 6389,
     "accuracy": 0.8299,
     "break_even_at_50.5c": 0.5075,
-    "confident_n": 6174,
-    "confident_accuracy": 0.8411,
-    "brier": 0.11773,
+    "confident_n": 6168,
+    "confident_accuracy": 0.8419,
+    "brier": 0.11664,
     "brier_coin_flip": 0.25
    },
    "90%": {
-    "n": 6390,
-    "accuracy": 0.9105,
+    "n": 6389,
+    "accuracy": 0.9131,
     "break_even_at_50.5c": 0.5075,
-    "confident_n": 6297,
-    "confident_accuracy": 0.915,
-    "brier": 0.06592,
+    "confident_n": 6287,
+    "confident_accuracy": 0.9198,
+    "brier": 0.06422,
     "brier_coin_flip": 0.25
    }
   }
