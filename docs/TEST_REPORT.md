@@ -275,6 +275,25 @@ Question: do outcomes priced at p happen a fraction p of the time, and would buy
 - **Limits.** The re-priced samples are small, so this shows no evidence of an edge rather than proof that none exists. The other 55 patterns were judged on chart midpoints only. Holding to the end was the only exit tested, and resting (maker) orders were not tested. The volume floor of 1,000 uses final volume. The second period has now been used, so a new idea needs newer data.
 - **Changed during the work.** The spread was switched from mean to median after a 15-day smoke run (52389231891), because near-empty markets inflated the mean. That makes the test more generous, not stricter.
 
+## 9c. Bitcoin up/down test (Polymarket)
+
+Workflow 16, run 52498676671 (2026-12-29). `polymarket/updown.py`; results in `results/polymarket/updown.json` on `platform-results`.
+A price-analysis model, refitted monthly on earlier data only, against real Polymarket trades from October 2025 to November 2026, after today's taker fee.
+
+| Window | Markets found / wanted | Binance agrees with Polymarket's result |
+|---|---|---|
+| 15m | 10,483 / 10,500 | 97.0 % |
+| 1h | 10,198 / 10,224 | 99.9 % |
+| 4h | 2,426 / 2,555 | 98.8 % |
+
+- 45 rules defined, 40 had enough trades (50) in the first period. None passed the first period, so none survived. **Verdict: no edge found.**
+- The market price forecast better than the model in all 15 window/time combinations (lower Brier score); the gap is clear (z 3.6 to 10.8) in all ten 15m and 1h ones and not significant in the five 4h ones.
+- Best first-period rule (15m, before the open, threshold 0.05): +12.7 % on 456 trades, then -6.9 % on 856 later trades. A simulated $30 account following it in the later period ended at $0.02 after 392 trades.
+- Closest to positive: 4h, decided halfway, threshold 0.02: +5.3 % in both periods (330 and 292 trades), z 1.42 and 1.16. Not significant, and expected by luck among 40 rules.
+- Binance candles alone (2024-01 to 2026-11, `updown_candles.json`): direction before the open is right 52.7 % (15m), 53.3 % (1h) and 52.9 % (4h) of the time. Real prices already include it.
+- An earlier full run (52485424382) lost its runner after about 37 minutes and saved nothing, probably out of memory; `priced()` now drops raw trades. Rules and sample size were not changed.
+- Not tested: 5-minute and daily markets, Kalshi, resting (maker) orders, order-book or Chainlink data. December 2026 is unused.
+
 ## 10. Not verified
 
 - **The research agent with a real API key.** No key exists. Only the validation logic is tested offline, with a mock.
