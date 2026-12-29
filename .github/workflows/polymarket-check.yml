@@ -1,46 +1,39 @@
 name: 15. Polymarket pattern check
+
+# Manual only. Re-checks the patterns of the latest calibration run (workflow 14) at prices people really paid.
+# Public data only: no wallet, no key, no orders.
 on:
   workflow_dispatch:
     inputs:
       run_id:
+        description: "Id of the latest calibration run (the number in its page address)"
         type: string
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: polymarket-test
+  cancel-in-progress: false
+
 jobs:
-  probe:
+  check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 60
     steps:
-      - run: |
-          cat > p.py <<'P'
-          import requests, json, time, collections, re
-          def g(u, n=900, **p):
-              t=time.time()
-              try: r=requests.get(u,params=p,timeout=60)
-              except Exception as e: print("ERR",u,e); return None
-              print("\n###",r.status_code,round(time.time()-t,2),r.url[:250]); print(r.text[:n]); return r
-          g("https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip",0)
-          g("https://data-api.binance.vision/api/v3/klines",300,symbol="BTCUSDT",interval="1m",limit=2)
-          K="https://gamma-api.polymarket.com/markets/keyset"
-          seen=collections.Counter(); ex={}
-          for day in ("2026-12-15","2026-06-10","2026-01-14","2025-10-08"):
-              q=dict(closed="true",limit=100,end_date_min=day+"T14:00:00Z",end_date_max=day+"T17:00:00Z")
-              for _ in range(15):
-                  j=requests.get(K,params=q,timeout=60).json()
-                  for m in j.get("markets",[]):
-                      if m["question"].startswith("Bitcoin") and "p or" in m["question"]:
-                          ser=((m.get("events") or [{}])[0].get("series") or [{}])[0]
-                          k=(day,ser.get("slug"),ser.get("id"),ser.get("recurrence"),m.get("feeType"),(m.get("feeSchedule") or {}).get("rate"))
-                          seen[k]+=1; ex.setdefault(k,m)
-                  if not j.get("next_cursor"): break
-                  q["after_cursor"]=j["next_cursor"]
-          for k,n in seen.items():
-              m=ex[k]; print(k,n,"|",m["question"],"|",m["slug"],"|",m["startDate"],m["endDate"],m.get("closedTime"),m.get("eventStartTime"),m["outcomes"],m["outcomePrices"],round(m["volumeNum"]))
-          hs=[m for k,m in ex.items() if "ourly" in str(k) or re.search(r"\d(AM|PM) ET",m["question"])]
-          for m in hs[:4]:
-              print("\nDESC",m["description"][:900])
-              d=g("https://data-api.polymarket.com/v2/trades",0,condition=m["conditionId"],limit=1000).json(); t=d["data"]; print(len(t),d["pagination"].get("has_more"),[(x["timestamp"],x["side"],x["outcome"],x["price"],x["size"]) for x in t[-12:]])
-          g("https://gamma-api.polymarket.com/markets/keyset",200,closed="true",slug=[m["slug"] for m in hs],limit=100)
-          for u in ("https://api.elections.kalshi.com/trade-api/v2/series?category=Crypto",): 
-              r=g(u,0)
-              if r is not None and r.ok: print([(s["ticker"],s["title"],s.get("frequency"),s.get("fee_type"),s.get("fee_multiplier")) for s in r.json()["series"] if "BTC" in s["ticker"]][:40])
-          P
-          pip -q install requests && python p.py
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: scripts/results_branch.sh pull
+      - name: Fetch the observations of the calibration run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id }}
+        run: gh run download "$RUN_ID" --name polymarket-observations --dir data
+      - run: python -m polymarket.confirm data/polymarket_observations.jsonl.gz
+      - run: scripts/results_branch.sh push "polymarket pattern check run ${{ github.run_id }}"
