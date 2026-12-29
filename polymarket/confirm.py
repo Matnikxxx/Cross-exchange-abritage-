@@ -21,9 +21,9 @@ TRADES = "https://data-api.polymarket.com/v2/trades"
 MAX_PAGES = 40
 
 
-def first_buy(trades, side, at):
-    """Price of the earliest taker BUY of outcome `side` in [at, at + 1 day], or None."""
-    ok = [t for t in trades if t["side"] == "BUY" and t["outcome_index"] == side and at <= t["timestamp"] <= at + DAY]
+def first_buy(trades, side, at, wait=DAY):
+    """Price of the earliest taker BUY of outcome `side` in [at, at + wait], or None."""
+    ok = [t for t in trades if t["side"] == "BUY" and t["outcome_index"] == side and at <= t["timestamp"] <= at + wait]
     return float(min(ok, key=lambda t: t["timestamp"])["price"]) if ok else None
 
 

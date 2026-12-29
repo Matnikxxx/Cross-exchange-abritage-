@@ -18,6 +18,7 @@ Every workflow except Tests is **manual** (`workflow_dispatch`). No workflow is 
 | 13 | DEX scanner (paper) | `dex-scan.yml` | Reads on-chain DEX quotes on Base (`minutes` ≤ 340, `sizes` in USD), paper-trades each gap once after a two-block delay. No wallet or key. Writes `results/dex`. See `scanner/dex.py`. | 350 min |
 | 14 | Polymarket calibration test | `polymarket-test.yml` | Samples finished Polymarket markets, compares prices with outcomes after spread and fees, and judges any pattern on a later period. Public data only, no wallet or key. Writes `results/polymarket`. See `polymarket/calibration.py`. | 150 min |
 | 15 | Polymarket pattern check | `polymarket-check.yml` | Re-prices the patterns that survived run 14 at the first real purchase after entry, because chart prices are midpoints. `run_id` is the calibration run. Writes `results/polymarket/confirm.json`. | 60 min |
+| 16 | Bitcoin up-down test | `updown-test.yml` | Backtests a Bitcoin price-analysis model against real trades in Polymarket's 15-minute, hourly and 4-hour up/down markets, after fees. Public data only, no wallet or key. Writes `results/polymarket/updown*.json`. See `polymarket/updown.py`. | 300 min |
 | - | Tests | `tests.yml` | Config validation and the test suite, on push, pull request and manual run. No network needed. | 20 min |
 
 Run order: 1, then 2, then 4 and 11, then 10, then 5, then 6. The numbers are labels. Number 8 is not used.

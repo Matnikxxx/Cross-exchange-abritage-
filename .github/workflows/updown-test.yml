@@ -1,0 +1,41 @@
+name: 16. Bitcoin up-down test
+
+# Manual only. Backtests a Bitcoin price-analysis model against real Polymarket up/down trades, after fees.
+# Public data only: no wallet, no key, no orders.
+on:
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: "Markets per window length (15m, 1h, 4h)"
+        type: string
+        default: "4000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: polymarket-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: scripts/results_branch.sh pull
+      - run: python -m polymarket.updown candles
+      - name: Compare with real trades
+        env:
+          SAMPLE: ${{ inputs.sample }}
+        run: python -m polymarket.updown market --sample "$SAMPLE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: updown-rows
+          path: data/updown_rows.jsonl.gz
+      - run: scripts/results_branch.sh push "bitcoin up-down test run ${{ github.run_id }}"
