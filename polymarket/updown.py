@@ -112,11 +112,20 @@ def fit(x, y, l2=10.0):
     return minimize(loss, prior, jac=True, method="L-BFGS-B").x / scale
 
 
+def window_starts(d, n):
+    """Minute indexes at which windows open. 4-hour markets follow New York time, so they shift with daylight saving."""
+    step = min(n, 60)
+    s = np.arange(-(d["t0"] // 60) % step, len(d["close"]) - n + 1, step)
+    s = s[s >= WARMUP]
+    if n == 240:
+        ny = ZoneInfo("America/New_York")
+        s = s[[datetime.fromtimestamp(d["t0"] + int(i) * 60, ny).hour % 4 == 0 for i in s]]
+    return s
+
+
 def walk_forward(d, n, k, first_test):
     """{window start (epoch s): (probability of up, Binance outcome)}, each month predicted by a model of earlier months."""
-    t0, size = d["t0"], len(d["close"])
-    s = np.arange(-(t0 // 60) % n, size - n + 1, n)
-    s = s[s >= WARMUP]
+    t0, s = d["t0"], window_starts(d, n)
     y = (d["close"][s + n - 1] >= d["open"][s]).astype(float)
     x, ts = features(d, s, n, k), t0 + s * 60
     out = {}

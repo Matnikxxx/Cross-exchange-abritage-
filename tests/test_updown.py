@@ -91,3 +91,10 @@ def test_no_edge_when_the_market_already_knows_and_edge_when_it_does_not():
 def test_account_stops_when_it_cannot_afford_the_minimum():
     a = U.bankroll([{"end": i, "pnl": -0.5, "cost": 0.5} for i in range(100)])
     assert a["trades"] < 100 and 0 <= a["end"] < 2.5
+
+
+def test_four_hour_windows_follow_new_york_time():
+    d = {"t0": int(epoch("2025-03-01")), "close": np.zeros(30 * 1440)}
+    s = {d["t0"] + int(i) * 60 for i in U.window_starts(d, 240)}
+    assert int(epoch("2025-03-05T13:00:00Z")) in s and int(epoch("2025-03-05T12:00:00Z")) not in s      # winter: 8 AM = 13:00 UTC
+    assert int(epoch("2025-03-20T12:00:00Z")) in s and int(epoch("2025-03-20T13:00:00Z")) not in s      # summer: 8 AM = 12:00 UTC
